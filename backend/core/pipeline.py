@@ -1,7 +1,10 @@
 """Humanizer: diagnose, rewrite block by block, verify with the detector."""
 import difflib
+import json
+import random
 import re
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 from typing import Any, Dict, Iterator, List, Tuple
 
 from ..config import prompts as P
@@ -21,6 +24,9 @@ ATTEMPTS = 3
 WORKERS = 4
 
 Event = Dict[str, Any]
+
+EXAMPLES = json.loads((Path(__file__).parent.parent / "config" / "examples.json").read_text(encoding="utf-8"))
+RE_LEGAL = re.compile(r"\b(?:veterans?|service[- ]connect\w*|claimant|rating decision|as likely as not|nexus opinion)\b", re.IGNORECASE)
 
 
 class UnsupportedText(ValueError):
@@ -64,6 +70,15 @@ def _style(preset: str) -> Dict[str, str]:
     return {k: P.PRESETS[preset][k] for k in ("voice", "style")}
 
 
+def _examples(block: str, preset: str, seed: str) -> str:
+    """Human passages to imitate, only for the presets that write like professionals."""
+    if P.PRESETS[preset]["style"] != P.PROFESSIONAL_STYLE:
+        return ""
+    pool = EXAMPLES["medical-legal" if RE_LEGAL.search(block) else "medical"]
+    picked = random.Random(seed).sample(pool, 3)
+    return P.EXAMPLES_NOTE.format(examples="\n\n".join(p["text"] for p in picked))
+
+
 def rewrite_block(block: str, preset: str, findings: str) -> Tuple[str, bool]:
     """Returns the text and whether it was rewritten. Works on protected text."""
     if len(words(RE_TOKEN.sub("", block))) < 4:
@@ -71,10 +86,15 @@ def rewrite_block(block: str, preset: str, findings: str) -> Tuple[str, bool]:
     base = P.DIAGNOSIS_NOTE.format(findings=findings) if findings else ""
     notes = base
     for attempt in range(ATTEMPTS):
-        system = P.REWRITE_BLOCK.format(**_style(preset), fact_rules=P.FACT_RULES, notes=notes)
+        systems = [
+            P.REWRITE_BLOCK.format(
+                **_style(preset), fact_rules=P.FACT_RULES, notes=_examples(block, preset, f"{attempt}.{i}.{block}") + notes
+            )
+            for i in range(VERSIONS)
+        ]
         # Cooler on each retry: facts matter more than variety by then.
         with ThreadPoolExecutor(VERSIONS) as pool:
-            jobs = [pool.submit(complete, system, block, REWRITE_MODEL, 0.9 - 0.3 * attempt) for _ in range(VERSIONS)]
+            jobs = [pool.submit(complete, system, block, REWRITE_MODEL, 0.9 - 0.3 * attempt) for system in systems]
             versions = [" ".join(j.result().split()) for j in jobs]
         problems = []
         sound = []

@@ -40,7 +40,7 @@ Backend:
 - `DETECTOR_LM` (optional, default `1`; set `0` to run the detector without the local language model)
 - `DETECTOR_MODEL_DIR` (optional, default `backend/models/smollm-135m`)
 - `DETECTOR_LM_THREADS` (optional, default `2`)
-- `HUMANIZER_MODEL` (optional, default `gpt-4.1`)
+- `HUMANIZER_MODEL` (optional, default `gpt-6.2-sol`; `gpt-6.3-astra` rewrites further and costs about 4 times more)
 - `HUMANIZER_CHECK_MODEL` (optional, default `gpt-4.1-mini`)
 
 Frontend:

@@ -16,7 +16,7 @@ from backend.detection.segment import words
 from backend.detection.stylometry import FEATURES as STYLE
 from backend.detection.stylometry import SIGNALS, WORD_FEATURES
 
-MAX_FALSE_ALARM = 0.05
+MAX_FALSE_ALARM = 0.03
 MIN_TEXTS = 25  # a pattern must appear in this many training texts to be used
 MIN_SENTENCES = 100
 rng = np.random.default_rng(0)
@@ -87,7 +87,8 @@ def single_cut(v, y):
 
 
 def main():
-    data = read("train/human.jsonl") + read("train/ai.jsonl")
+    # rewritten.jsonl (generate_rewrites.py): AI texts rewritten by AI, which are still AI.
+    data = read("train/human.jsonl") + read("train/ai.jsonl") + read("train/rewritten.jsonl")
     y = np.array([d["label"] == "ai" for d in data], int)
     groups = np.array([d.get("pair_id", d["id"]) for d in data])
     stats = pmap(lambda d: lm.token_stats(d["text"]), data)

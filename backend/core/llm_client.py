@@ -9,7 +9,7 @@ from openai import OpenAI, OpenAIError
 
 load_dotenv()
 
-REWRITE_MODEL = os.getenv("HUMANIZER_MODEL", "gpt-4.1")
+REWRITE_MODEL = os.getenv("HUMANIZER_MODEL", "gpt-6.2-sol")
 CHECK_MODEL = os.getenv("HUMANIZER_CHECK_MODEL", "gpt-4.1-mini")
 
 
@@ -26,17 +26,20 @@ def _client() -> OpenAI:
     key = api_key()
     if not key:
         raise LLMError("OPENAI_API_KEY is not set on the server.")
-    return OpenAI(api_key=key, timeout=45, max_retries=2)
+    return OpenAI(api_key=key, timeout=90, max_retries=2)
 
 
 def complete(system: str, user: str, model: str, temperature: float, json_mode: bool = False) -> str:
     extra: Dict[str, Any] = {"response_format": {"type": "json_object"}} if json_mode else {}
+    if model.startswith(("gpt-3", "gpt-4")):
+        extra.update(temperature=temperature, max_tokens=2000)
+    else:
+        # Newer models reason before answering: they take no temperature and need room for it.
+        extra.update(max_completion_tokens=6000)
     try:
         response = _client().chat.completions.create(
             model=model,
             messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
-            temperature=temperature,
-            max_tokens=2000,
             store=False,
             **extra,
         )

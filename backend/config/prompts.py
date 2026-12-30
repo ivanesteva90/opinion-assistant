@@ -10,7 +10,8 @@ PROFESSIONAL_STYLE = """- Sentences carry a lot. Most run 20 to 40 words, held t
 - They write "the prevalence of migraine in children", not "how common migraine is in kids" and not "pediatric migraine prevalence".
 - They repeat the same noun or phrase every time they need it, even twice in a row. They never look for a synonym.
 - They state things flatly and in order. No build-up, no contrast for effect, no closing line that sums up.
-- They do not pair or triple words for rhythm ("complex and varied"). One word is enough unless the text lists different things."""
+- They do not pair or triple words for rhythm ("complex and varied"). One word is enough unless the text lists different things.
+- No sentence keeps its original shape. Start each one somewhere else, change which noun is the subject, turn a clause into a phrase or a phrase into a clause, and join or split sentences. Apart from names, medical terms, legal standards and numbers, do not copy more than four words in a row."""
 
 # For readers outside the field: shorter sentences and everyday words.
 PLAIN_STYLE = """- Rebuild the sentences instead of swapping synonyms. Change where they start and what comes first.
@@ -76,6 +77,15 @@ How these writers sound:
 - Keep medical and legal terms exactly as they are: "lumbar strain" stays "lumbar strain".
 {notes}
 Keep the length within about 20% of the original. Return only the rewritten passage as one paragraph."""
+
+# Added to {notes} for the professional presets: a few passages written by people,
+# taken from config/examples.json. Each version of a block gets different ones.
+EXAMPLES_NOTE = """
+These passages were written by people in this field. Write the way they write: their sentence shapes, their connectors, their plain, unpolished order. They are about other cases. Take no fact, name or number from them.
+<examples>
+{examples}
+</examples>
+"""
 
 # Added to {notes} when a rewrite failed a fact check, so the retry fixes it.
 RETRY_NOTE = "\nYour previous attempt had these problems. Fix all of them: {problems}\n"
