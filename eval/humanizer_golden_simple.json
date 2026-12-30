@@ -1,0 +1,789 @@
+[
+ {
+  "id": "ai-001",
+  "level": "long",
+  "seconds": 15.4,
+  "numbers_ok": true,
+  "output": "Hearing loss is common in adults around the world and has a significant effect on health, social life, and quality of life. Most hearing tests use audiometric tools to measure how much hearing is lost. These tests often do not show how hearing loss affects what a person can do or how they take part in society. The International Classification of Functioning, Disability, and Health (ICF) is a framework. It looks at these limits by taking into account all the parts of health and disability. The ICF shifts attention from just physical impairment to how these problems connect with personal and environmental factors. Instead of only listing what someone cannot do, it looks at how people manage daily life. Using the ICF to assess adult hearing loss shows a fuller view of how hearing problems affect activities and participation. It groups the effects of hearing loss into areas like communication, social interaction, and work, not just the physical side. This lets the ICF show more clearly how people with hearing loss face challenges in real life. This approach not only supports the development of targeted interventions and policies but also promotes a personalized understanding of disability. This way of thinking leads to better results for patients. It helps professionals match rehab plans to each person's needs and goals. A full review shows we need a new way to see hearing loss. The ICF should be used in clinics and research to help manage hearing problems better.",
+  "score_before": 100,
+  "score_after": 73,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Hearing loss is "
+   },
+   {
+    "op": "removed",
+    "text": "a prevalent condition that significantly affects adults worldwide, leading to profound implications for individual health, social participation, "
+   },
+   {
+    "op": "added",
+    "text": "common in adults around the world and has a significant effect on health, social life, "
+   },
+   {
+    "op": "same",
+    "text": "and quality of life. "
+   },
+   {
+    "op": "removed",
+    "text": "Traditional assessments of hearing impairment have predominantly focused on audiometric evaluations, quantifying the degree of hearing loss. However, these measurements often fail to encapsulate the complex interplay between hearing loss and its effects on a person's functional capacity and participation in societal roles. "
+   },
+   {
+    "op": "added",
+    "text": "Most hearing tests use audiometric tools to measure how much hearing is lost. These tests often do not show how hearing loss affects what a person can do or how they take part in society. "
+   },
+   {
+    "op": "same",
+    "text": "The International Classification of Functioning, Disability, and Health (ICF) "
+   },
+   {
+    "op": "removed",
+    "text": "offers a comprehensive framework to address these limitations by considering the multifaceted nature "
+   },
+   {
+    "op": "added",
+    "text": "is a framework. It looks at these limits by taking into account all the parts "
+   },
+   {
+    "op": "same",
+    "text": "of health and disability. The ICF shifts "
+   },
+   {
+    "op": "removed",
+    "text": "the focus from mere "
+   },
+   {
+    "op": "added",
+    "text": "attention from just "
+   },
+   {
+    "op": "same",
+    "text": "physical impairment to "
+   },
+   {
+    "op": "removed",
+    "text": "understanding the broader spectrum of how such impairments interact "
+   },
+   {
+    "op": "added",
+    "text": "how these problems connect "
+   },
+   {
+    "op": "same",
+    "text": "with personal and environmental factors. "
+   },
+   {
+    "op": "removed",
+    "text": "This approach aligns with a more holistic understanding of health, emphasizing an individual's ability to function in daily life rather than merely identifying specific deficits. The application of the ICF framework in assessing "
+   },
+   {
+    "op": "added",
+    "text": "Instead of only listing what someone cannot do, it looks at how people manage daily life. Using the ICF to assess "
+   },
+   {
+    "op": "same",
+    "text": "adult hearing loss "
+   },
+   {
+    "op": "removed",
+    "text": "provides an inclusive picture "
+   },
+   {
+    "op": "added",
+    "text": "shows a fuller view "
+   },
+   {
+    "op": "same",
+    "text": "of how hearing "
+   },
+   {
+    "op": "removed",
+    "text": "impairment influences an individual's "
+   },
+   {
+    "op": "added",
+    "text": "problems affect "
+   },
+   {
+    "op": "same",
+    "text": "activities and participation. "
+   },
+   {
+    "op": "removed",
+    "text": "By categorizing the impacts "
+   },
+   {
+    "op": "added",
+    "text": "It groups the effects "
+   },
+   {
+    "op": "same",
+    "text": "of hearing loss "
+   },
+   {
+    "op": "removed",
+    "text": "beyond its physical manifestations, into domains such as "
+   },
+   {
+    "op": "added",
+    "text": "into areas like "
+   },
+   {
+    "op": "same",
+    "text": "communication, social interaction, and "
+   },
+   {
+    "op": "removed",
+    "text": "employment, the ICF enables a more accurate reflection of the real-world challenges faced by those with hearing difficulties. "
+   },
+   {
+    "op": "added",
+    "text": "work, not just the physical side. This lets the ICF show more clearly how people with hearing loss face challenges in real life. "
+   },
+   {
+    "op": "same",
+    "text": "This approach not only supports the development of targeted interventions and policies but also promotes a personalized understanding of disability. "
+   },
+   {
+    "op": "removed",
+    "text": "Consequently, this facilitated perspective paves the way for improved patient outcomes, encouraging professionals to tailor rehabilitation strategies that align with the unique needs and goals of individuals. This comprehensive assessment underscores the necessity for a paradigm shift in understanding hearing loss, advocating for the widespread adoption of the ICF in clinical practice "
+   },
+   {
+    "op": "added",
+    "text": "This way of thinking leads to better results for patients. It helps professionals match rehab plans to each person's needs and goals. A full review shows we need a new way to see hearing loss. The ICF should be used in clinics "
+   },
+   {
+    "op": "same",
+    "text": "and research to "
+   },
+   {
+    "op": "removed",
+    "text": "enhance the management of hearing-related disabilities effectively. "
+   },
+   {
+    "op": "added",
+    "text": "help manage hearing problems better. "
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-013",
+  "level": "long",
+  "seconds": 11.7,
+  "numbers_ok": true,
+  "output": "Migraine headaches are common and can be disabling. The pain is strong and throbbing. People often feel sick, throw up, or become sensitive to light and sound. Affecting approximately 12-15% of the global population, migraines impose a significant burden on individuals and healthcare systems alike. While the precise pathophysiology of migraines remains only partially understood, it is widely believed that genetic, environmental, and biological factors contribute to their onset. Over recent decades, there has been increasing interest in the role that dietary habits play in the frequency and severity of migraine episodes. Observational studies and anecdotes suggest that some foods and drinks may trigger symptoms in people who are prone to them. People often report problems after they have caffeinated drinks, alcohol, chocolate, cheese, or foods with monosodium glutamate (MSG). Researchers have also looked into whether not getting enough magnesium or riboflavin might play a part in how migraines start. Changes in blood glucose levels tied to what someone eats may affect neuronal excitability and might provoke migraine attacks. New research is starting to look at how certain foods and nutrients interact with migraine conditions and may point toward new treatment options. For example, researchers have looked at elimination diets and ketogenic diets to see if they lower how often people get migraines. More strong clinical trials are needed to confirm these results. As we learn more about how diet and migraines relate, there is a strong need for well-designed, randomized controlled trials to find out if certain diets cause changes in migraine patterns and to create evidence-based dietary advice to prevent and manage migraines. Clear information about these links can help healthcare providers guide patients in finding diet changes that fit their needs to help with migraine symptoms and improve the lives of people living with this chronic condition.",
+  "score_before": 97,
+  "score_after": 15,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Migraine headaches are "
+   },
+   {
+    "op": "removed",
+    "text": "a prevalent and debilitating neurological disorder characterized by intense, throbbing pain, often accompanied by nausea, vomiting, and sensitivity "
+   },
+   {
+    "op": "added",
+    "text": "common and can be disabling. The pain is strong and throbbing. People often feel sick, throw up, or become sensitive "
+   },
+   {
+    "op": "same",
+    "text": "to light and sound. Affecting approximately 12-15% of the global population, migraines impose a significant burden on individuals and healthcare systems alike. While the precise pathophysiology of migraines remains only partially understood, it is widely believed that genetic, environmental, and biological factors contribute to their onset. Over recent decades, there has been increasing interest in the role that dietary habits play in the frequency and severity of migraine episodes. Observational studies and "
+   },
+   {
+    "op": "removed",
+    "text": "anecdotal evidence have suggested that certain "
+   },
+   {
+    "op": "added",
+    "text": "anecdotes suggest that some "
+   },
+   {
+    "op": "same",
+    "text": "foods and drinks may "
+   },
+   {
+    "op": "removed",
+    "text": "act as triggers in susceptible individuals. Commonly implicated dietary triggers include caffeinated beverages, "
+   },
+   {
+    "op": "added",
+    "text": "trigger symptoms in people who are prone to them. People often report problems after they have caffeinated drinks, "
+   },
+   {
+    "op": "same",
+    "text": "alcohol, chocolate, cheese, "
+   },
+   {
+    "op": "removed",
+    "text": "and foods containing "
+   },
+   {
+    "op": "added",
+    "text": "or foods with "
+   },
+   {
+    "op": "same",
+    "text": "monosodium glutamate (MSG). "
+   },
+   {
+    "op": "removed",
+    "text": "On the other hand, dietary deficiencies, such as inadequate magnesium and riboflavin intake, have also been explored as potential contributors to migraine pathogenesis. Additionally, variations "
+   },
+   {
+    "op": "added",
+    "text": "Researchers have also looked into whether not getting enough magnesium or riboflavin might play a part in how migraines start. Changes "
+   },
+   {
+    "op": "same",
+    "text": "in blood glucose levels "
+   },
+   {
+    "op": "removed",
+    "text": "linked to dietary habits may influence neuronal excitability and, in turn, "
+   },
+   {
+    "op": "added",
+    "text": "tied to what someone eats may affect neuronal excitability and might "
+   },
+   {
+    "op": "same",
+    "text": "provoke migraine attacks. "
+   },
+   {
+    "op": "removed",
+    "text": "Emerging research is beginning to unravel the complex interactions between specific dietary components and migraine pathophysiology, suggesting novel therapeutic avenues. For instance, "
+   },
+   {
+    "op": "added",
+    "text": "New research is starting to look at how certain foods and nutrients interact with migraine conditions and may point toward new treatment options. For example, researchers have looked at "
+   },
+   {
+    "op": "same",
+    "text": "elimination diets and ketogenic diets "
+   },
+   {
+    "op": "removed",
+    "text": "have been investigated for their potential to reduce migraine frequency, though more rigorous "
+   },
+   {
+    "op": "added",
+    "text": "to see if they lower how often people get migraines. More strong "
+   },
+   {
+    "op": "same",
+    "text": "clinical trials are needed to "
+   },
+   {
+    "op": "removed",
+    "text": "substantiate these findings. As the understanding of diet-migraine interactions continues to evolve, "
+   },
+   {
+    "op": "added",
+    "text": "confirm these results. As we learn more about how diet and migraines relate, "
+   },
+   {
+    "op": "same",
+    "text": "there is a "
+   },
+   {
+    "op": "removed",
+    "text": "critical "
+   },
+   {
+    "op": "added",
+    "text": "strong "
+   },
+   {
+    "op": "same",
+    "text": "need for well-designed, randomized controlled trials to "
+   },
+   {
+    "op": "removed",
+    "text": "discern causative relationships and develop evidence-based dietary recommendations for migraine prevention and management. By elucidating these connections, healthcare providers can better assist patients in identifying personalized dietary strategies to mitigate migraine symptoms, ultimately improving quality of life for those affected by "
+   },
+   {
+    "op": "added",
+    "text": "find out if certain diets cause changes in migraine patterns and to create evidence-based dietary advice to prevent and manage migraines. Clear information about these links can help healthcare providers guide patients in finding diet changes that fit their needs to help with migraine symptoms and improve the lives of people living with "
+   },
+   {
+    "op": "same",
+    "text": "this chronic condition."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-025",
+  "level": "long",
+  "seconds": 12.8,
+  "numbers_ok": true,
+  "output": "A full review of the medical evidence was done for the Veteran’s right shoulder pain and related problems. Service records show that right shoulder discomfort began during active duty, and there are several notes about treatment for shoulder injuries. The main question is whether the medical evaluation and later care addressed the chronic nature of his condition, and if any remaining problems should lead to a change in his disability rating. Department of Veterans Affairs (VA) medical evaluations show the Veteran had a full assessment. He had physical exams. He also had imaging tests, such as X-rays and MRIs. He saw orthopedic specialists too. Doctors found that the Veteran has chronic tendinitis. They also diagnosed rotator cuff impingement syndrome. These conditions match his ongoing pain, limited range of motion, and weak shoulder function. Physical therapy, corticosteroid injections, and pain management have all been used as treatment. The Veteran says these treatments have not led to significant or lasting improvement. He argues that the assessments do not fully reflect how much his pain and functional limits affect him during daily life. The Veteran also describes problems with regular daily tasks, which he says make it hard to meet work responsibilities and lower his quality of life. Lay statements from the Veteran and family members support that he has severe trouble with tasks that need overhead movement and lifting. Follow-up evaluations show episodes of acute worsening that make his functional status worse. The Board looked at this evidence along with medical expert opinions that note chronic pain conditions can have periods when symptoms get worse or better. Standard evaluations set a baseline for functional impairment, but the Veteran faces day-to-day challenges that need careful review. Weighing the medical findings and the real effects on the Veteran’s life, there is clear support for a higher level of disability compensation. This would better reflect his current limits and help with ongoing care for his condition.",
+  "score_before": 100,
+  "score_after": 99,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "removed",
+    "text": "In evaluating the case of "
+   },
+   {
+    "op": "added",
+    "text": "A full review of the medical evidence was done for "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran’s right shoulder pain and "
+   },
+   {
+    "op": "removed",
+    "text": "associated complications, a thorough review of the medical evidence has been conducted. The Veteran’s service records reflect a history of "
+   },
+   {
+    "op": "added",
+    "text": "related problems. Service records show that "
+   },
+   {
+    "op": "same",
+    "text": "right shoulder discomfort "
+   },
+   {
+    "op": "removed",
+    "text": "originating "
+   },
+   {
+    "op": "added",
+    "text": "began "
+   },
+   {
+    "op": "same",
+    "text": "during active duty, "
+   },
+   {
+    "op": "removed",
+    "text": "with several documented instances of "
+   },
+   {
+    "op": "added",
+    "text": "and there are several notes about "
+   },
+   {
+    "op": "same",
+    "text": "treatment for shoulder injuries. The "
+   },
+   {
+    "op": "removed",
+    "text": "primary contention revolves around "
+   },
+   {
+    "op": "added",
+    "text": "main question is "
+   },
+   {
+    "op": "same",
+    "text": "whether the medical evaluation and "
+   },
+   {
+    "op": "removed",
+    "text": "subsequent treatment adequately "
+   },
+   {
+    "op": "added",
+    "text": "later care "
+   },
+   {
+    "op": "same",
+    "text": "addressed the chronic nature of his "
+   },
+   {
+    "op": "removed",
+    "text": "condition and whether any residual complications warrant "
+   },
+   {
+    "op": "added",
+    "text": "condition, and if any remaining problems should lead to "
+   },
+   {
+    "op": "same",
+    "text": "a change in "
+   },
+   {
+    "op": "removed",
+    "text": "disability rating. According to the medical evaluations conducted by the "
+   },
+   {
+    "op": "added",
+    "text": "his disability rating. "
+   },
+   {
+    "op": "same",
+    "text": "Department of Veterans Affairs "
+   },
+   {
+    "op": "removed",
+    "text": "(VA), the Veteran underwent a comprehensive assessment that included physical examinations, imaging studies "
+   },
+   {
+    "op": "added",
+    "text": "(VA) medical evaluations show the Veteran had a full assessment. He had physical exams. He also had imaging tests, "
+   },
+   {
+    "op": "same",
+    "text": "such as X-rays and "
+   },
+   {
+    "op": "removed",
+    "text": "MRIs, and consultations with orthopedic specialists. These evaluations diagnosed the Veteran with chronic tendinitis and "
+   },
+   {
+    "op": "added",
+    "text": "MRIs. He saw orthopedic specialists too. Doctors found that the Veteran has chronic tendinitis. They also diagnosed "
+   },
+   {
+    "op": "same",
+    "text": "rotator cuff impingement "
+   },
+   {
+    "op": "removed",
+    "text": "syndrome, which are consistent with his reported symptoms of persistent "
+   },
+   {
+    "op": "added",
+    "text": "syndrome. These conditions match his ongoing "
+   },
+   {
+    "op": "same",
+    "text": "pain, limited range of motion, and "
+   },
+   {
+    "op": "removed",
+    "text": "weakened shoulder function. Treatment plans have included physical "
+   },
+   {
+    "op": "added",
+    "text": "weak shoulder function. Physical "
+   },
+   {
+    "op": "same",
+    "text": "therapy, corticosteroid injections, and pain management "
+   },
+   {
+    "op": "removed",
+    "text": "strategies. Nonetheless, the Veteran asserts that these interventions have not yielded "
+   },
+   {
+    "op": "added",
+    "text": "have all been used as treatment. The Veteran says these treatments have not led to "
+   },
+   {
+    "op": "same",
+    "text": "significant or lasting "
+   },
+   {
+    "op": "removed",
+    "text": "improvements, arguing "
+   },
+   {
+    "op": "added",
+    "text": "improvement. He argues "
+   },
+   {
+    "op": "same",
+    "text": "that the assessments "
+   },
+   {
+    "op": "removed",
+    "text": "have failed to fully capture the extent of his functional limitations and pain flare-ups under typical conditions of life. Notably, the Veteran also points to complications that arise during routine daily activities, significantly impacting occupational responsibilities and overall "
+   },
+   {
+    "op": "added",
+    "text": "do not fully reflect how much his pain and functional limits affect him during daily life. The Veteran also describes problems with regular daily tasks, which he says make it hard to meet work responsibilities and lower his "
+   },
+   {
+    "op": "same",
+    "text": "quality of life. "
+   },
+   {
+    "op": "removed",
+    "text": "Evidence from lay statements provided by "
+   },
+   {
+    "op": "added",
+    "text": "Lay statements from "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran and "
+   },
+   {
+    "op": "removed",
+    "text": "corroborated by observations from family members suggests that his ability to perform tasks involving overhead movements and lifting has been severely compromised. Furthermore, follow-up evaluations reveal "
+   },
+   {
+    "op": "added",
+    "text": "family members support that he has severe trouble with tasks that need overhead movement and lifting. Follow-up evaluations show "
+   },
+   {
+    "op": "same",
+    "text": "episodes of acute "
+   },
+   {
+    "op": "removed",
+    "text": "exacerbations that further impair his functional status. The Board has considered this evidence alongside "
+   },
+   {
+    "op": "added",
+    "text": "worsening that make his functional status worse. The Board looked at this evidence along with "
+   },
+   {
+    "op": "same",
+    "text": "medical expert opinions that "
+   },
+   {
+    "op": "removed",
+    "text": "recognize the potential for "
+   },
+   {
+    "op": "added",
+    "text": "note "
+   },
+   {
+    "op": "same",
+    "text": "chronic pain conditions "
+   },
+   {
+    "op": "removed",
+    "text": "to present with periods of exacerbation and remission. Therefore, while standard evaluations provide a baseline of functional impairment, the unique circumstances of the Veteran’s day-to-day challenges merit careful consideration. Balancing the clinical findings with the practical implications "
+   },
+   {
+    "op": "added",
+    "text": "can have periods when symptoms get worse or better. Standard evaluations set a baseline for functional impairment, but the Veteran faces day-to-day challenges that need careful review. Weighing the medical findings and the real effects "
+   },
+   {
+    "op": "same",
+    "text": "on the Veteran’s "
+   },
+   {
+    "op": "removed",
+    "text": "livelihood, there is a substantiated basis for addressing "
+   },
+   {
+    "op": "added",
+    "text": "life, there is clear support for "
+   },
+   {
+    "op": "same",
+    "text": "a higher level of disability "
+   },
+   {
+    "op": "removed",
+    "text": "compensation to accurately "
+   },
+   {
+    "op": "added",
+    "text": "compensation. This would better "
+   },
+   {
+    "op": "same",
+    "text": "reflect his current "
+   },
+   {
+    "op": "removed",
+    "text": "limitations and provide adequate support for ongoing management of the "
+   },
+   {
+    "op": "added",
+    "text": "limits and help with ongoing care for his "
+   },
+   {
+    "op": "same",
+    "text": "condition."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-037",
+  "level": "short",
+  "seconds": 12.9,
+  "numbers_ok": true,
+  "output": "Ultrasound imaging is a cost-effective way to diagnose shoulder pain in primary care. Shoulder pain is common and often brings people to the doctor, so fast and accurate diagnosis matters. Doctors often choose MRI and X-rays. These tests can take more time and cost more money. They may also expose patients to radiation they do not need. Ultrasound does not use radiation. It lets doctors look at shoulder structures in real time and move the joint during the exam. This makes for a quicker and more direct check. MRI costs more than ultrasound, and ultrasound equipment is more available in primary care offices. The machines are also portable, which means doctors can use them in different places and give care faster when needed.",
+  "score_before": 100,
+  "score_after": 94,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Ultrasound imaging "
+   },
+   {
+    "op": "removed",
+    "text": "has emerged as a cost-effective diagnostic tool for "
+   },
+   {
+    "op": "added",
+    "text": "is a cost-effective way to diagnose "
+   },
+   {
+    "op": "same",
+    "text": "shoulder pain in primary "
+   },
+   {
+    "op": "removed",
+    "text": "care settings, offering several advantages over traditional methods. As shoulder pain is a prevalent complaint that often leads patients to seek medical attention, efficient "
+   },
+   {
+    "op": "added",
+    "text": "care. Shoulder pain is common and often brings people to the doctor, so fast "
+   },
+   {
+    "op": "same",
+    "text": "and accurate diagnosis "
+   },
+   {
+    "op": "removed",
+    "text": "is crucial. Traditionally, magnetic resonance imaging (MRI) and X-rays have been used, but these modalities can be expensive, time-consuming, and sometimes unnecessarily "
+   },
+   {
+    "op": "added",
+    "text": "matters. Doctors often choose MRI and X-rays. These tests can take more time and cost more money. They may also "
+   },
+   {
+    "op": "same",
+    "text": "expose patients to "
+   },
+   {
+    "op": "removed",
+    "text": "radiation. Ultrasound, however, provides a radiation-free alternative that enables dynamic assessment of shoulder structures, facilitating a more immediate and interactive examination for both patients and clinicians. It is less costly compared to MRI and is widely accessible, making it a practical choice in primary care. Furthermore, the portability of ultrasound devices enhances diagnostic capabilities in various clinical settings, promoting timely intervention and ultimately improving patient outcomes. "
+   },
+   {
+    "op": "added",
+    "text": "radiation they do not need. Ultrasound does not use radiation. It lets doctors look at shoulder structures in real time and move the joint during the exam. This makes for a quicker and more direct check. MRI costs more than ultrasound, and ultrasound equipment is more available in primary care offices. The machines are also portable, which means doctors can use them in different places and give care faster when needed. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-049",
+  "level": "short",
+  "seconds": 7.3,
+  "numbers_ok": true,
+  "output": "The Board reviewed all the evidence for the Veteran’s appeal. This included medical records, service treatment documents, and lay statements. The Veteran’s service records showed treatment for musculoskeletal problems while on active duty. Later medical evaluations showed that symptoms continued after service. Orthopedic assessments connected the Veteran’s current condition to events in service. Statements from fellow service members backed up the Veteran’s reports of injuries during service. Some medical opinions disagreed, but the preponderance of the evidence showed a link between the current medical condition and military service. The Board gave the benefit of the doubt to the Veteran and found that service connection was supported.",
+  "score_before": 96,
+  "score_after": 64,
+  "iterations": 1,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "removed",
+    "text": "In evaluating the Veteran's appeal, the Board considered all relevant evidence, including "
+   },
+   {
+    "op": "added",
+    "text": "The Board reviewed all the evidence for the Veteran’s appeal. This included "
+   },
+   {
+    "op": "same",
+    "text": "medical records, service treatment documents, and lay statements. The "
+   },
+   {
+    "op": "removed",
+    "text": "Veteran's service records confirmed "
+   },
+   {
+    "op": "added",
+    "text": "Veteran’s service records showed "
+   },
+   {
+    "op": "same",
+    "text": "treatment for musculoskeletal "
+   },
+   {
+    "op": "removed",
+    "text": "issues during active duty. Post-service medical evaluations detailed a continuity of symptoms, substantiated by orthopedic assessments linking the Veteran's "
+   },
+   {
+    "op": "added",
+    "text": "problems while on active duty. Later medical evaluations showed that symptoms continued after service. Orthopedic assessments connected the Veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "current condition to "
+   },
+   {
+    "op": "removed",
+    "text": "service-related incidents. Furthermore, statements "
+   },
+   {
+    "op": "added",
+    "text": "events in service. Statements "
+   },
+   {
+    "op": "same",
+    "text": "from fellow service members "
+   },
+   {
+    "op": "removed",
+    "text": "corroborated the Veteran’s accounts of in-service injuries. Although conflicting medical opinions were present, "
+   },
+   {
+    "op": "added",
+    "text": "backed up the Veteran’s reports of injuries during service. Some medical opinions disagreed, but "
+   },
+   {
+    "op": "same",
+    "text": "the preponderance of the evidence "
+   },
+   {
+    "op": "removed",
+    "text": "supported a nexus between the Veteran's "
+   },
+   {
+    "op": "added",
+    "text": "showed a link between the "
+   },
+   {
+    "op": "same",
+    "text": "current medical condition and military service. "
+   },
+   {
+    "op": "removed",
+    "text": "Therefore, "
+   },
+   {
+    "op": "added",
+    "text": "The Board gave "
+   },
+   {
+    "op": "same",
+    "text": "the benefit of the doubt "
+   },
+   {
+    "op": "removed",
+    "text": "was given to the Veteran, bolstering the case for service connection. "
+   },
+   {
+    "op": "added",
+    "text": "to the Veteran and found that service connection was supported. "
+   }
+  ],
+  "warnings": []
+ }
+]

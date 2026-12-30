@@ -1,0 +1,3864 @@
+[
+ {
+  "id": "ai-002",
+  "level": "long",
+  "seconds": 21.0,
+  "numbers_ok": true,
+  "output": "Hearing loss is among the most common sensory disorders in humans and affects approximately one to three of every thousand newborns. In developed countries, at least half of congenital and early-onset hearing loss cases are attributed to genetic causes, with most of these being nonsyndromic, which means that the hearing impairment occurs without other clinical features. More than one hundred genes have been implicated in nonsyndromic hearing loss, but variants in a single gene, GJB2, account for a remarkably large proportion of autosomal recessive hearing loss cases in many populations. GJB2, located on chromosome 13q12, encodes connexin 26, a gap junction protein expressed in the supporting cells and connective tissues of the cochlea. Connexin 26 channels permit the passage of ions and small signaling molecules between adjacent cells and are considered essential for cochlear homeostasis and development. Pathogenic variants that disrupt these channels typically result in prelingual sensorineural hearing loss, with severity that ranges from mild to profound and that may differ among individuals who have the same genotype. The spectrum of GJB2 variants shows striking differences by ancestry. The c.35delG deletion is the most common variant in people of European descent, while c.235delC occurs most frequently in East Asian populations, c.167delT is found predominantly in Ashkenazi Jews, and p.Trp24Ter is the most common variant in South Asia. These patterns are largely due to founder effects, which have substantial implications for the design of screening strategies, since assays that are limited to a small number of recurrent alleles may not detect clinically relevant variants in underrepresented groups. Universal newborn hearing screening has substantially reduced the age at which hearing loss is identified, but physiological testing cannot determine the cause of hearing loss and may not detect infants with mild or delayed-onset impairment. Genetic testing offers a complementary approach. A molecular diagnosis can clarify etiology, spare families unnecessary investigations, inform estimates of recurrence risk, and help guide decisions about hearing aids and cochlear implantation, with cochlear implantation generally yielding favorable outcomes in children with GJB2-related deafness. Questions remain regarding the optimal timing of testing, the choice between targeted genotyping and sequencing, the interpretation of variants of uncertain significance, and the ethical aspects of carrier identification. This article examines current evidence on GJB2 testing and screening and considers how it may be integrated into clinical practice.",
+  "score_before": 63,
+  "score_after": 41,
+  "iterations": 2,
+  "blocks_total": 4,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Hearing loss is "
+   },
+   {
+    "op": "removed",
+    "text": "one of "
+   },
+   {
+    "op": "added",
+    "text": "among "
+   },
+   {
+    "op": "same",
+    "text": "the most common sensory disorders in "
+   },
+   {
+    "op": "removed",
+    "text": "humans, affecting "
+   },
+   {
+    "op": "added",
+    "text": "humans and affects "
+   },
+   {
+    "op": "same",
+    "text": "approximately one to three of every thousand newborns. In developed countries, at least half of congenital and early-onset "
+   },
+   {
+    "op": "added",
+    "text": "hearing loss "
+   },
+   {
+    "op": "same",
+    "text": "cases are attributed to genetic causes, "
+   },
+   {
+    "op": "removed",
+    "text": "and "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "most of these "
+   },
+   {
+    "op": "removed",
+    "text": "are nonsyndromic, meaning that "
+   },
+   {
+    "op": "added",
+    "text": "being nonsyndromic, which means that the "
+   },
+   {
+    "op": "same",
+    "text": "hearing impairment occurs without other clinical features. "
+   },
+   {
+    "op": "removed",
+    "text": "Although more "
+   },
+   {
+    "op": "added",
+    "text": "More "
+   },
+   {
+    "op": "same",
+    "text": "than one hundred genes have been implicated in nonsyndromic hearing loss, "
+   },
+   {
+    "op": "added",
+    "text": "but "
+   },
+   {
+    "op": "same",
+    "text": "variants in a single gene, GJB2, account for a remarkably large proportion of autosomal recessive "
+   },
+   {
+    "op": "added",
+    "text": "hearing loss "
+   },
+   {
+    "op": "same",
+    "text": "cases in many populations. GJB2, located on chromosome 13q12, encodes connexin 26, a gap junction protein expressed in the supporting cells and connective tissues of the cochlea. Connexin 26 channels permit the passage of ions and small signaling molecules between adjacent cells and are considered essential for cochlear homeostasis and development. Pathogenic variants that disrupt these channels typically "
+   },
+   {
+    "op": "removed",
+    "text": "produce "
+   },
+   {
+    "op": "added",
+    "text": "result in "
+   },
+   {
+    "op": "same",
+    "text": "prelingual sensorineural hearing loss, "
+   },
+   {
+    "op": "removed",
+    "text": "although severity "
+   },
+   {
+    "op": "added",
+    "text": "with severity that "
+   },
+   {
+    "op": "same",
+    "text": "ranges from mild to profound and "
+   },
+   {
+    "op": "removed",
+    "text": "may differ even "
+   },
+   {
+    "op": "added",
+    "text": "that may differ "
+   },
+   {
+    "op": "same",
+    "text": "among individuals who "
+   },
+   {
+    "op": "removed",
+    "text": "share "
+   },
+   {
+    "op": "added",
+    "text": "have "
+   },
+   {
+    "op": "same",
+    "text": "the same genotype. The spectrum of GJB2 variants shows striking differences by ancestry. The c.35delG deletion "
+   },
+   {
+    "op": "removed",
+    "text": "predominates among "
+   },
+   {
+    "op": "added",
+    "text": "is the most common variant in "
+   },
+   {
+    "op": "same",
+    "text": "people of European descent, "
+   },
+   {
+    "op": "removed",
+    "text": "whereas c.235delC is most frequent "
+   },
+   {
+    "op": "added",
+    "text": "while c.235delC occurs most frequently "
+   },
+   {
+    "op": "same",
+    "text": "in East Asian populations, c.167delT is "
+   },
+   {
+    "op": "removed",
+    "text": "characteristic of "
+   },
+   {
+    "op": "added",
+    "text": "found predominantly in "
+   },
+   {
+    "op": "same",
+    "text": "Ashkenazi Jews, and p.Trp24Ter is "
+   },
+   {
+    "op": "removed",
+    "text": "common "
+   },
+   {
+    "op": "added",
+    "text": "the most common variant "
+   },
+   {
+    "op": "same",
+    "text": "in South Asia. These "
+   },
+   {
+    "op": "removed",
+    "text": "patterns, which largely reflect founder effects, have important "
+   },
+   {
+    "op": "added",
+    "text": "patterns are largely due to founder effects, which have substantial "
+   },
+   {
+    "op": "same",
+    "text": "implications for the design of screening strategies, since assays "
+   },
+   {
+    "op": "added",
+    "text": "that are "
+   },
+   {
+    "op": "same",
+    "text": "limited to a "
+   },
+   {
+    "op": "removed",
+    "text": "few "
+   },
+   {
+    "op": "added",
+    "text": "small number of "
+   },
+   {
+    "op": "same",
+    "text": "recurrent alleles may "
+   },
+   {
+    "op": "removed",
+    "text": "miss "
+   },
+   {
+    "op": "added",
+    "text": "not detect "
+   },
+   {
+    "op": "same",
+    "text": "clinically relevant variants in underrepresented groups. Universal newborn hearing screening has substantially "
+   },
+   {
+    "op": "removed",
+    "text": "lowered "
+   },
+   {
+    "op": "added",
+    "text": "reduced "
+   },
+   {
+    "op": "same",
+    "text": "the age at which hearing loss is identified, "
+   },
+   {
+    "op": "removed",
+    "text": "yet "
+   },
+   {
+    "op": "added",
+    "text": "but "
+   },
+   {
+    "op": "same",
+    "text": "physiological testing cannot "
+   },
+   {
+    "op": "removed",
+    "text": "establish its cause and may fail to "
+   },
+   {
+    "op": "added",
+    "text": "determine the cause of hearing loss and may not "
+   },
+   {
+    "op": "same",
+    "text": "detect infants with mild or delayed-onset impairment. Genetic testing offers a complementary approach. A molecular diagnosis can clarify etiology, spare families unnecessary investigations, inform estimates of recurrence risk, and help guide decisions about hearing aids and cochlear implantation, "
+   },
+   {
+    "op": "removed",
+    "text": "the latter of which generally yields "
+   },
+   {
+    "op": "added",
+    "text": "with cochlear implantation generally yielding "
+   },
+   {
+    "op": "same",
+    "text": "favorable outcomes in children with GJB2-related deafness. "
+   },
+   {
+    "op": "removed",
+    "text": "Nevertheless, questions "
+   },
+   {
+    "op": "added",
+    "text": "Questions "
+   },
+   {
+    "op": "same",
+    "text": "remain regarding the optimal timing of testing, the choice between targeted genotyping and "
+   },
+   {
+    "op": "removed",
+    "text": "comprehensive "
+   },
+   {
+    "op": "same",
+    "text": "sequencing, the interpretation of variants of uncertain significance, and the ethical aspects of carrier identification. This article examines current evidence on GJB2 testing and screening and considers how it may be integrated into clinical practice."
+   }
+  ],
+  "warnings": [
+   "1 of 4 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-005",
+  "level": "long",
+  "seconds": 28.0,
+  "numbers_ok": true,
+  "output": "Knee osteoarthritis (OA) is a leading cause of pain and physical disability worldwide, with cartilage loss at the center of its pathology. Magnetic resonance imaging (MRI) is the preferred method for visualizing articular cartilage, but the interpretation of cartilage on MRI varies considerably between studies. Two main approaches are in common use. Semi-quantitative scoring systems grade features such as cartilage thickness, surface integrity, signal intensity and the extent of defects on ordinal scales, usually by trained readers who assign a score to each compartment. Quantitative methods measure cartilage volume, cartilage thickness and T2 or T1rho relaxation times directly by using segmentation software that provides continuous values. Each method has its proponents, and the selection of method affects study design, sample size and interpretation of results. Supporters of semi-quantitative grading cite its simplicity and extensive history of use, as scoring systems can be applied quickly, require minimal specialized software, and have undergone validation against radiographic outcomes in multiple cohorts. The ordinal nature of these measures limits statistical power, and while reader agreement is often acceptable, it is not perfect. Small biologically relevant changes in cartilage may remain within a single grade and therefore go undetected. Quantitative measurement addresses these limitations by providing continuous outcomes that detect changes over time with greater sensitivity. Quantitative measurement is not without difficulty. Manual segmentation is labour intensive, automated tools require verification, and measurement error may be large in relation to the annual changes observed in many patients. Scanner type, field strength and sequence parameters complicate comparisons between centres, and a change detected in one protocol may not transfer to another protocol. The effectiveness of quantitative methods depends on the specific question addressed. For detecting early structural change in clinical trials, the sensitivity of quantitative methods may justify the additional cost. For routine clinical description, semi-quantitative scoring may be sufficient. This review evaluates the evidence regarding quantitative and semi-quantitative approaches, with attention to reliability, responsiveness, and predictive validity for disease progression, and examines whether a combined strategy provides the most suitable balance between precision and practicality in research and clinical care of knee OA.",
+  "score_before": 99,
+  "score_after": 55,
+  "iterations": 2,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Knee osteoarthritis (OA) is a leading cause of pain and physical disability worldwide, "
+   },
+   {
+    "op": "removed",
+    "text": "and cartilage loss sits at the centre "
+   },
+   {
+    "op": "added",
+    "text": "with cartilage loss at the center "
+   },
+   {
+    "op": "same",
+    "text": "of its pathology. Magnetic resonance imaging (MRI) "
+   },
+   {
+    "op": "removed",
+    "text": "has become the preferred tool for visualising articular cartilage, yet the way cartilage is read from these images varies considerably across studies. Two broad "
+   },
+   {
+    "op": "added",
+    "text": "is the preferred method for visualizing articular cartilage, but the interpretation of cartilage on MRI varies considerably between studies. Two main "
+   },
+   {
+    "op": "same",
+    "text": "approaches are in common use. Semi-quantitative scoring systems grade features such as cartilage thickness, surface integrity, signal intensity and the extent of defects on ordinal scales, "
+   },
+   {
+    "op": "removed",
+    "text": "typically "
+   },
+   {
+    "op": "added",
+    "text": "usually "
+   },
+   {
+    "op": "same",
+    "text": "by trained readers who assign a score to each compartment. Quantitative "
+   },
+   {
+    "op": "removed",
+    "text": "methods, by contrast, "
+   },
+   {
+    "op": "added",
+    "text": "methods "
+   },
+   {
+    "op": "same",
+    "text": "measure cartilage volume, "
+   },
+   {
+    "op": "added",
+    "text": "cartilage "
+   },
+   {
+    "op": "same",
+    "text": "thickness and T2 or T1rho relaxation times "
+   },
+   {
+    "op": "removed",
+    "text": "directly, "
+   },
+   {
+    "op": "added",
+    "text": "directly by "
+   },
+   {
+    "op": "same",
+    "text": "using segmentation software that "
+   },
+   {
+    "op": "removed",
+    "text": "produces "
+   },
+   {
+    "op": "added",
+    "text": "provides "
+   },
+   {
+    "op": "same",
+    "text": "continuous values. Each "
+   },
+   {
+    "op": "removed",
+    "text": "approach has its advocates, and the choice between them carries practical consequences for "
+   },
+   {
+    "op": "added",
+    "text": "method has its proponents, and the selection of method affects "
+   },
+   {
+    "op": "same",
+    "text": "study design, sample size and "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "interpretation of results. "
+   },
+   {
+    "op": "removed",
+    "text": "The argument for semi-quantitative grading rests largely on "
+   },
+   {
+    "op": "added",
+    "text": "Supporters of semi-quantitative grading cite "
+   },
+   {
+    "op": "same",
+    "text": "its simplicity and "
+   },
+   {
+    "op": "removed",
+    "text": "its long track record. Scoring systems are fast to apply, require little specialised "
+   },
+   {
+    "op": "added",
+    "text": "extensive history of use, as scoring systems can be applied quickly, require minimal specialized "
+   },
+   {
+    "op": "same",
+    "text": "software, and have "
+   },
+   {
+    "op": "removed",
+    "text": "been validated "
+   },
+   {
+    "op": "added",
+    "text": "undergone validation "
+   },
+   {
+    "op": "same",
+    "text": "against radiographic outcomes in "
+   },
+   {
+    "op": "removed",
+    "text": "many cohorts. However, their ordinal nature "
+   },
+   {
+    "op": "added",
+    "text": "multiple cohorts. The ordinal nature of these measures "
+   },
+   {
+    "op": "same",
+    "text": "limits statistical power, and "
+   },
+   {
+    "op": "removed",
+    "text": "reader agreement, although often acceptable, "
+   },
+   {
+    "op": "added",
+    "text": "while reader agreement is often acceptable, it "
+   },
+   {
+    "op": "same",
+    "text": "is not perfect. Small "
+   },
+   {
+    "op": "added",
+    "text": "biologically relevant "
+   },
+   {
+    "op": "same",
+    "text": "changes in cartilage "
+   },
+   {
+    "op": "removed",
+    "text": "that matter biologically may fall "
+   },
+   {
+    "op": "added",
+    "text": "may remain "
+   },
+   {
+    "op": "same",
+    "text": "within a single grade and therefore go undetected. Quantitative measurement addresses these limitations by "
+   },
+   {
+    "op": "removed",
+    "text": "offering "
+   },
+   {
+    "op": "added",
+    "text": "providing "
+   },
+   {
+    "op": "same",
+    "text": "continuous outcomes that "
+   },
+   {
+    "op": "removed",
+    "text": "are more sensitive to change over time. Yet it "
+   },
+   {
+    "op": "added",
+    "text": "detect changes over time with greater sensitivity. Quantitative measurement "
+   },
+   {
+    "op": "same",
+    "text": "is not without difficulty. "
+   },
+   {
+    "op": "removed",
+    "text": "Segmentation is labour intensive when performed manually, automated tools still "
+   },
+   {
+    "op": "added",
+    "text": "Manual segmentation is labour intensive, automated tools "
+   },
+   {
+    "op": "same",
+    "text": "require verification, and measurement error "
+   },
+   {
+    "op": "removed",
+    "text": "can be large relative "
+   },
+   {
+    "op": "added",
+    "text": "may be large in relation "
+   },
+   {
+    "op": "same",
+    "text": "to the annual changes observed in many patients. Scanner type, field strength and sequence parameters "
+   },
+   {
+    "op": "removed",
+    "text": "further "
+   },
+   {
+    "op": "same",
+    "text": "complicate comparisons between centres, and a change detected in one protocol may not transfer "
+   },
+   {
+    "op": "removed",
+    "text": "cleanly to another. Whether quantitative methods are truly more effective therefore "
+   },
+   {
+    "op": "added",
+    "text": "to another protocol. The effectiveness of quantitative methods "
+   },
+   {
+    "op": "same",
+    "text": "depends on the "
+   },
+   {
+    "op": "removed",
+    "text": "question being asked. "
+   },
+   {
+    "op": "added",
+    "text": "specific question addressed. "
+   },
+   {
+    "op": "same",
+    "text": "For detecting early structural change in clinical trials, "
+   },
+   {
+    "op": "removed",
+    "text": "their sensitivity "
+   },
+   {
+    "op": "added",
+    "text": "the sensitivity of quantitative methods "
+   },
+   {
+    "op": "same",
+    "text": "may justify the additional cost. For routine clinical description, semi-quantitative scoring may "
+   },
+   {
+    "op": "removed",
+    "text": "suffice. This review examines the evidence on both approaches, focusing on reliability, responsiveness "
+   },
+   {
+    "op": "added",
+    "text": "be sufficient. This review evaluates the evidence regarding quantitative and semi-quantitative approaches, with attention to reliability, responsiveness, "
+   },
+   {
+    "op": "same",
+    "text": "and predictive validity for disease progression, and "
+   },
+   {
+    "op": "removed",
+    "text": "asks "
+   },
+   {
+    "op": "added",
+    "text": "examines "
+   },
+   {
+    "op": "same",
+    "text": "whether a combined strategy "
+   },
+   {
+    "op": "removed",
+    "text": "offers the best balance of "
+   },
+   {
+    "op": "added",
+    "text": "provides the most suitable balance between "
+   },
+   {
+    "op": "same",
+    "text": "precision and practicality in "
+   },
+   {
+    "op": "removed",
+    "text": "knee OA research and care. "
+   },
+   {
+    "op": "added",
+    "text": "research and clinical care of knee OA. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-008",
+  "level": "long",
+  "seconds": 15.7,
+  "numbers_ok": true,
+  "output": "Tinnitus is the perception of sound without a corresponding external acoustic source and affects approximately one in seven adults, with a meaningful minority experiencing impairment in sleep, concentration, and emotional well-being. Tinnitus has traditionally been considered an otological symptom that arises from cochlear damage, in which central auditory networks amplify or reorganize activity in response to reduced peripheral input. This explanation accounts for many patients with tinnitus but does not explain cases in which hearing is essentially normal or cases in which individuals can alter the loudness or pitch of their tinnitus by clenching the jaw, moving the neck, or pressing on muscles of the head. Observations of this type have led to the concept of somatic tinnitus, in which signals originating from the musculoskeletal system modulate or generate the auditory percept. Temporomandibular joint dysfunction is regarded as one of the most plausible and clinically relevant contributors among somatic factors. People with temporomandibular disorders report tinnitus considerably more often than those without temporomandibular disorders. Several anatomical and neurophysiological mechanisms have been proposed, including convergence of trigeminal afferents on the dorsal cochlear nucleus, shared innervation of the masticatory muscles and the tensor tympani, and ligamentous connections between the temporomandibular joint and the middle ear. Association does not establish causation. Both conditions are common, and both are influenced by stress, anxiety, and sleep disturbance. Published studies differ widely in their diagnostic criteria. Somatic disorders, and temporomandibular dysfunction in particular, should be considered systematically in the assessment of tinnitus, because they identify a subgroup in whom targeted conservative treatment may offer benefit that conventional audiological management alone would not achieve.",
+  "score_before": 67,
+  "score_after": 25,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "removed",
+    "text": "Tinnitus, "
+   },
+   {
+    "op": "added",
+    "text": "Tinnitus is "
+   },
+   {
+    "op": "same",
+    "text": "the perception of sound "
+   },
+   {
+    "op": "removed",
+    "text": "in the absence of "
+   },
+   {
+    "op": "added",
+    "text": "without "
+   },
+   {
+    "op": "same",
+    "text": "a corresponding external acoustic "
+   },
+   {
+    "op": "removed",
+    "text": "source, affects roughly "
+   },
+   {
+    "op": "added",
+    "text": "source and affects approximately "
+   },
+   {
+    "op": "same",
+    "text": "one in seven "
+   },
+   {
+    "op": "removed",
+    "text": "adults and, in a meaningful minority, impairs "
+   },
+   {
+    "op": "added",
+    "text": "adults, with a meaningful minority experiencing impairment in "
+   },
+   {
+    "op": "same",
+    "text": "sleep, concentration, and emotional well-being. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "Tinnitus "
+   },
+   {
+    "op": "same",
+    "text": "has traditionally been "
+   },
+   {
+    "op": "removed",
+    "text": "regarded as "
+   },
+   {
+    "op": "added",
+    "text": "considered "
+   },
+   {
+    "op": "same",
+    "text": "an otological symptom "
+   },
+   {
+    "op": "removed",
+    "text": "arising "
+   },
+   {
+    "op": "added",
+    "text": "that arises "
+   },
+   {
+    "op": "same",
+    "text": "from cochlear damage, "
+   },
+   {
+    "op": "removed",
+    "text": "with "
+   },
+   {
+    "op": "added",
+    "text": "in which "
+   },
+   {
+    "op": "same",
+    "text": "central auditory networks "
+   },
+   {
+    "op": "removed",
+    "text": "amplifying or reorganizing their "
+   },
+   {
+    "op": "added",
+    "text": "amplify or reorganize "
+   },
+   {
+    "op": "same",
+    "text": "activity in response to reduced peripheral input. This "
+   },
+   {
+    "op": "removed",
+    "text": "account, while persuasive for many patients, "
+   },
+   {
+    "op": "added",
+    "text": "explanation accounts for many patients with tinnitus but "
+   },
+   {
+    "op": "same",
+    "text": "does not explain "
+   },
+   {
+    "op": "removed",
+    "text": "those whose "
+   },
+   {
+    "op": "added",
+    "text": "cases in which "
+   },
+   {
+    "op": "same",
+    "text": "hearing is essentially "
+   },
+   {
+    "op": "removed",
+    "text": "normal, nor those who can change "
+   },
+   {
+    "op": "added",
+    "text": "normal or cases in which individuals can alter "
+   },
+   {
+    "op": "same",
+    "text": "the loudness or pitch of their tinnitus by clenching the jaw, moving the neck, or pressing on "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "muscles of the head. "
+   },
+   {
+    "op": "removed",
+    "text": "Such observations "
+   },
+   {
+    "op": "added",
+    "text": "Observations of this type "
+   },
+   {
+    "op": "same",
+    "text": "have led to the concept of somatic tinnitus, in which signals "
+   },
+   {
+    "op": "added",
+    "text": "originating "
+   },
+   {
+    "op": "same",
+    "text": "from the musculoskeletal system modulate or "
+   },
+   {
+    "op": "removed",
+    "text": "even "
+   },
+   {
+    "op": "same",
+    "text": "generate the auditory percept. Temporomandibular joint dysfunction is "
+   },
+   {
+    "op": "removed",
+    "text": "among "
+   },
+   {
+    "op": "added",
+    "text": "regarded as one of "
+   },
+   {
+    "op": "same",
+    "text": "the most plausible and clinically relevant "
+   },
+   {
+    "op": "removed",
+    "text": "of these somatic contributors. Tinnitus is reported "
+   },
+   {
+    "op": "added",
+    "text": "contributors among somatic factors. People with temporomandibular disorders report tinnitus "
+   },
+   {
+    "op": "same",
+    "text": "considerably more often "
+   },
+   {
+    "op": "removed",
+    "text": "by people with temporomandibular disorders than by those without them, and several "
+   },
+   {
+    "op": "added",
+    "text": "than those without temporomandibular disorders. Several "
+   },
+   {
+    "op": "same",
+    "text": "anatomical and neurophysiological "
+   },
+   {
+    "op": "removed",
+    "text": "links "
+   },
+   {
+    "op": "added",
+    "text": "mechanisms "
+   },
+   {
+    "op": "same",
+    "text": "have been proposed, including convergence of trigeminal afferents on the dorsal cochlear nucleus, shared innervation of the masticatory muscles and the tensor tympani, and ligamentous connections between the "
+   },
+   {
+    "op": "added",
+    "text": "temporomandibular "
+   },
+   {
+    "op": "same",
+    "text": "joint and the middle ear. "
+   },
+   {
+    "op": "removed",
+    "text": "Nevertheless, association "
+   },
+   {
+    "op": "added",
+    "text": "Association "
+   },
+   {
+    "op": "same",
+    "text": "does not establish causation. Both conditions are common, "
+   },
+   {
+    "op": "added",
+    "text": "and "
+   },
+   {
+    "op": "same",
+    "text": "both are influenced by stress, anxiety, and sleep "
+   },
+   {
+    "op": "removed",
+    "text": "disturbance, and published "
+   },
+   {
+    "op": "added",
+    "text": "disturbance. Published "
+   },
+   {
+    "op": "same",
+    "text": "studies differ widely in their diagnostic criteria. "
+   },
+   {
+    "op": "removed",
+    "text": "We argue that somatic "
+   },
+   {
+    "op": "added",
+    "text": "Somatic "
+   },
+   {
+    "op": "same",
+    "text": "disorders, and temporomandibular dysfunction in particular, should be considered systematically in the assessment of tinnitus, because they identify a subgroup in whom "
+   },
+   {
+    "op": "removed",
+    "text": "targeted, "
+   },
+   {
+    "op": "added",
+    "text": "targeted "
+   },
+   {
+    "op": "same",
+    "text": "conservative treatment may offer "
+   },
+   {
+    "op": "removed",
+    "text": "genuine "
+   },
+   {
+    "op": "same",
+    "text": "benefit that conventional audiological management alone would "
+   },
+   {
+    "op": "removed",
+    "text": "miss. "
+   },
+   {
+    "op": "added",
+    "text": "not achieve. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-011",
+  "level": "long",
+  "seconds": 22.1,
+  "numbers_ok": true,
+  "output": "Postlaparoscopic shoulder pain is a common and often underappreciated complication of laparoscopic surgery that typically results from residual carbon dioxide insufflated into the peritoneal cavity, which irritates the diaphragm and refers pain along the phrenic nerve pathway to the ipsilateral shoulder. The discomfort is usually self-limiting and resolves within several days, but a substantial minority of patients experience pain severe enough to delay mobilization, prolong hospital stay, and reduce satisfaction with an otherwise minimally invasive procedure. Conventional management relies on nonsteroidal anti-inflammatory drugs, opioid analgesics, and positional measures, which do not provide uniformly effective relief and may result in adverse effects that are undesirable in the postoperative period. Complementary medicine has attracted growing interest as an adjunct to standard care in this context. Acupuncture is one of the most widely practiced traditional therapies, and acupuncture has been investigated for a range of acute and chronic pain conditions. The potential of acupuncture to modulate nociceptive signaling offers a plausible rationale for the use of acupuncture in this setting. Proposed mechanisms of acupuncture include stimulation of endogenous opioid release, alteration of central pain processing, and reduction of local inflammatory mediators. Clinical evidence remains heterogeneous, and this heterogeneity is compounded by variation in acupoint selection, in stimulation technique, in timing of treatment, and in outcome measures, which complicate direct comparison across studies. The integration of acupuncture into perioperative pathways requires careful evaluation rather than assumption. Uncertainty persists about the comparative efficacy of acupuncture, the most appropriate protocol for acupuncture, and the cost-effectiveness of acupuncture relative to established analgesic strategies. This article examines existing evidence on the use of acupuncture for postlaparoscopic shoulder pain, with particular attention to the methodological quality of available studies, the clinical applicability of acupuncture in this setting, and the implications of these findings for routine clinical practice.",
+  "score_before": 93,
+  "score_after": 19,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Postlaparoscopic shoulder pain is a common and often underappreciated complication of laparoscopic "
+   },
+   {
+    "op": "removed",
+    "text": "surgery. It typically arises "
+   },
+   {
+    "op": "added",
+    "text": "surgery that typically results "
+   },
+   {
+    "op": "same",
+    "text": "from residual carbon dioxide insufflated into the peritoneal cavity, which irritates the diaphragm and refers pain along the phrenic nerve pathway to the ipsilateral shoulder. "
+   },
+   {
+    "op": "removed",
+    "text": "Although the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "discomfort is usually self-limiting and resolves within several days, "
+   },
+   {
+    "op": "added",
+    "text": "but "
+   },
+   {
+    "op": "same",
+    "text": "a substantial minority of patients experience pain severe enough to delay mobilization, prolong hospital stay, and reduce satisfaction with an otherwise minimally invasive procedure. Conventional management relies "
+   },
+   {
+    "op": "removed",
+    "text": "chiefly "
+   },
+   {
+    "op": "same",
+    "text": "on nonsteroidal anti-inflammatory drugs, opioid analgesics, and positional measures, "
+   },
+   {
+    "op": "removed",
+    "text": "yet these approaches are not uniformly effective and may carry "
+   },
+   {
+    "op": "added",
+    "text": "which do not provide uniformly effective relief and may result in "
+   },
+   {
+    "op": "same",
+    "text": "adverse effects that are undesirable in the postoperative period. "
+   },
+   {
+    "op": "removed",
+    "text": "In this context, complementary "
+   },
+   {
+    "op": "added",
+    "text": "Complementary "
+   },
+   {
+    "op": "same",
+    "text": "medicine has attracted growing interest as an adjunct to standard "
+   },
+   {
+    "op": "removed",
+    "text": "care. Acupuncture, "
+   },
+   {
+    "op": "added",
+    "text": "care in this context. Acupuncture is "
+   },
+   {
+    "op": "same",
+    "text": "one of the most widely practiced traditional therapies, "
+   },
+   {
+    "op": "added",
+    "text": "and acupuncture "
+   },
+   {
+    "op": "same",
+    "text": "has been investigated for a range of acute and chronic pain "
+   },
+   {
+    "op": "removed",
+    "text": "conditions, and its potential "
+   },
+   {
+    "op": "added",
+    "text": "conditions. The potential of acupuncture "
+   },
+   {
+    "op": "same",
+    "text": "to modulate nociceptive signaling offers a plausible rationale for "
+   },
+   {
+    "op": "removed",
+    "text": "its use "
+   },
+   {
+    "op": "added",
+    "text": "the use of acupuncture "
+   },
+   {
+    "op": "same",
+    "text": "in this setting. Proposed mechanisms "
+   },
+   {
+    "op": "removed",
+    "text": "include the "
+   },
+   {
+    "op": "added",
+    "text": "of acupuncture include "
+   },
+   {
+    "op": "same",
+    "text": "stimulation of endogenous opioid release, alteration of central pain processing, and reduction of local inflammatory mediators. Clinical "
+   },
+   {
+    "op": "removed",
+    "text": "evidence, however, remains heterogeneous, with "
+   },
+   {
+    "op": "added",
+    "text": "evidence remains heterogeneous, and this heterogeneity is compounded by "
+   },
+   {
+    "op": "same",
+    "text": "variation in acupoint selection, "
+   },
+   {
+    "op": "removed",
+    "text": "stimulation technique, "
+   },
+   {
+    "op": "added",
+    "text": "in stimulation technique, in "
+   },
+   {
+    "op": "same",
+    "text": "timing of treatment, and "
+   },
+   {
+    "op": "removed",
+    "text": "outcome measures complicating "
+   },
+   {
+    "op": "added",
+    "text": "in outcome measures, which complicate "
+   },
+   {
+    "op": "same",
+    "text": "direct comparison across studies. The integration of acupuncture into perioperative pathways "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "requires careful evaluation rather than assumption. "
+   },
+   {
+    "op": "removed",
+    "text": "Questions persist regarding its comparative efficacy, optimal protocol, and cost-effectiveness "
+   },
+   {
+    "op": "added",
+    "text": "Uncertainty persists about the comparative efficacy of acupuncture, the most appropriate protocol for acupuncture, and the cost-effectiveness of acupuncture "
+   },
+   {
+    "op": "same",
+    "text": "relative to established analgesic strategies. This article "
+   },
+   {
+    "op": "removed",
+    "text": "addresses these questions by examining "
+   },
+   {
+    "op": "added",
+    "text": "examines "
+   },
+   {
+    "op": "same",
+    "text": "existing evidence on "
+   },
+   {
+    "op": "added",
+    "text": "the use of "
+   },
+   {
+    "op": "same",
+    "text": "acupuncture for postlaparoscopic shoulder pain, with particular attention to "
+   },
+   {
+    "op": "removed",
+    "text": "methodological quality, clinical applicability, "
+   },
+   {
+    "op": "added",
+    "text": "the methodological quality of available studies, the clinical applicability of acupuncture in this setting, "
+   },
+   {
+    "op": "same",
+    "text": "and the implications "
+   },
+   {
+    "op": "removed",
+    "text": "for routine "
+   },
+   {
+    "op": "added",
+    "text": "of these findings for routine clinical "
+   },
+   {
+    "op": "same",
+    "text": "practice."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-014",
+  "level": "long",
+  "seconds": 17.6,
+  "numbers_ok": true,
+  "output": "Low back pain is one of the leading causes of years lived with disability worldwide and places a heavy burden on health care systems and labor productivity in Japan and North America. In Japan, where the population is among the oldest in the world, back pain consistently ranks as one of the most frequent physical complaints reported in national surveys. In the United States and Canada, low back pain is one of the most common reasons for seeking medical care and is a major contributor to work absence and health expenditure. Although the condition occurs in all regions, the methods used to evaluate and manage it differ considerably between these regions. These differences result in part from the organization of health care in each region. In Japan, the universal insurance system permits patients to consult specialists directly, and many individuals with back pain first see an orthopedic surgeon. Access to radiography and magnetic resonance imaging is rapid and relatively inexpensive in Japan, and imaging is commonly obtained at an early visit. In North America, initial care is more often provided by primary care physicians or chiropractors, and clinical practice guidelines do not support routine imaging unless features are present that suggest serious underlying disease. Adherence to these recommendations is far from complete. Therapeutic approaches are not uniform. Japanese patients frequently receive nonsteroidal anti-inflammatory drugs, topical patches, physical modalities such as heat and traction, and injections, and some seek acupuncture or judo therapy. North American guidelines increasingly emphasize patient education, continued activity, exercise, and psychologically informed care as first-line measures, with less emphasis on medication. The use of opioids has historically been far greater in North America than in Japan, which has prompted substantial concern and policy change. Rates and indications for spinal surgery vary, and cultural beliefs regarding pain, expectations concerning rest and recovery, and financial incentives may influence the decisions of patients and clinicians. Direct comparisons are limited, and it is uncertain whether differences in practice result in meaningful differences in pain, function, or return to work. In this article, we compare the diagnosis and treatment of low back pain in Japan and North America with the aim of identifying areas in which each system may benefit from the other.",
+  "score_before": 75,
+  "score_after": 24,
+  "iterations": 0,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Low back pain is "
+   },
+   {
+    "op": "removed",
+    "text": "among "
+   },
+   {
+    "op": "added",
+    "text": "one of "
+   },
+   {
+    "op": "same",
+    "text": "the leading causes of years lived with disability worldwide and "
+   },
+   {
+    "op": "removed",
+    "text": "imposes "
+   },
+   {
+    "op": "added",
+    "text": "places "
+   },
+   {
+    "op": "same",
+    "text": "a heavy burden on health care systems and labor productivity in "
+   },
+   {
+    "op": "removed",
+    "text": "both "
+   },
+   {
+    "op": "same",
+    "text": "Japan and North America. In Japan, where the population is among the oldest in the world, back pain consistently ranks "
+   },
+   {
+    "op": "removed",
+    "text": "among "
+   },
+   {
+    "op": "added",
+    "text": "as one of "
+   },
+   {
+    "op": "same",
+    "text": "the most frequent physical complaints reported in national surveys. In the United States and Canada, "
+   },
+   {
+    "op": "removed",
+    "text": "it is likewise "
+   },
+   {
+    "op": "added",
+    "text": "low back pain is "
+   },
+   {
+    "op": "same",
+    "text": "one of the most common reasons for seeking medical care and "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "a major contributor to work absence and health expenditure. Although the condition "
+   },
+   {
+    "op": "removed",
+    "text": "is universal, the ways in which it is evaluated and managed appear to "
+   },
+   {
+    "op": "added",
+    "text": "occurs in all regions, the methods used to evaluate and manage it "
+   },
+   {
+    "op": "same",
+    "text": "differ considerably between these regions. "
+   },
+   {
+    "op": "removed",
+    "text": "Such differences arise partly "
+   },
+   {
+    "op": "added",
+    "text": "These differences result in part "
+   },
+   {
+    "op": "same",
+    "text": "from the organization of health "
+   },
+   {
+    "op": "removed",
+    "text": "care. Japan's "
+   },
+   {
+    "op": "added",
+    "text": "care in each region. In Japan, the "
+   },
+   {
+    "op": "same",
+    "text": "universal insurance system "
+   },
+   {
+    "op": "removed",
+    "text": "allows "
+   },
+   {
+    "op": "added",
+    "text": "permits "
+   },
+   {
+    "op": "same",
+    "text": "patients to consult specialists directly, and many "
+   },
+   {
+    "op": "removed",
+    "text": "people "
+   },
+   {
+    "op": "added",
+    "text": "individuals "
+   },
+   {
+    "op": "same",
+    "text": "with back pain "
+   },
+   {
+    "op": "removed",
+    "text": "present first to "
+   },
+   {
+    "op": "added",
+    "text": "first see "
+   },
+   {
+    "op": "same",
+    "text": "an orthopedic surgeon. Access to radiography and magnetic resonance imaging is rapid and relatively "
+   },
+   {
+    "op": "removed",
+    "text": "inexpensive, "
+   },
+   {
+    "op": "added",
+    "text": "inexpensive in Japan, "
+   },
+   {
+    "op": "same",
+    "text": "and imaging is "
+   },
+   {
+    "op": "removed",
+    "text": "often "
+   },
+   {
+    "op": "added",
+    "text": "commonly "
+   },
+   {
+    "op": "same",
+    "text": "obtained at an early visit. In North America, "
+   },
+   {
+    "op": "removed",
+    "text": "by contrast, "
+   },
+   {
+    "op": "same",
+    "text": "initial care is more often provided by primary care physicians or chiropractors, and clinical practice guidelines "
+   },
+   {
+    "op": "removed",
+    "text": "discourage routine imaging in the absence of features suggesting "
+   },
+   {
+    "op": "added",
+    "text": "do not support routine imaging unless features are present that suggest "
+   },
+   {
+    "op": "same",
+    "text": "serious underlying disease. Adherence to these "
+   },
+   {
+    "op": "removed",
+    "text": "recommendations, however, "
+   },
+   {
+    "op": "added",
+    "text": "recommendations "
+   },
+   {
+    "op": "same",
+    "text": "is far from complete. Therapeutic approaches "
+   },
+   {
+    "op": "removed",
+    "text": "also diverge. "
+   },
+   {
+    "op": "added",
+    "text": "are not uniform. "
+   },
+   {
+    "op": "same",
+    "text": "Japanese patients frequently receive nonsteroidal anti-inflammatory drugs, topical patches, physical modalities such as heat and traction, and injections, and some seek acupuncture or judo therapy. North American guidelines increasingly emphasize patient education, continued activity, exercise, and psychologically informed care as first-line measures, with "
+   },
+   {
+    "op": "removed",
+    "text": "medication playing a secondary role. "
+   },
+   {
+    "op": "added",
+    "text": "less emphasis on medication. "
+   },
+   {
+    "op": "same",
+    "text": "The use of opioids has historically been far greater in North America than in Japan, "
+   },
+   {
+    "op": "removed",
+    "text": "a pattern that "
+   },
+   {
+    "op": "added",
+    "text": "which "
+   },
+   {
+    "op": "same",
+    "text": "has prompted substantial concern and policy change. Rates and indications for spinal surgery "
+   },
+   {
+    "op": "removed",
+    "text": "vary as well. Cultural beliefs about pain, expectations regarding "
+   },
+   {
+    "op": "added",
+    "text": "vary, and cultural beliefs regarding pain, expectations concerning "
+   },
+   {
+    "op": "same",
+    "text": "rest and recovery, and financial incentives may "
+   },
+   {
+    "op": "removed",
+    "text": "further shape "
+   },
+   {
+    "op": "added",
+    "text": "influence "
+   },
+   {
+    "op": "same",
+    "text": "the decisions of patients and clinicians. Direct comparisons "
+   },
+   {
+    "op": "removed",
+    "text": "remain "
+   },
+   {
+    "op": "added",
+    "text": "are "
+   },
+   {
+    "op": "same",
+    "text": "limited, and it is uncertain whether "
+   },
+   {
+    "op": "removed",
+    "text": "these "
+   },
+   {
+    "op": "same",
+    "text": "differences in practice "
+   },
+   {
+    "op": "removed",
+    "text": "translate into "
+   },
+   {
+    "op": "added",
+    "text": "result in "
+   },
+   {
+    "op": "same",
+    "text": "meaningful differences in pain, function, or return to work. In this article, we compare the diagnosis and treatment of low back pain in Japan and North "
+   },
+   {
+    "op": "removed",
+    "text": "America, "
+   },
+   {
+    "op": "added",
+    "text": "America "
+   },
+   {
+    "op": "same",
+    "text": "with the aim of identifying areas in which each "
+   },
+   {
+    "op": "removed",
+    "text": "may learn "
+   },
+   {
+    "op": "added",
+    "text": "system may benefit "
+   },
+   {
+    "op": "same",
+    "text": "from the other."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-017",
+  "level": "long",
+  "seconds": 8.2,
+  "numbers_ok": true,
+  "output": "Low back pain (LBP) is one of the most common musculoskeletal complaints encountered in clinical practice and is one of the leading causes of years lived with disability worldwide. Non-specific LBP, which is defined as pain in the lumbar region without an identifiable pathoanatomical cause such as fracture, infection, malignancy or radicular compression, accounts for the large majority of cases. The prevalence of LBP varies widely between studies, which reflects differences in case definition, recall period and the populations sampled. Point prevalence estimates of LBP in general adult populations commonly fall between 10 and 30 percent, while lifetime prevalence of LBP is considerably higher, and most people report at least one episode of LBP by midlife. The prevalence of LBP is not evenly distributed, with occupational groups that involve heavy lifting, prolonged sitting or repetitive bending showing elevated rates of LBP, as well as older adults and women in several cohorts. Socioeconomic position, psychological distress and physical inactivity are repeatedly associated with both the onset and persistence of LBP. In low- and middle-income countries, data on LBP remain sparse, and the burden of LBP is often underestimated because of limited access to health services and the absence of routine surveillance. Studies conducted in low- and middle-income countries also tend to rely on smaller samples and heterogeneous measures, which complicates direct comparison with high-income populations. The impact of non-specific LBP extends well beyond the experience of pain. Low back pain (LBP) is a major contributor to work absence, reduced productivity and early retirement, and it generates substantial direct costs through primary care visits, imaging, medication and rehabilitation. For many individuals, LBP becomes recurrent or chronic, with fluctuating disability that is poorly predicted by the initial presentation. Quality of life, sleep and mood are frequently affected in individuals with LBP, and the interaction between pain and psychosocial factors is increasingly recognised as central to outcome. Despite this considerable burden, the evidence base for effective management of LBP remains modest, and clinical guidance has shifted towards reassurance, staying active and self-management. This section reviews current estimates of the prevalence of LBP across populations and examines the consequences of non-specific LBP for individuals and health systems, with the aim of clarifying where further research is most needed.",
+  "score_before": 95,
+  "score_after": 9,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Low back pain (LBP) is "
+   },
+   {
+    "op": "removed",
+    "text": "among "
+   },
+   {
+    "op": "added",
+    "text": "one of "
+   },
+   {
+    "op": "same",
+    "text": "the most common musculoskeletal complaints encountered in clinical practice and "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "one of the leading causes of years lived with disability worldwide. Non-specific LBP, "
+   },
+   {
+    "op": "added",
+    "text": "which is "
+   },
+   {
+    "op": "same",
+    "text": "defined as pain in the lumbar region without an identifiable pathoanatomical cause such as fracture, infection, malignancy or radicular compression, accounts for the large majority of cases. "
+   },
+   {
+    "op": "removed",
+    "text": "Its prevalence "
+   },
+   {
+    "op": "added",
+    "text": "The prevalence of LBP "
+   },
+   {
+    "op": "same",
+    "text": "varies widely between studies, "
+   },
+   {
+    "op": "removed",
+    "text": "reflecting "
+   },
+   {
+    "op": "added",
+    "text": "which reflects "
+   },
+   {
+    "op": "same",
+    "text": "differences in case definition, recall period and the populations sampled. Point prevalence estimates "
+   },
+   {
+    "op": "added",
+    "text": "of LBP "
+   },
+   {
+    "op": "same",
+    "text": "in general adult populations commonly fall between "
+   },
+   {
+    "op": "removed",
+    "text": "roughly "
+   },
+   {
+    "op": "same",
+    "text": "10 and 30 percent, while lifetime prevalence "
+   },
+   {
+    "op": "added",
+    "text": "of LBP "
+   },
+   {
+    "op": "same",
+    "text": "is considerably higher, and most people report at least one episode "
+   },
+   {
+    "op": "removed",
+    "text": "by midlife. Prevalence "
+   },
+   {
+    "op": "added",
+    "text": "of LBP by midlife. The prevalence of LBP "
+   },
+   {
+    "op": "same",
+    "text": "is not evenly "
+   },
+   {
+    "op": "removed",
+    "text": "distributed. Occupational groups involving "
+   },
+   {
+    "op": "added",
+    "text": "distributed, with occupational groups that involve "
+   },
+   {
+    "op": "same",
+    "text": "heavy lifting, prolonged sitting or repetitive bending "
+   },
+   {
+    "op": "removed",
+    "text": "show elevated rates, as do "
+   },
+   {
+    "op": "added",
+    "text": "showing elevated rates of LBP, as well as "
+   },
+   {
+    "op": "same",
+    "text": "older adults and women in several cohorts. Socioeconomic position, psychological distress and physical inactivity are repeatedly associated with both "
+   },
+   {
+    "op": "removed",
+    "text": "onset and persistence. "
+   },
+   {
+    "op": "added",
+    "text": "the onset and persistence of LBP. "
+   },
+   {
+    "op": "same",
+    "text": "In low- and middle-income countries, data "
+   },
+   {
+    "op": "added",
+    "text": "on LBP "
+   },
+   {
+    "op": "same",
+    "text": "remain sparse, and the burden "
+   },
+   {
+    "op": "added",
+    "text": "of LBP "
+   },
+   {
+    "op": "same",
+    "text": "is often underestimated because of limited access to health services and the absence of routine surveillance. Studies conducted in "
+   },
+   {
+    "op": "removed",
+    "text": "these settings "
+   },
+   {
+    "op": "added",
+    "text": "low- and middle-income countries "
+   },
+   {
+    "op": "same",
+    "text": "also tend to rely on smaller samples and heterogeneous measures, which complicates direct comparison with high-income populations. The impact of non-specific LBP extends well beyond the experience of pain. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "Low back pain (LBP) "
+   },
+   {
+    "op": "same",
+    "text": "is a major contributor to work absence, reduced productivity and early retirement, and it generates substantial direct costs through primary care visits, imaging, medication and rehabilitation. For many "
+   },
+   {
+    "op": "removed",
+    "text": "individuals the condition "
+   },
+   {
+    "op": "added",
+    "text": "individuals, LBP "
+   },
+   {
+    "op": "same",
+    "text": "becomes recurrent or chronic, with fluctuating disability that is poorly predicted by the initial presentation. Quality of life, sleep and mood are frequently "
+   },
+   {
+    "op": "removed",
+    "text": "affected, "
+   },
+   {
+    "op": "added",
+    "text": "affected in individuals with LBP, "
+   },
+   {
+    "op": "same",
+    "text": "and the interaction between pain and psychosocial factors is increasingly recognised as central to outcome. Despite this considerable burden, the evidence base for effective management "
+   },
+   {
+    "op": "added",
+    "text": "of LBP "
+   },
+   {
+    "op": "same",
+    "text": "remains modest, and clinical guidance has shifted towards reassurance, staying active and self-management. This section reviews current estimates of "
+   },
+   {
+    "op": "removed",
+    "text": "prevalence "
+   },
+   {
+    "op": "added",
+    "text": "the prevalence of LBP "
+   },
+   {
+    "op": "same",
+    "text": "across populations and examines the consequences of non-specific LBP for individuals and health systems, with the aim of clarifying where further research is most needed."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-020",
+  "level": "long",
+  "seconds": 7.0,
+  "numbers_ok": true,
+  "output": "The Veteran requests payment or reimbursement for unauthorized medical expenses incurred at a private facility. When the VA has not authorized private care in advance, reimbursement may be available under 38 U.S.C. § 1728 if the treatment is related to a service-connected disability, or under 38 U.S.C. § 1725 if the treatment is for emergency care of a nonservice-connected condition. In either case, the evidence must show that the care was provided in a medical emergency of such nature that a prudent layperson would reasonably expect that delay in seeking immediate medical attention would be hazardous to life or health, and that a VA facility or other Federal facility was not feasibly available. Section 1725 imposes further conditions, including that the Veteran was enrolled in the VA health care system, had received VA care within the preceding 24 months, and was financially liable to the provider. The Board finds that the criteria are met. The record reflects that the Veteran presented to the private emergency department with acute chest pain and shortness of breath. Although testing did not reveal a cardiac event, the prudent layperson standard turns on the symptoms as they appeared at the time, not on the final diagnosis. A reasonable person experiencing such symptoms would expect that a delay could be life threatening. The evidence indicates that the nearest VA medical center was considerably farther away than the private facility and that it would not have been reasonable to attempt travel to the VA medical center. Resolving reasonable doubt in the Veteran's favor, the Board concludes that payment or reimbursement is warranted for the emergency treatment provided until the point at which the Veteran could have been safely transferred to a VA facility.",
+  "score_before": 43,
+  "score_after": 17,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "seeks "
+   },
+   {
+    "op": "added",
+    "text": "requests "
+   },
+   {
+    "op": "same",
+    "text": "payment or reimbursement for unauthorized medical expenses incurred at a private facility. When "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "VA has not authorized private care in advance, reimbursement may "
+   },
+   {
+    "op": "removed",
+    "text": "nonetheless "
+   },
+   {
+    "op": "same",
+    "text": "be available under 38 U.S.C. § 1728 "
+   },
+   {
+    "op": "removed",
+    "text": "for treatment related to "
+   },
+   {
+    "op": "added",
+    "text": "if the treatment is related to a "
+   },
+   {
+    "op": "same",
+    "text": "service-connected disability, or under 38 U.S.C. § 1725 "
+   },
+   {
+    "op": "removed",
+    "text": "for emergency treatment of nonservice-connected conditions. Under either provision, "
+   },
+   {
+    "op": "added",
+    "text": "if the treatment is for emergency care of a nonservice-connected condition. In either case, "
+   },
+   {
+    "op": "same",
+    "text": "the evidence must show that the care was "
+   },
+   {
+    "op": "removed",
+    "text": "rendered "
+   },
+   {
+    "op": "added",
+    "text": "provided "
+   },
+   {
+    "op": "same",
+    "text": "in a medical emergency of such nature that a prudent layperson would reasonably expect that delay in seeking immediate "
+   },
+   {
+    "op": "added",
+    "text": "medical "
+   },
+   {
+    "op": "same",
+    "text": "attention would be hazardous to life or health, and that a VA "
+   },
+   {
+    "op": "added",
+    "text": "facility "
+   },
+   {
+    "op": "same",
+    "text": "or other Federal facility was not feasibly available. Section 1725 imposes further conditions, including that the Veteran was enrolled in the VA health care system, had received VA care within the preceding 24 months, and was financially liable to the provider. The Board finds that the criteria are met. The record reflects that the Veteran presented to the private emergency department with acute chest pain and shortness of breath. Although testing "
+   },
+   {
+    "op": "removed",
+    "text": "ultimately "
+   },
+   {
+    "op": "same",
+    "text": "did not reveal a cardiac event, the prudent layperson standard turns on the symptoms as they appeared at the time, not on the final diagnosis. A reasonable person experiencing such symptoms would expect that "
+   },
+   {
+    "op": "added",
+    "text": "a "
+   },
+   {
+    "op": "same",
+    "text": "delay could be life threatening. The evidence "
+   },
+   {
+    "op": "removed",
+    "text": "further "
+   },
+   {
+    "op": "same",
+    "text": "indicates that the nearest VA medical center was considerably farther away than the private "
+   },
+   {
+    "op": "removed",
+    "text": "facility, "
+   },
+   {
+    "op": "added",
+    "text": "facility "
+   },
+   {
+    "op": "same",
+    "text": "and that it would not have been reasonable to attempt "
+   },
+   {
+    "op": "removed",
+    "text": "that trip. "
+   },
+   {
+    "op": "added",
+    "text": "travel to the VA medical center. "
+   },
+   {
+    "op": "same",
+    "text": "Resolving reasonable doubt in the Veteran's favor, the Board concludes that payment or reimbursement is warranted for the emergency treatment provided until the point at which the Veteran could have been safely transferred to a VA facility."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-023",
+  "level": "long",
+  "seconds": 11.8,
+  "numbers_ok": true,
+  "output": "The Board has reviewed the Veteran's assertion that his service-connected disabilities merit an increased disability rating and entitlement to a total disability rating based on individual unemployability (TDIU). Consistent with the governing regulations, the assignment of a schedular rating is determined by applying the criteria contained in the Schedule for Rating Disabilities to the symptoms and functional impairment documented in the medical evidence of record. The criteria for a higher rating are met only when the disability picture more nearly approximates the requirements for the next-higher level, and if there is reasonable doubt present, that doubt is resolved in the Veteran's favor. The evaluation must take into account the entire history of the disability, and the Board is required to assess the impact of pain, weakness, fatigue, and incoordination on functional ability during flare-ups and with repeated use over time. TDIU is not considered a separate disability but is a method of compensating a Veteran who is unable to secure or follow a substantially gainful occupation due to service-connected disabilities. Entitlement to TDIU requires at least one service-connected disability rated at 60 percent or higher, or two or more service-connected disabilities with at least one rated at 40 percent or higher and a combined rating of 70 percent or higher. If these rating thresholds are not met, the claim may be referred for extraschedular consideration. The central issue is whether the service-connected disabilities, rather than age or nonservice-connected conditions, prevent the Veteran from obtaining and maintaining substantially gainful employment that is consistent with the Veteran’s education and occupational experience. The record shows that the Veteran had limited employment after separation and contains statements from treating providers that specify functional restrictions due to his service-connected conditions. The Board has considered these statements in light of the examination findings, which were limited in scope and did not address the cumulative effect of the disabilities on his ability to work. Further development is required before a fully informed determination can be made. The claim is remanded so that the Veteran may be scheduled for a current examination that addresses both the severity of his disabilities and their impact on his employability.",
+  "score_before": 80,
+  "score_after": 39,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "considered the Veteran's contention "
+   },
+   {
+    "op": "added",
+    "text": "reviewed the Veteran's assertion "
+   },
+   {
+    "op": "same",
+    "text": "that his service-connected disabilities "
+   },
+   {
+    "op": "removed",
+    "text": "warrant a higher "
+   },
+   {
+    "op": "added",
+    "text": "merit an increased "
+   },
+   {
+    "op": "same",
+    "text": "disability rating and "
+   },
+   {
+    "op": "added",
+    "text": "entitlement to "
+   },
+   {
+    "op": "same",
+    "text": "a total disability rating based on individual unemployability (TDIU). "
+   },
+   {
+    "op": "removed",
+    "text": "Under "
+   },
+   {
+    "op": "added",
+    "text": "Consistent with "
+   },
+   {
+    "op": "same",
+    "text": "the governing regulations, "
+   },
+   {
+    "op": "added",
+    "text": "the assignment of "
+   },
+   {
+    "op": "same",
+    "text": "a schedular rating is "
+   },
+   {
+    "op": "removed",
+    "text": "assigned "
+   },
+   {
+    "op": "added",
+    "text": "determined "
+   },
+   {
+    "op": "same",
+    "text": "by applying the criteria "
+   },
+   {
+    "op": "removed",
+    "text": "of "
+   },
+   {
+    "op": "added",
+    "text": "contained in "
+   },
+   {
+    "op": "same",
+    "text": "the Schedule for Rating Disabilities to the symptoms and functional impairment "
+   },
+   {
+    "op": "removed",
+    "text": "shown by "
+   },
+   {
+    "op": "added",
+    "text": "documented in "
+   },
+   {
+    "op": "same",
+    "text": "the medical evidence of record. "
+   },
+   {
+    "op": "removed",
+    "text": "A higher rating is warranted only where "
+   },
+   {
+    "op": "added",
+    "text": "The criteria for a higher rating are met only when "
+   },
+   {
+    "op": "same",
+    "text": "the disability picture more nearly approximates the "
+   },
+   {
+    "op": "removed",
+    "text": "criteria "
+   },
+   {
+    "op": "added",
+    "text": "requirements "
+   },
+   {
+    "op": "same",
+    "text": "for the next-higher level, and "
+   },
+   {
+    "op": "removed",
+    "text": "where reasonable doubt exists, "
+   },
+   {
+    "op": "added",
+    "text": "if there is reasonable doubt present, "
+   },
+   {
+    "op": "same",
+    "text": "that doubt is resolved in "
+   },
+   {
+    "op": "removed",
+    "text": "favor of the Veteran. "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's favor. "
+   },
+   {
+    "op": "same",
+    "text": "The evaluation must "
+   },
+   {
+    "op": "removed",
+    "text": "be based on "
+   },
+   {
+    "op": "added",
+    "text": "take into account "
+   },
+   {
+    "op": "same",
+    "text": "the entire history of the disability, and the Board "
+   },
+   {
+    "op": "removed",
+    "text": "must consider the functional effects "
+   },
+   {
+    "op": "added",
+    "text": "is required to assess the impact "
+   },
+   {
+    "op": "same",
+    "text": "of pain, weakness, fatigue, and incoordination "
+   },
+   {
+    "op": "added",
+    "text": "on functional ability "
+   },
+   {
+    "op": "same",
+    "text": "during flare-ups and with repeated use over time. "
+   },
+   {
+    "op": "removed",
+    "text": "TDIU, by contrast, is not "
+   },
+   {
+    "op": "added",
+    "text": "TDIU is not considered "
+   },
+   {
+    "op": "same",
+    "text": "a separate disability but "
+   },
+   {
+    "op": "removed",
+    "text": "a means "
+   },
+   {
+    "op": "added",
+    "text": "is a method "
+   },
+   {
+    "op": "same",
+    "text": "of compensating a Veteran who is unable to secure or follow a substantially gainful occupation "
+   },
+   {
+    "op": "removed",
+    "text": "as a result of "
+   },
+   {
+    "op": "added",
+    "text": "due to "
+   },
+   {
+    "op": "same",
+    "text": "service-connected disabilities. Entitlement "
+   },
+   {
+    "op": "removed",
+    "text": "requires, at a minimum, that the Veteran have "
+   },
+   {
+    "op": "added",
+    "text": "to TDIU requires at least "
+   },
+   {
+    "op": "same",
+    "text": "one service-connected disability rated at 60 percent or "
+   },
+   {
+    "op": "removed",
+    "text": "more, "
+   },
+   {
+    "op": "added",
+    "text": "higher, "
+   },
+   {
+    "op": "same",
+    "text": "or two or more "
+   },
+   {
+    "op": "added",
+    "text": "service-connected disabilities "
+   },
+   {
+    "op": "same",
+    "text": "with at least one rated at 40 percent or "
+   },
+   {
+    "op": "removed",
+    "text": "more "
+   },
+   {
+    "op": "added",
+    "text": "higher "
+   },
+   {
+    "op": "same",
+    "text": "and a combined rating of 70 percent or "
+   },
+   {
+    "op": "removed",
+    "text": "more. Where these "
+   },
+   {
+    "op": "added",
+    "text": "higher. If these rating "
+   },
+   {
+    "op": "same",
+    "text": "thresholds are not met, the claim may "
+   },
+   {
+    "op": "removed",
+    "text": "still "
+   },
+   {
+    "op": "same",
+    "text": "be referred for extraschedular consideration. The central "
+   },
+   {
+    "op": "removed",
+    "text": "question "
+   },
+   {
+    "op": "added",
+    "text": "issue "
+   },
+   {
+    "op": "same",
+    "text": "is whether the service-connected disabilities, rather than age or nonservice-connected conditions, "
+   },
+   {
+    "op": "removed",
+    "text": "preclude "
+   },
+   {
+    "op": "added",
+    "text": "prevent "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran from obtaining and maintaining substantially gainful employment "
+   },
+   {
+    "op": "removed",
+    "text": "consistent with his "
+   },
+   {
+    "op": "added",
+    "text": "that is consistent with the Veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "education and occupational experience. The record shows "
+   },
+   {
+    "op": "removed",
+    "text": "limited employment following separation and treating providers who have noted functional restrictions attributable "
+   },
+   {
+    "op": "added",
+    "text": "that the Veteran had limited employment after separation and contains statements from treating providers that specify functional restrictions due "
+   },
+   {
+    "op": "same",
+    "text": "to his service-connected conditions. The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "weighed these statements against "
+   },
+   {
+    "op": "added",
+    "text": "considered these statements in light of "
+   },
+   {
+    "op": "same",
+    "text": "the examination findings, which were limited in scope and did not address the cumulative effect of the disabilities on his ability to work. "
+   },
+   {
+    "op": "removed",
+    "text": "Accordingly, additional development is necessary "
+   },
+   {
+    "op": "added",
+    "text": "Further development is required "
+   },
+   {
+    "op": "same",
+    "text": "before a fully informed determination can be made. The claim is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "remanded so that the Veteran may be scheduled for a current examination "
+   },
+   {
+    "op": "removed",
+    "text": "addressing "
+   },
+   {
+    "op": "added",
+    "text": "that addresses "
+   },
+   {
+    "op": "same",
+    "text": "both the severity of his disabilities and their impact on his employability."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-026",
+  "level": "long",
+  "seconds": 14.7,
+  "numbers_ok": true,
+  "output": "The Board has reviewed the evidence of record and finds that service connection for a bilateral eye condition is warranted. Service connection requires competent evidence of a current disability, an in-service incurrence or aggravation of a disease or injury, and a causal relationship, or nexus, between the current disability and the in-service event or injury as set out in 38 U.S.C. § 1110; 38 C.F.R. § 3.303; Shedden v. Principi, 381 F.3d 1163, 1167 (Fed. Cir. 2004). The evidence satisfies the first element, as VA treatment records and the VA examination report confirm that the Veteran has a diagnosis of a chronic disability affecting both eyes. The second element is also met. Service treatment records show that the Veteran sought care during active duty for eye irritation and blurred vision, and the Veteran has credibly testified that these symptoms began in service and have continued since that time. The Veteran is competent to report observable symptoms such as burning, redness, and diminished vision as established in Layno v. Brown, 6 Vet. App. 465, 469 (1994). The remaining question is whether the current disability is related to service. The VA examiner provided an unfavorable opinion that relied on the absence of documentation of a chronic eye disorder in the service treatment records at the time of separation. The Board assigns limited probative value to this opinion because the examiner did not discuss the Veteran's competent and credible reports of continuing symptoms after discharge. An opinion based only on the absence of contemporaneous documentation is inadequate, as established in Dalton v. Nicholson, 21 Vet. App. 23, 39-40 (2007). The Veteran's private ophthalmologist reviewed the relevant history, examined the Veteran, and concluded that it is at least as likely as not that the current bilateral condition had its onset during service. This opinion is supported by a clear rationale and is consistent with the other evidence of record. In accordance with Nieves-Rodriguez v. Peake, 22 Vet. App. 295, 304 (2008), the Board has acknowledged that refractive error does not qualify as a disease or injury for the purpose of VA compensation. 38 C.F.R. § 3.303(c). The bilateral eye condition under consideration is distinct from refractive error. Resolving reasonable doubt in favor of the Veteran, the Board finds that the evidence is at least in approximate balance regarding the question of nexus. 38 U.S.C. § 5107(b); 38 C.F.R. § 3.102. Service connection for a bilateral eye condition is therefore granted.",
+  "score_before": 92,
+  "score_after": 31,
+  "iterations": 1,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "carefully "
+   },
+   {
+    "op": "same",
+    "text": "reviewed the evidence of record and finds that service connection for a bilateral eye condition is warranted. Service connection requires competent evidence of a current disability, an in-service incurrence or aggravation of a disease or injury, and a causal relationship, or nexus, between the "
+   },
+   {
+    "op": "removed",
+    "text": "two. "
+   },
+   {
+    "op": "added",
+    "text": "current disability and the in-service event or injury as set out in "
+   },
+   {
+    "op": "same",
+    "text": "38 U.S.C. § 1110; 38 C.F.R. § 3.303; Shedden v. Principi, 381 F.3d 1163, 1167 (Fed. Cir. 2004). The "
+   },
+   {
+    "op": "removed",
+    "text": "first element is satisfied. "
+   },
+   {
+    "op": "added",
+    "text": "evidence satisfies the first element, as "
+   },
+   {
+    "op": "same",
+    "text": "VA treatment records and the "
+   },
+   {
+    "op": "removed",
+    "text": "report of the VA examination show "
+   },
+   {
+    "op": "added",
+    "text": "VA examination report confirm "
+   },
+   {
+    "op": "same",
+    "text": "that the Veteran has "
+   },
+   {
+    "op": "removed",
+    "text": "been diagnosed with "
+   },
+   {
+    "op": "added",
+    "text": "a diagnosis of "
+   },
+   {
+    "op": "same",
+    "text": "a chronic disability affecting both eyes. The second element is also met. Service treatment records "
+   },
+   {
+    "op": "removed",
+    "text": "document "
+   },
+   {
+    "op": "added",
+    "text": "show "
+   },
+   {
+    "op": "same",
+    "text": "that the Veteran sought care during active duty for eye irritation and blurred vision, and the Veteran has credibly testified that these symptoms began in service and have continued since that time. The Veteran is competent to report observable symptoms such as burning, redness, and diminished "
+   },
+   {
+    "op": "removed",
+    "text": "vision. "
+   },
+   {
+    "op": "added",
+    "text": "vision as established in "
+   },
+   {
+    "op": "same",
+    "text": "Layno v. Brown, 6 Vet. App. 465, 469 (1994). The remaining question is whether the current disability is related to service. The VA examiner provided "
+   },
+   {
+    "op": "removed",
+    "text": "a negative opinion, reasoning that "
+   },
+   {
+    "op": "added",
+    "text": "an unfavorable opinion that relied on the absence of documentation of a chronic eye disorder in "
+   },
+   {
+    "op": "same",
+    "text": "the service treatment records "
+   },
+   {
+    "op": "removed",
+    "text": "did not show a chronic eye disorder at "
+   },
+   {
+    "op": "added",
+    "text": "at the time of "
+   },
+   {
+    "op": "same",
+    "text": "separation. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "affords this opinion limited probative value, as "
+   },
+   {
+    "op": "added",
+    "text": "assigns limited probative value to this opinion because "
+   },
+   {
+    "op": "same",
+    "text": "the examiner did not "
+   },
+   {
+    "op": "removed",
+    "text": "address "
+   },
+   {
+    "op": "added",
+    "text": "discuss "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's competent and credible reports of continuing symptoms after discharge. An opinion "
+   },
+   {
+    "op": "removed",
+    "text": "that relies solely "
+   },
+   {
+    "op": "added",
+    "text": "based only "
+   },
+   {
+    "op": "same",
+    "text": "on the absence of contemporaneous documentation is "
+   },
+   {
+    "op": "removed",
+    "text": "inadequate. See "
+   },
+   {
+    "op": "added",
+    "text": "inadequate, as established in "
+   },
+   {
+    "op": "same",
+    "text": "Dalton v. Nicholson, 21 Vet. App. 23, 39-40 (2007). "
+   },
+   {
+    "op": "removed",
+    "text": "By contrast, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Veteran's private ophthalmologist reviewed the relevant history, examined the Veteran, and concluded that it is at least as likely as not that the current bilateral condition had its onset during service. This opinion is supported by a clear rationale and is consistent with the other evidence of record. "
+   },
+   {
+    "op": "removed",
+    "text": "See "
+   },
+   {
+    "op": "added",
+    "text": "In accordance with "
+   },
+   {
+    "op": "same",
+    "text": "Nieves-Rodriguez v. Peake, 22 Vet. App. 295, 304 "
+   },
+   {
+    "op": "removed",
+    "text": "(2008). The Board has also considered "
+   },
+   {
+    "op": "added",
+    "text": "(2008), the Board has acknowledged "
+   },
+   {
+    "op": "same",
+    "text": "that refractive error "
+   },
+   {
+    "op": "removed",
+    "text": "is not "
+   },
+   {
+    "op": "added",
+    "text": "does not qualify as "
+   },
+   {
+    "op": "same",
+    "text": "a disease or injury for "
+   },
+   {
+    "op": "removed",
+    "text": "VA compensation purposes. "
+   },
+   {
+    "op": "added",
+    "text": "the purpose of VA compensation. "
+   },
+   {
+    "op": "same",
+    "text": "38 C.F.R. § 3.303(c). The "
+   },
+   {
+    "op": "removed",
+    "text": "disability at issue here, however, "
+   },
+   {
+    "op": "added",
+    "text": "bilateral eye condition under consideration "
+   },
+   {
+    "op": "same",
+    "text": "is distinct from "
+   },
+   {
+    "op": "removed",
+    "text": "any "
+   },
+   {
+    "op": "same",
+    "text": "refractive error. Resolving reasonable doubt in "
+   },
+   {
+    "op": "removed",
+    "text": "the Veteran's favor, the Board concludes "
+   },
+   {
+    "op": "added",
+    "text": "favor of the Veteran, the Board finds "
+   },
+   {
+    "op": "same",
+    "text": "that the evidence is at least in approximate balance "
+   },
+   {
+    "op": "removed",
+    "text": "as to "
+   },
+   {
+    "op": "added",
+    "text": "regarding the question of "
+   },
+   {
+    "op": "same",
+    "text": "nexus. 38 U.S.C. § 5107(b); 38 C.F.R. § 3.102. "
+   },
+   {
+    "op": "removed",
+    "text": "Accordingly, service "
+   },
+   {
+    "op": "added",
+    "text": "Service "
+   },
+   {
+    "op": "same",
+    "text": "connection for a bilateral eye condition is "
+   },
+   {
+    "op": "added",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "granted."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-029",
+  "level": "long",
+  "seconds": 7.4,
+  "numbers_ok": true,
+  "output": "The Board has evaluated the Veteran's claim for service connection for posttraumatic stress disorder (PTSD). The regulations require medical evidence that establishes a diagnosis of PTSD in accordance with the DSM-5, evidence of a link between a current symptom and an in-service stressor, and credible supporting evidence that the claimed stressor occurred. If the stressor is related to fear of hostile military or terrorist activity, the assessment may be based on the Veteran's own statement, as long as the statement is consistent with the places, types and circumstances of the Veteran's service, and a VA psychiatrist or psychologist confirms that the stressor is adequate to support the diagnosis. The record includes multiple treatment notes and examination reports in which several clinicians have documented symptoms such as intrusive recollections, avoidance of reminders, hypervigilance, and sleep disturbance. The Board notes that certain examiners based their assessments primarily on the Veteran's self-reported history and that the diagnostic criteria were not applied consistently in the various reports. For this reason, the Board assigns greater probative weight to the examination that includes a complete review of the claims file and provides an explanation of how each diagnostic criterion was satisfied, including the rationale for accepting or rejecting the reported stressor. Having considered the evidence as a whole, the Board finds that the Veteran has a current diagnosis of PTSD that conforms to the applicable criteria. The Board further finds that the Veteran's reported exposure to threats during service is consistent with the places, types and circumstances of the Veteran's duty and that the reported stressor is adequate to support the diagnosis. The evidence is at least in equipoise on the question of nexus between the disorder and service, and the benefit of the doubt is resolved in the Veteran's favor. Service connection for PTSD is granted.",
+  "score_before": 24,
+  "score_after": 2,
+  "iterations": 0,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "considered "
+   },
+   {
+    "op": "added",
+    "text": "evaluated "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's claim for service connection for posttraumatic stress disorder (PTSD). "
+   },
+   {
+    "op": "removed",
+    "text": "Under applicable regulations, service connection for PTSD requires medical evidence establishing a diagnosis "
+   },
+   {
+    "op": "added",
+    "text": "The regulations require medical evidence that establishes a diagnosis of PTSD "
+   },
+   {
+    "op": "same",
+    "text": "in accordance with the DSM-5, "
+   },
+   {
+    "op": "added",
+    "text": "evidence of "
+   },
+   {
+    "op": "same",
+    "text": "a link between a current symptom and an in-service stressor, and credible supporting evidence that the claimed stressor occurred. "
+   },
+   {
+    "op": "removed",
+    "text": "Where the stressor relates "
+   },
+   {
+    "op": "added",
+    "text": "If the stressor is related "
+   },
+   {
+    "op": "same",
+    "text": "to fear of hostile military or terrorist activity, the "
+   },
+   {
+    "op": "removed",
+    "text": "evaluation may be made on the basis of "
+   },
+   {
+    "op": "added",
+    "text": "assessment may be based on "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's own statement, "
+   },
+   {
+    "op": "removed",
+    "text": "provided that "
+   },
+   {
+    "op": "added",
+    "text": "as long as "
+   },
+   {
+    "op": "same",
+    "text": "the statement is consistent with the places, types and circumstances of "
+   },
+   {
+    "op": "removed",
+    "text": "his service and that "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's service, and "
+   },
+   {
+    "op": "same",
+    "text": "a VA psychiatrist or psychologist confirms that the stressor is adequate to support the diagnosis. The record "
+   },
+   {
+    "op": "removed",
+    "text": "contains a number of "
+   },
+   {
+    "op": "added",
+    "text": "includes multiple "
+   },
+   {
+    "op": "same",
+    "text": "treatment notes and examination "
+   },
+   {
+    "op": "removed",
+    "text": "reports. Several clinicians have noted symptoms including "
+   },
+   {
+    "op": "added",
+    "text": "reports in which several clinicians have documented symptoms such as "
+   },
+   {
+    "op": "same",
+    "text": "intrusive recollections, avoidance of reminders, "
+   },
+   {
+    "op": "removed",
+    "text": "hypervigilance "
+   },
+   {
+    "op": "added",
+    "text": "hypervigilance, "
+   },
+   {
+    "op": "same",
+    "text": "and sleep disturbance. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "observes, however, that some examiners relied principally "
+   },
+   {
+    "op": "added",
+    "text": "notes that certain examiners based their assessments primarily "
+   },
+   {
+    "op": "same",
+    "text": "on the Veteran's self-reported "
+   },
+   {
+    "op": "removed",
+    "text": "history, "
+   },
+   {
+    "op": "added",
+    "text": "history "
+   },
+   {
+    "op": "same",
+    "text": "and that the diagnostic criteria were not applied consistently "
+   },
+   {
+    "op": "removed",
+    "text": "across the reports. The Board therefore "
+   },
+   {
+    "op": "added",
+    "text": "in the various reports. For this reason, the Board "
+   },
+   {
+    "op": "same",
+    "text": "assigns greater probative weight to the examination that "
+   },
+   {
+    "op": "removed",
+    "text": "documents "
+   },
+   {
+    "op": "added",
+    "text": "includes "
+   },
+   {
+    "op": "same",
+    "text": "a complete review of the claims file and "
+   },
+   {
+    "op": "removed",
+    "text": "explains how each criterion was met, including the reasons "
+   },
+   {
+    "op": "added",
+    "text": "provides an explanation of how each diagnostic criterion was satisfied, including the rationale "
+   },
+   {
+    "op": "same",
+    "text": "for accepting or rejecting the reported stressor. Having considered the evidence as a whole, the Board finds that the Veteran has a current diagnosis of PTSD that conforms to the applicable criteria. The Board further finds that "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's "
+   },
+   {
+    "op": "same",
+    "text": "reported exposure to threats during service is consistent with the places, types and circumstances of "
+   },
+   {
+    "op": "removed",
+    "text": "his duty, "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's duty "
+   },
+   {
+    "op": "same",
+    "text": "and that the "
+   },
+   {
+    "op": "added",
+    "text": "reported "
+   },
+   {
+    "op": "same",
+    "text": "stressor is adequate to support the diagnosis. The evidence is at least in equipoise on the question of nexus between the disorder and service, and the benefit of the doubt is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "resolved in the Veteran's favor. "
+   },
+   {
+    "op": "removed",
+    "text": "Accordingly, service "
+   },
+   {
+    "op": "added",
+    "text": "Service "
+   },
+   {
+    "op": "same",
+    "text": "connection for PTSD is granted."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-032",
+  "level": "short",
+  "seconds": 5.6,
+  "numbers_ok": true,
+  "output": "Clinical trials of migraine preventive treatments typically report changes in monthly migraine days over periods of three months to six months, which leaves the longer-term value of these treatments uncertain. Health economic models address this gap by linking trial outcomes to health-related quality of life, resource use, and costs over extended time horizons. Common approaches include Markov structures, semi-Markov structures, and models based on the distribution of migraine days. The conclusions of these models depend heavily on assumptions about treatment discontinuation, persistence of effect, placebo response, and stopping rules for nonresponders. Transparent reporting and thorough sensitivity analyses are essential when these models inform reimbursement decisions and comparisons between preventive therapies.",
+  "score_before": 15,
+  "score_after": 22,
+  "iterations": 0,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Clinical trials of migraine preventive treatments typically report changes in monthly migraine days over periods of three "
+   },
+   {
+    "op": "added",
+    "text": "months "
+   },
+   {
+    "op": "same",
+    "text": "to six months, which leaves "
+   },
+   {
+    "op": "removed",
+    "text": "their longer-term value "
+   },
+   {
+    "op": "added",
+    "text": "the longer-term value of these treatments "
+   },
+   {
+    "op": "same",
+    "text": "uncertain. Health economic models address this gap by linking trial outcomes to health-related quality of life, resource use, and costs over extended time horizons. Common approaches include Markov "
+   },
+   {
+    "op": "removed",
+    "text": "and semi-Markov structures "
+   },
+   {
+    "op": "added",
+    "text": "structures, semi-Markov structures, "
+   },
+   {
+    "op": "same",
+    "text": "and models based on the distribution of migraine days. "
+   },
+   {
+    "op": "removed",
+    "text": "Their conclusions "
+   },
+   {
+    "op": "added",
+    "text": "The conclusions of these models "
+   },
+   {
+    "op": "same",
+    "text": "depend heavily on assumptions about treatment discontinuation, persistence of effect, placebo response, and stopping rules for nonresponders. Transparent reporting and thorough sensitivity analyses are "
+   },
+   {
+    "op": "removed",
+    "text": "therefore essential when such "
+   },
+   {
+    "op": "added",
+    "text": "essential when these "
+   },
+   {
+    "op": "same",
+    "text": "models inform reimbursement decisions and comparisons between preventive therapies."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-035",
+  "level": "short",
+  "seconds": 8.9,
+  "numbers_ok": true,
+  "output": "Chronic pain and depression frequently occur together, and the relationship between chronic pain and depression is bidirectional rather than coincidental. Chronic pain and depression share biological pathways which consist of dysregulated monoaminergic signaling, alterations in hypothalamic-pituitary-adrenal stress response, and neuroinflammatory processes that sustain both nociceptive amplification and depressive symptoms. This overlap results in compounded clinical difficulty, since each condition can worsen the other and reduce treatment response. The combined burden of chronic pain and depression is associated with substantial healthcare expenditure through repeated visits, diagnostic testing, and disability-related costs. Recognition of these shared mechanisms is essential for more integrated and cost-effective care.",
+  "score_before": 100,
+  "score_after": 43,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Chronic pain and depression frequently "
+   },
+   {
+    "op": "removed",
+    "text": "coexist, and their relationship appears to be "
+   },
+   {
+    "op": "added",
+    "text": "occur together, and the relationship between chronic pain and depression is "
+   },
+   {
+    "op": "same",
+    "text": "bidirectional rather than "
+   },
+   {
+    "op": "removed",
+    "text": "merely coincidental. Both conditions share biological pathways, including "
+   },
+   {
+    "op": "added",
+    "text": "coincidental. Chronic pain and depression share biological pathways which consist of "
+   },
+   {
+    "op": "same",
+    "text": "dysregulated monoaminergic signaling, "
+   },
+   {
+    "op": "removed",
+    "text": "altered hypothalamic-pituitary-adrenal stress responses, "
+   },
+   {
+    "op": "added",
+    "text": "alterations in hypothalamic-pituitary-adrenal stress response, "
+   },
+   {
+    "op": "same",
+    "text": "and neuroinflammatory processes that sustain both nociceptive amplification and depressive symptoms. This overlap "
+   },
+   {
+    "op": "removed",
+    "text": "compounds "
+   },
+   {
+    "op": "added",
+    "text": "results in compounded "
+   },
+   {
+    "op": "same",
+    "text": "clinical difficulty, since each condition can worsen the other and reduce treatment response. The combined burden "
+   },
+   {
+    "op": "removed",
+    "text": "also drives "
+   },
+   {
+    "op": "added",
+    "text": "of chronic pain and depression is associated with "
+   },
+   {
+    "op": "same",
+    "text": "substantial healthcare expenditure through repeated visits, diagnostic testing, and disability-related costs. "
+   },
+   {
+    "op": "removed",
+    "text": "Recognizing "
+   },
+   {
+    "op": "added",
+    "text": "Recognition of "
+   },
+   {
+    "op": "same",
+    "text": "these shared mechanisms is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "essential for more integrated and cost-effective care."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-038",
+  "level": "short",
+  "seconds": 8.2,
+  "numbers_ok": true,
+  "output": "The eleventh revision of the International Classification of Diseases distinguishes posttraumatic stress disorder (PTSD) from Complex PTSD (CPTSD), with CPTSD defined by the addition of disturbances in self-organization to the core symptoms of reexperiencing, avoidance, and sense of threat. The validity of this distinction depends in part on whether the proposed structure receives empirical support. Factor analytic studies, many of which use the International Trauma Questionnaire, have generally supported either a correlated six-factor model or a two-factor higher-order model. Findings differ across clinical and community samples, and high correlations among factors raise questions about discriminant validity. Rigorous comparison of competing models is needed before the ICD-11 formulation can be considered firmly established in trauma-exposed populations.",
+  "score_before": 39,
+  "score_after": 2,
+  "iterations": 0,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The eleventh revision of the International Classification of Diseases distinguishes posttraumatic stress disorder (PTSD) from Complex PTSD (CPTSD), "
+   },
+   {
+    "op": "removed",
+    "text": "which adds "
+   },
+   {
+    "op": "added",
+    "text": "with CPTSD defined by the addition of "
+   },
+   {
+    "op": "same",
+    "text": "disturbances in self-organization to the core symptoms of reexperiencing, avoidance, and sense of threat. The validity of this distinction depends "
+   },
+   {
+    "op": "removed",
+    "text": "partly "
+   },
+   {
+    "op": "added",
+    "text": "in part "
+   },
+   {
+    "op": "same",
+    "text": "on whether the proposed structure "
+   },
+   {
+    "op": "removed",
+    "text": "is supported empirically. "
+   },
+   {
+    "op": "added",
+    "text": "receives empirical support. "
+   },
+   {
+    "op": "same",
+    "text": "Factor analytic studies, many "
+   },
+   {
+    "op": "removed",
+    "text": "using "
+   },
+   {
+    "op": "added",
+    "text": "of which use "
+   },
+   {
+    "op": "same",
+    "text": "the International Trauma Questionnaire, have generally "
+   },
+   {
+    "op": "removed",
+    "text": "favored "
+   },
+   {
+    "op": "added",
+    "text": "supported "
+   },
+   {
+    "op": "same",
+    "text": "either a correlated six-factor model or a two-factor higher-order model. "
+   },
+   {
+    "op": "removed",
+    "text": "However, findings vary "
+   },
+   {
+    "op": "added",
+    "text": "Findings differ "
+   },
+   {
+    "op": "same",
+    "text": "across clinical and community samples, and high correlations among factors raise questions about discriminant validity. Rigorous comparison of competing models is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "needed before the ICD-11 formulation can be considered firmly established "
+   },
+   {
+    "op": "removed",
+    "text": "across diverse "
+   },
+   {
+    "op": "added",
+    "text": "in "
+   },
+   {
+    "op": "same",
+    "text": "trauma-exposed populations."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-041",
+  "level": "short",
+  "seconds": 11.7,
+  "numbers_ok": true,
+  "output": "Brazil is undergoing one of the most rapid demographic transitions in Latin America. Fertility has declined in recent decades and life expectancy has increased, which has shifted the age structure of the population toward older age groups. The proportion of people aged 60 years and above is increasing faster than any other age group, and projections suggest that this increase will become more pronounced in the coming decades. This demographic change introduces new demands for health services, social security systems and families, which were organized for a younger population. The prevalence of chronic non-communicable diseases, functional decline and social isolation is increasing, while the capacity of the public health infrastructure and the number of trained geriatric professionals varies in different regions. This introduction describes these demographic trends and the challenges in care provision and policy in Brazil.",
+  "score_before": 96,
+  "score_after": 96,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Brazil is "
+   },
+   {
+    "op": "removed",
+    "text": "experiencing "
+   },
+   {
+    "op": "added",
+    "text": "undergoing "
+   },
+   {
+    "op": "same",
+    "text": "one of the most rapid demographic transitions in Latin America. "
+   },
+   {
+    "op": "removed",
+    "text": "Declining fertility over recent decades, combined with sustained gains in life expectancy, "
+   },
+   {
+    "op": "added",
+    "text": "Fertility has declined in recent decades and life expectancy has increased, which "
+   },
+   {
+    "op": "same",
+    "text": "has shifted the age structure of the population toward older "
+   },
+   {
+    "op": "added",
+    "text": "age "
+   },
+   {
+    "op": "same",
+    "text": "groups. The proportion of people aged 60 years and above is "
+   },
+   {
+    "op": "removed",
+    "text": "growing "
+   },
+   {
+    "op": "added",
+    "text": "increasing "
+   },
+   {
+    "op": "same",
+    "text": "faster than any other age "
+   },
+   {
+    "op": "removed",
+    "text": "band, "
+   },
+   {
+    "op": "added",
+    "text": "group, "
+   },
+   {
+    "op": "same",
+    "text": "and projections suggest that this "
+   },
+   {
+    "op": "removed",
+    "text": "trend will intensify over "
+   },
+   {
+    "op": "added",
+    "text": "increase will become more pronounced in "
+   },
+   {
+    "op": "same",
+    "text": "the coming decades. "
+   },
+   {
+    "op": "removed",
+    "text": "Such change places new demands on "
+   },
+   {
+    "op": "added",
+    "text": "This demographic change introduces new demands for "
+   },
+   {
+    "op": "same",
+    "text": "health services, social security systems and families, "
+   },
+   {
+    "op": "removed",
+    "text": "many of which were organised around "
+   },
+   {
+    "op": "added",
+    "text": "which were organized for "
+   },
+   {
+    "op": "same",
+    "text": "a younger population. "
+   },
+   {
+    "op": "removed",
+    "text": "Chronic "
+   },
+   {
+    "op": "added",
+    "text": "The prevalence of chronic "
+   },
+   {
+    "op": "same",
+    "text": "non-communicable diseases, functional decline and social isolation "
+   },
+   {
+    "op": "removed",
+    "text": "are becoming more prevalent, "
+   },
+   {
+    "op": "added",
+    "text": "is increasing, "
+   },
+   {
+    "op": "same",
+    "text": "while the capacity of the public health infrastructure and the "
+   },
+   {
+    "op": "removed",
+    "text": "availability "
+   },
+   {
+    "op": "added",
+    "text": "number "
+   },
+   {
+    "op": "same",
+    "text": "of trained geriatric professionals "
+   },
+   {
+    "op": "removed",
+    "text": "remain uneven across "
+   },
+   {
+    "op": "added",
+    "text": "varies in different "
+   },
+   {
+    "op": "same",
+    "text": "regions. This introduction "
+   },
+   {
+    "op": "removed",
+    "text": "outlines "
+   },
+   {
+    "op": "added",
+    "text": "describes "
+   },
+   {
+    "op": "same",
+    "text": "these demographic trends and "
+   },
+   {
+    "op": "removed",
+    "text": "considers the challenges they pose for "
+   },
+   {
+    "op": "added",
+    "text": "the challenges in "
+   },
+   {
+    "op": "same",
+    "text": "care provision and policy in Brazil."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-044",
+  "level": "short",
+  "seconds": 4.1,
+  "numbers_ok": true,
+  "output": "High-frequency sensorineural hearing loss is the most common pattern of auditory impairment in adults, which typically results from aging, noise exposure or ototoxic agents. Low-frequency hearing is often preserved in individuals with high-frequency sensorineural hearing loss, which allows affected individuals to detect speech but causes difficulty understanding it. The consonants that distinguish many words, particularly fricatives and stops, contain much of their information in higher frequencies and are easily masked by competing sound. Loss of audibility in noisy environments is compounded by reduced frequency selectivity and temporal processing, which limit the ability to separate a target voice from the background. Standard pure-tone averages and speech testing in quiet frequently underestimate these difficulties. Assessment of speech intelligibility in noise should be a routine part of evaluating patients with high-frequency hearing loss.",
+  "score_before": 86,
+  "score_after": 65,
+  "iterations": 1,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "High-frequency sensorineural hearing loss is the most common pattern of auditory impairment in adults, "
+   },
+   {
+    "op": "removed",
+    "text": "typically resulting "
+   },
+   {
+    "op": "added",
+    "text": "which typically results "
+   },
+   {
+    "op": "same",
+    "text": "from aging, noise "
+   },
+   {
+    "op": "removed",
+    "text": "exposure, "
+   },
+   {
+    "op": "added",
+    "text": "exposure "
+   },
+   {
+    "op": "same",
+    "text": "or ototoxic agents. "
+   },
+   {
+    "op": "removed",
+    "text": "Because low-frequency "
+   },
+   {
+    "op": "added",
+    "text": "Low-frequency "
+   },
+   {
+    "op": "same",
+    "text": "hearing is often "
+   },
+   {
+    "op": "removed",
+    "text": "preserved, affected individuals may detect speech readily yet struggle to understand "
+   },
+   {
+    "op": "added",
+    "text": "preserved in individuals with high-frequency sensorineural hearing loss, which allows affected individuals to detect speech but causes difficulty understanding "
+   },
+   {
+    "op": "same",
+    "text": "it. The consonants that distinguish many words, particularly fricatives and stops, "
+   },
+   {
+    "op": "removed",
+    "text": "carry "
+   },
+   {
+    "op": "added",
+    "text": "contain "
+   },
+   {
+    "op": "same",
+    "text": "much of their information in "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "higher frequencies and are easily masked by competing sound. "
+   },
+   {
+    "op": "removed",
+    "text": "In noisy environments this loss of audibility "
+   },
+   {
+    "op": "added",
+    "text": "Loss of audibility in noisy environments "
+   },
+   {
+    "op": "same",
+    "text": "is compounded by reduced frequency selectivity and temporal processing, which limit the "
+   },
+   {
+    "op": "removed",
+    "text": "listener's "
+   },
+   {
+    "op": "same",
+    "text": "ability to separate a target voice from the background. Standard pure-tone averages and speech testing in quiet frequently underestimate these difficulties. "
+   },
+   {
+    "op": "removed",
+    "text": "We contend that assessment "
+   },
+   {
+    "op": "added",
+    "text": "Assessment "
+   },
+   {
+    "op": "same",
+    "text": "of speech intelligibility in noise should be a routine part of evaluating patients with high-frequency hearing loss."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-047",
+  "level": "short",
+  "seconds": 6.5,
+  "numbers_ok": true,
+  "output": "Sedative agents are widely used in the acute management of traumatic brain injury (TBI), where they reduce agitation, support mechanical ventilation, and may limit secondary injury by lowering cerebral metabolic demand. Propofol, midazolam, and dexmedetomidine are commonly employed drugs, each with distinct pharmacokinetic profiles and hemodynamic effects. The optimal choice, dosing strategy, and duration of sedation remain debated despite the established role of sedative agents, particularly because of concerns about hypotension and the need for periodic neurological assessment. This article reviews current evidence on the use of these interventions in TBI.",
+  "score_before": 38,
+  "score_after": 10,
+  "iterations": 1,
+  "blocks_total": 2,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Sedative agents are widely used in the acute management of traumatic brain injury (TBI), where they reduce agitation, "
+   },
+   {
+    "op": "removed",
+    "text": "facilitate "
+   },
+   {
+    "op": "added",
+    "text": "support "
+   },
+   {
+    "op": "same",
+    "text": "mechanical ventilation, and may limit secondary injury by lowering cerebral metabolic demand. "
+   },
+   {
+    "op": "removed",
+    "text": "Commonly employed drugs include propofol, midazolam, and dexmedetomidine, "
+   },
+   {
+    "op": "added",
+    "text": "Propofol, midazolam, and dexmedetomidine are commonly employed drugs, "
+   },
+   {
+    "op": "same",
+    "text": "each with distinct pharmacokinetic profiles and hemodynamic effects. "
+   },
+   {
+    "op": "removed",
+    "text": "Despite their established role, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "optimal choice, dosing strategy, and duration of sedation remain "
+   },
+   {
+    "op": "removed",
+    "text": "debated, particularly given "
+   },
+   {
+    "op": "added",
+    "text": "debated despite the established role of sedative agents, particularly because of "
+   },
+   {
+    "op": "same",
+    "text": "concerns about hypotension and the need for periodic neurological assessment. This article reviews current evidence on "
+   },
+   {
+    "op": "removed",
+    "text": "their use "
+   },
+   {
+    "op": "added",
+    "text": "the use of these interventions "
+   },
+   {
+    "op": "same",
+    "text": "in TBI."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-050",
+  "level": "short",
+  "seconds": 4.2,
+  "numbers_ok": true,
+  "output": "The Board finds that the Veteran’s depressive disorder more nearly approximates the criteria for a 70 percent rating. The evidence shows persistent depressed mood, chronic sleep impairment, recurrent suicidal ideation, difficulty adapting to stressful circumstances, and an inability to establish and maintain effective relationships, which have led to occupational and social impairment with deficiencies in most areas. See 38 C.F.R. § 4.130, Diagnostic Code 9434. A 100 percent rating is not warranted because the record does not show total occupational and social impairment, as the Veteran has remained oriented, has been able to perform activities of daily living, and maintains a relationship with at least one family member.",
+  "score_before": 97,
+  "score_after": 85,
+  "iterations": 1,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Board finds that the "
+   },
+   {
+    "op": "removed",
+    "text": "Veteran's "
+   },
+   {
+    "op": "added",
+    "text": "Veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "depressive disorder more nearly approximates the criteria for a 70 percent rating. The "
+   },
+   {
+    "op": "removed",
+    "text": "record reflects "
+   },
+   {
+    "op": "added",
+    "text": "evidence shows "
+   },
+   {
+    "op": "same",
+    "text": "persistent depressed mood, chronic sleep impairment, recurrent suicidal ideation, difficulty adapting to stressful circumstances, and an inability to establish and maintain effective "
+   },
+   {
+    "op": "removed",
+    "text": "relationships. These symptoms have resulted in "
+   },
+   {
+    "op": "added",
+    "text": "relationships, which have led to "
+   },
+   {
+    "op": "same",
+    "text": "occupational and social impairment with deficiencies in most areas. See 38 C.F.R. § 4.130, Diagnostic Code 9434. A "
+   },
+   {
+    "op": "removed",
+    "text": "higher "
+   },
+   {
+    "op": "same",
+    "text": "100 percent rating is not "
+   },
+   {
+    "op": "removed",
+    "text": "warranted, however, because the evidence does not demonstrate "
+   },
+   {
+    "op": "added",
+    "text": "warranted because the record does not show "
+   },
+   {
+    "op": "same",
+    "text": "total occupational and social "
+   },
+   {
+    "op": "removed",
+    "text": "impairment. The "
+   },
+   {
+    "op": "added",
+    "text": "impairment, as the "
+   },
+   {
+    "op": "same",
+    "text": "Veteran has remained oriented, has been able to perform activities of daily living, and maintains a relationship with at least one family member."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-053",
+  "level": "short",
+  "seconds": 4.2,
+  "numbers_ok": true,
+  "output": "The Board considered the Veteran’s statement that congenital atelectasis was aggravated by service. Atelectasis is defined as collapse or incomplete expansion of lung tissue, and the record shows a congenital cause that existed before service entry. Under the law, a preexisting condition is considered aggravated by service only if there is an increase in severity beyond the condition’s natural progression. The service treatment records do not show any measurable increase in severity during service, and the separation examination documented the condition as unchanged from entrance. The Board finds that aggravation is not established, so the claim is denied.",
+  "score_before": 32,
+  "score_after": 2,
+  "iterations": 0,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Board "
+   },
+   {
+    "op": "removed",
+    "text": "has considered the Veteran's contention that his "
+   },
+   {
+    "op": "added",
+    "text": "considered the Veteran’s statement that "
+   },
+   {
+    "op": "same",
+    "text": "congenital atelectasis was aggravated by service. Atelectasis is "
+   },
+   {
+    "op": "removed",
+    "text": "a "
+   },
+   {
+    "op": "added",
+    "text": "defined as "
+   },
+   {
+    "op": "same",
+    "text": "collapse or incomplete expansion of lung tissue, and the record "
+   },
+   {
+    "op": "removed",
+    "text": "reflects a congenital origin that predates his entrance into service. Under applicable "
+   },
+   {
+    "op": "added",
+    "text": "shows a congenital cause that existed before service entry. Under the "
+   },
+   {
+    "op": "same",
+    "text": "law, a preexisting condition is considered aggravated by service only "
+   },
+   {
+    "op": "removed",
+    "text": "where "
+   },
+   {
+    "op": "added",
+    "text": "if "
+   },
+   {
+    "op": "same",
+    "text": "there is an increase in severity beyond "
+   },
+   {
+    "op": "removed",
+    "text": "its "
+   },
+   {
+    "op": "added",
+    "text": "the condition’s "
+   },
+   {
+    "op": "same",
+    "text": "natural progression. The service treatment records "
+   },
+   {
+    "op": "removed",
+    "text": "show no "
+   },
+   {
+    "op": "added",
+    "text": "do not show any "
+   },
+   {
+    "op": "same",
+    "text": "measurable increase in severity during service, and the separation examination "
+   },
+   {
+    "op": "removed",
+    "text": "found the condition "
+   },
+   {
+    "op": "added",
+    "text": "documented the condition as "
+   },
+   {
+    "op": "same",
+    "text": "unchanged from entrance. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "finds that aggravation is not established, "
+   },
+   {
+    "op": "removed",
+    "text": "and "
+   },
+   {
+    "op": "added",
+    "text": "so "
+   },
+   {
+    "op": "same",
+    "text": "the claim is denied."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-056",
+  "level": "short",
+  "seconds": 4.9,
+  "numbers_ok": true,
+  "output": "VA has a duty to notify and assist claimants in substantiating a claim for benefits. 38 U.S.C. §§ 5103, 5103A; 38 C.F.R. § 3.159. Proper notice informs the claimant of the information and evidence necessary to substantiate the claim and specifies which portions VA will obtain and which the claimant is expected to provide. The duty to assist includes making reasonable efforts to obtain relevant service records, VA records, and private records, and providing a medical examination or opinion when necessary to decide the claim.",
+  "score_before": 58,
+  "score_after": 62,
+  "iterations": 0,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "VA has a duty to notify and assist claimants in substantiating a claim for benefits. 38 U.S.C. §§ 5103, 5103A; 38 C.F.R. § 3.159. Proper notice informs the claimant of the information and evidence necessary to substantiate the "
+   },
+   {
+    "op": "removed",
+    "text": "claim, and "
+   },
+   {
+    "op": "added",
+    "text": "claim and specifies "
+   },
+   {
+    "op": "same",
+    "text": "which portions VA will obtain and which the claimant is expected to provide. The duty to assist includes making reasonable efforts to obtain relevant "
+   },
+   {
+    "op": "removed",
+    "text": "service, VA, "
+   },
+   {
+    "op": "added",
+    "text": "service records, VA records, "
+   },
+   {
+    "op": "same",
+    "text": "and private records, and providing a medical examination or opinion when necessary to decide the claim."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-059",
+  "level": "short",
+  "seconds": 6.3,
+  "numbers_ok": true,
+  "output": "The Veteran states that his service-connected right knee disability is more severe than the current rating indicates, reporting constant pain, swelling, and instability. The record includes VA treatment notes that document ongoing right knee complaints and a prior compensation examination. The Board has examined all of the evidence in the record, including the Veteran's lay statements, which the Board considers competent to establish the presence of observable symptoms such as pain and swelling. However, the Board finds that the most recent medical evaluation constitutes the most probative evidence regarding the degree of functional limitation and determines that this examination is adequate for rating purposes.",
+  "score_before": 100,
+  "score_after": 100,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "contends "
+   },
+   {
+    "op": "added",
+    "text": "states "
+   },
+   {
+    "op": "same",
+    "text": "that his service-connected right knee disability is more severe than "
+   },
+   {
+    "op": "removed",
+    "text": "currently rated, and he reports "
+   },
+   {
+    "op": "added",
+    "text": "the current rating indicates, reporting "
+   },
+   {
+    "op": "same",
+    "text": "constant pain, swelling, and instability. The record "
+   },
+   {
+    "op": "removed",
+    "text": "contains "
+   },
+   {
+    "op": "added",
+    "text": "includes "
+   },
+   {
+    "op": "same",
+    "text": "VA treatment notes "
+   },
+   {
+    "op": "removed",
+    "text": "documenting ongoing "
+   },
+   {
+    "op": "added",
+    "text": "that document ongoing right "
+   },
+   {
+    "op": "same",
+    "text": "knee complaints and a prior compensation examination. The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "reviewed the entire "
+   },
+   {
+    "op": "added",
+    "text": "examined all of the evidence in the "
+   },
+   {
+    "op": "same",
+    "text": "record, including the Veteran's lay statements, which "
+   },
+   {
+    "op": "removed",
+    "text": "are competent to describe "
+   },
+   {
+    "op": "added",
+    "text": "the Board considers competent to establish the presence of "
+   },
+   {
+    "op": "same",
+    "text": "observable symptoms such as pain and swelling. However, "
+   },
+   {
+    "op": "added",
+    "text": "the Board finds that the most recent medical evaluation constitutes "
+   },
+   {
+    "op": "same",
+    "text": "the most probative evidence regarding the degree of functional limitation "
+   },
+   {
+    "op": "removed",
+    "text": "is the most recent medical evaluation, which the Board finds "
+   },
+   {
+    "op": "added",
+    "text": "and determines that this examination is "
+   },
+   {
+    "op": "same",
+    "text": "adequate for rating purposes."
+   }
+  ],
+  "warnings": []
+ }
+]

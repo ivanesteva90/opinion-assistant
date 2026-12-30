@@ -1,0 +1,3866 @@
+[
+ {
+  "id": "ai-003",
+  "level": "long",
+  "seconds": 41.6,
+  "numbers_ok": true,
+  "output": "Osteoarthritis is one of the most prevalent degenerative joint disorders globally, placing a substantial burden on healthcare systems and diminishing the quality of life for millions of individuals. Although clinical guidelines prioritize interventions grounded in evidence such as structured exercise, weight control, and medication-based therapies, the course of disease management is seldom dictated solely by clinical measures. Qualitative and quantitative health research shows that patient fears and ingrained beliefs have a significant and often underappreciated effect on how treatment decisions are made and what long-term results occur. These psychological constructs include a wide array of cognitive patterns, such as catastrophic beliefs about physical activity, misconceptions about the unavoidable progression of structural joint damage, and inaccurate beliefs about the dangers of surgical procedures. If a patient assumes that movement inevitably worsens cartilage loss, kinesiophobia develops, which is identified as an irrational and disabling fear of movement. This fear often results in avoidance behaviors that cause muscle deconditioning, increased weight gain, and more systemic inflammation, which in turn raises joint pain and speeds the joint degeneration the patient is trying to prevent. Beliefs concerning the efficacy of conservative therapies versus arthroplasty often dictate the clinical pathway long before a physician formulates a formal treatment plan. Patients who harbor fatalistic views about aging and joint pain are less likely to adhere to physical therapy regimens or lifestyle modifications, viewing such efforts as futile exercises against an inevitable biological decline. If patients have unrealistic expectations about what surgical procedures can achieve, they may seek interventions too early and overlook necessary preoperative optimization strategies. Clinicians often do not recognize how much these psychological barriers erode the therapeutic alliance, which results in miscommunication, reduced patient adherence, and dissatisfaction for both patients and providers. Managing osteoarthritis effectively requires moving past the conventional biomedical model so that patient fears and misconceptions can be specifically identified, addressed, and reframed. When clinicians recognize that beliefs strongly determine clinical behavior, multidisciplinary teams can adjust education and psychological strategies to support patient self-efficacy and promote more effective engagement in care. Bridging the gap between objective clinical evidence and subjective patient perception is required in order to optimize treatment outcomes, reduce unnecessary healthcare utilization, and allow individuals to take back control of their physical health and functional independence.",
+  "score_before": 100,
+  "score_after": 92,
+  "iterations": 2,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Osteoarthritis is one of the most prevalent degenerative joint disorders globally, placing a substantial burden on healthcare systems and "
+   },
+   {
+    "op": "removed",
+    "text": "significantly "
+   },
+   {
+    "op": "same",
+    "text": "diminishing the quality of life for millions of individuals. "
+   },
+   {
+    "op": "removed",
+    "text": "While clinical guidelines emphasize evidence-based interventions "
+   },
+   {
+    "op": "added",
+    "text": "Although clinical guidelines prioritize interventions grounded in evidence "
+   },
+   {
+    "op": "same",
+    "text": "such as structured exercise, weight "
+   },
+   {
+    "op": "removed",
+    "text": "management, and pharmacological therapies, the actual trajectory "
+   },
+   {
+    "op": "added",
+    "text": "control, and medication-based therapies, the course "
+   },
+   {
+    "op": "same",
+    "text": "of disease management is "
+   },
+   {
+    "op": "removed",
+    "text": "rarely determined by clinical metrics alone. Increasingly, qualitative "
+   },
+   {
+    "op": "added",
+    "text": "seldom dictated solely by clinical measures. Qualitative "
+   },
+   {
+    "op": "same",
+    "text": "and quantitative health research "
+   },
+   {
+    "op": "removed",
+    "text": "demonstrates that patient-held fears and deeply ingrained beliefs exert a profound, often underrecognized influence on treatment decisions and long-term outcomes. "
+   },
+   {
+    "op": "added",
+    "text": "shows that patient fears and ingrained beliefs have a significant and often underappreciated effect on how treatment decisions are made and what long-term results occur. "
+   },
+   {
+    "op": "same",
+    "text": "These psychological constructs "
+   },
+   {
+    "op": "removed",
+    "text": "encompass a wide spectrum of cognitive phenomena, ranging from catastrophic expectations about physical activity to misconceptions regarding the inevitability "
+   },
+   {
+    "op": "added",
+    "text": "include a wide array of cognitive patterns, such as catastrophic beliefs about physical activity, misconceptions about the unavoidable progression "
+   },
+   {
+    "op": "same",
+    "text": "of structural joint "
+   },
+   {
+    "op": "removed",
+    "text": "deterioration and the inherent risks of surgical intervention. When a patient believes that movement inherently accelerates cartilage loss, kinesiophobia—the irrational and debilitating fear of physical movement—takes root. This fear frequently leads to avoidance behaviors, resulting in muscle deconditioning, heightened "
+   },
+   {
+    "op": "added",
+    "text": "damage, and inaccurate beliefs about the dangers of surgical procedures. If a patient assumes that movement inevitably worsens cartilage loss, kinesiophobia develops, which is identified as an irrational and disabling fear of movement. This fear often results in avoidance behaviors that cause muscle deconditioning, increased "
+   },
+   {
+    "op": "same",
+    "text": "weight gain, and "
+   },
+   {
+    "op": "removed",
+    "text": "increased "
+   },
+   {
+    "op": "added",
+    "text": "more "
+   },
+   {
+    "op": "same",
+    "text": "systemic inflammation, which "
+   },
+   {
+    "op": "removed",
+    "text": "paradoxically exacerbates "
+   },
+   {
+    "op": "added",
+    "text": "in turn raises "
+   },
+   {
+    "op": "same",
+    "text": "joint pain and "
+   },
+   {
+    "op": "removed",
+    "text": "accelerates the very "
+   },
+   {
+    "op": "added",
+    "text": "speeds the joint "
+   },
+   {
+    "op": "same",
+    "text": "degeneration the patient "
+   },
+   {
+    "op": "removed",
+    "text": "seeks to avoid. Furthermore, beliefs "
+   },
+   {
+    "op": "added",
+    "text": "is trying to prevent. Beliefs "
+   },
+   {
+    "op": "same",
+    "text": "concerning the efficacy of conservative therapies versus arthroplasty often dictate the clinical pathway long before a physician formulates a formal treatment plan. Patients who harbor fatalistic views about aging and joint pain are "
+   },
+   {
+    "op": "removed",
+    "text": "notably "
+   },
+   {
+    "op": "same",
+    "text": "less likely to adhere to physical therapy regimens or lifestyle modifications, viewing such efforts as futile exercises against an inevitable biological decline. "
+   },
+   {
+    "op": "removed",
+    "text": "Conversely, unrealistic expectations regarding the restorative power of "
+   },
+   {
+    "op": "added",
+    "text": "If patients have unrealistic expectations about what "
+   },
+   {
+    "op": "same",
+    "text": "surgical procedures can "
+   },
+   {
+    "op": "removed",
+    "text": "drive patients toward premature interventions while dismissing valuable "
+   },
+   {
+    "op": "added",
+    "text": "achieve, they may seek interventions too early and overlook necessary "
+   },
+   {
+    "op": "same",
+    "text": "preoperative optimization strategies. Clinicians "
+   },
+   {
+    "op": "removed",
+    "text": "frequently underestimate how powerfully "
+   },
+   {
+    "op": "added",
+    "text": "often do not recognize how much "
+   },
+   {
+    "op": "same",
+    "text": "these psychological barriers "
+   },
+   {
+    "op": "removed",
+    "text": "undermine "
+   },
+   {
+    "op": "added",
+    "text": "erode "
+   },
+   {
+    "op": "same",
+    "text": "the therapeutic alliance, "
+   },
+   {
+    "op": "removed",
+    "text": "leading to miscommunication, patient non-adherence, and frustration on both sides of the stethoscope. Effective management of osteoarthritis, therefore, requires a paradigm shift that extends beyond the traditional biomedical model to actively identify, address, and reframe "
+   },
+   {
+    "op": "added",
+    "text": "which results in miscommunication, reduced patient adherence, and dissatisfaction for both patients and providers. Managing osteoarthritis effectively requires moving past the conventional biomedical model so that "
+   },
+   {
+    "op": "same",
+    "text": "patient fears and "
+   },
+   {
+    "op": "removed",
+    "text": "misconceptions. Recognizing that beliefs are potent determinants of clinical behavior allows multidisciplinary care teams to tailor "
+   },
+   {
+    "op": "added",
+    "text": "misconceptions can be specifically identified, addressed, and reframed. When clinicians recognize that beliefs strongly determine clinical behavior, multidisciplinary teams can adjust "
+   },
+   {
+    "op": "same",
+    "text": "education and psychological "
+   },
+   {
+    "op": "removed",
+    "text": "support, thereby fostering greater "
+   },
+   {
+    "op": "added",
+    "text": "strategies to support "
+   },
+   {
+    "op": "same",
+    "text": "patient self-efficacy and "
+   },
+   {
+    "op": "removed",
+    "text": "improving overall therapeutic engagement. "
+   },
+   {
+    "op": "added",
+    "text": "promote more effective engagement in care. "
+   },
+   {
+    "op": "same",
+    "text": "Bridging the gap between objective clinical evidence and subjective patient perception is "
+   },
+   {
+    "op": "removed",
+    "text": "essential for optimizing treatment outcomes, reducing "
+   },
+   {
+    "op": "added",
+    "text": "required in order to optimize treatment outcomes, reduce "
+   },
+   {
+    "op": "same",
+    "text": "unnecessary healthcare utilization, and "
+   },
+   {
+    "op": "removed",
+    "text": "empowering individuals to reclaim control over "
+   },
+   {
+    "op": "added",
+    "text": "allow individuals to take back control of "
+   },
+   {
+    "op": "same",
+    "text": "their physical health and functional independence."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-006",
+  "level": "long",
+  "seconds": 33.1,
+  "numbers_ok": true,
+  "output": "Osteoarthritis is one of the most widespread and disabling conditions in the world and continues to challenge the medical community concerning its precise definition, early prediction, and effective clinical management. Although osteoarthritis was traditionally considered a simple wear-and-tear disease of the articular cartilage, current pathology defines osteoarthritis as a complex disorder of the entire joint that is driven by interactions among systemic, biomechanical, and inflammatory factors. This broader understanding, which is scientifically accurate, increases the complexity of the diagnostic process. Clinicians struggle with a definition that bridges molecular changes, structural degradation visualized on imaging, and the subjective experience of chronic pain, which frequently correlate poorly with one another. Consequently, patients often present at advanced stages of joint degeneration when curative interventions are no longer viable, and treatment is largely restricted to palliative symptom management or joint replacement surgery. Predicting individual disease trajectories is equally formidable, as the rate of progression varies widely from one patient to another due to heterogeneous risk profiles that include genetics, metabolic status, joint loading, and lifestyle factors. Conventional population-based guidelines and generalized risk stratification models do not account for this multifactorial complexity, which results in clinicians being underequipped to intervene proactively. Addressing this clinical stalemate requires a shift away from reactive treatment toward precision medicine and targeted prevention. Modern rheumatology and orthopedics must adopt personalized risk assessment strategies that can identify individuals at risk before symptom onset or major tissue damage, instead of waiting for irreversible structural failure. Researchers can begin to identify the underlying phenotypes of the disease by applying advanced biomarkers, high-resolution imaging, and multidimensional patient data that are analyzed with machine learning and artificial intelligence. Tailoring prevention and therapeutic interventions to the specific drivers of a patient’s disease, which may be metabolic, mechanical, or inflammatory, is necessary for altering the natural history of osteoarthritis. Reframing the clinical approach from broad categorization to individualized risk profiling is necessary for reducing the global burden of joint degeneration and improving long-term patient mobility and quality of life.",
+  "score_before": 100,
+  "score_after": 93,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Osteoarthritis "
+   },
+   {
+    "op": "removed",
+    "text": "remains "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "one of the most "
+   },
+   {
+    "op": "removed",
+    "text": "pervasive "
+   },
+   {
+    "op": "added",
+    "text": "widespread "
+   },
+   {
+    "op": "same",
+    "text": "and disabling conditions "
+   },
+   {
+    "op": "removed",
+    "text": "globally, yet it continues to confound "
+   },
+   {
+    "op": "added",
+    "text": "in the world and continues to challenge "
+   },
+   {
+    "op": "same",
+    "text": "the medical community "
+   },
+   {
+    "op": "removed",
+    "text": "regarding "
+   },
+   {
+    "op": "added",
+    "text": "concerning "
+   },
+   {
+    "op": "same",
+    "text": "its precise definition, early prediction, and effective clinical management. "
+   },
+   {
+    "op": "removed",
+    "text": "Traditionally viewed as "
+   },
+   {
+    "op": "added",
+    "text": "Although osteoarthritis was traditionally considered "
+   },
+   {
+    "op": "same",
+    "text": "a simple wear-and-tear disease of the articular cartilage, "
+   },
+   {
+    "op": "removed",
+    "text": "contemporary pathology recognizes "
+   },
+   {
+    "op": "added",
+    "text": "current pathology defines "
+   },
+   {
+    "op": "same",
+    "text": "osteoarthritis as a "
+   },
+   {
+    "op": "removed",
+    "text": "complex, whole-joint disorder driven by intricate interactions between "
+   },
+   {
+    "op": "added",
+    "text": "complex disorder of the entire joint that is driven by interactions among "
+   },
+   {
+    "op": "same",
+    "text": "systemic, biomechanical, and inflammatory factors. This "
+   },
+   {
+    "op": "removed",
+    "text": "expanded understanding, while scientifically accurate, has paradoxically complicated the diagnostic landscape. "
+   },
+   {
+    "op": "added",
+    "text": "broader understanding, which is scientifically accurate, increases the complexity of the diagnostic process. "
+   },
+   {
+    "op": "same",
+    "text": "Clinicians struggle with a definition that bridges molecular changes, structural degradation visualized on imaging, and the subjective experience of chronic pain, which frequently correlate poorly with one another. Consequently, patients often present at advanced stages of joint degeneration when curative interventions are no longer viable, and treatment is largely restricted to palliative symptom management or joint replacement surgery. Predicting individual disease trajectories is equally formidable, as the rate of progression varies "
+   },
+   {
+    "op": "removed",
+    "text": "wildly "
+   },
+   {
+    "op": "added",
+    "text": "widely "
+   },
+   {
+    "op": "same",
+    "text": "from one patient to another due to heterogeneous risk profiles "
+   },
+   {
+    "op": "removed",
+    "text": "encompassing "
+   },
+   {
+    "op": "added",
+    "text": "that include "
+   },
+   {
+    "op": "same",
+    "text": "genetics, metabolic status, joint loading, and lifestyle factors. Conventional population-based guidelines and generalized risk stratification models "
+   },
+   {
+    "op": "removed",
+    "text": "routinely fail to capture "
+   },
+   {
+    "op": "added",
+    "text": "do not account for "
+   },
+   {
+    "op": "same",
+    "text": "this multifactorial complexity, "
+   },
+   {
+    "op": "removed",
+    "text": "leaving clinicians "
+   },
+   {
+    "op": "added",
+    "text": "which results in clinicians being "
+   },
+   {
+    "op": "same",
+    "text": "underequipped to intervene proactively. Addressing this clinical stalemate requires a "
+   },
+   {
+    "op": "removed",
+    "text": "paradigm "
+   },
+   {
+    "op": "same",
+    "text": "shift away from reactive treatment toward precision medicine and targeted prevention. "
+   },
+   {
+    "op": "removed",
+    "text": "Rather than waiting for irreversible structural failure, modern "
+   },
+   {
+    "op": "added",
+    "text": "Modern "
+   },
+   {
+    "op": "same",
+    "text": "rheumatology and orthopedics must "
+   },
+   {
+    "op": "removed",
+    "text": "pivot toward "
+   },
+   {
+    "op": "added",
+    "text": "adopt "
+   },
+   {
+    "op": "same",
+    "text": "personalized risk assessment strategies "
+   },
+   {
+    "op": "removed",
+    "text": "capable of identifying at-risk individuals "
+   },
+   {
+    "op": "added",
+    "text": "that can identify individuals at risk "
+   },
+   {
+    "op": "same",
+    "text": "before symptom onset or major tissue "
+   },
+   {
+    "op": "removed",
+    "text": "damage occurs. By leveraging "
+   },
+   {
+    "op": "added",
+    "text": "damage, instead of waiting for irreversible structural failure. Researchers can begin to identify the underlying phenotypes of the disease by applying "
+   },
+   {
+    "op": "same",
+    "text": "advanced biomarkers, high-resolution imaging, and multidimensional patient data "
+   },
+   {
+    "op": "removed",
+    "text": "through "
+   },
+   {
+    "op": "added",
+    "text": "that are analyzed with "
+   },
+   {
+    "op": "same",
+    "text": "machine learning and artificial "
+   },
+   {
+    "op": "removed",
+    "text": "intelligence, researchers can begin to untangle the underlying phenotypes of the disease. "
+   },
+   {
+    "op": "added",
+    "text": "intelligence. "
+   },
+   {
+    "op": "same",
+    "text": "Tailoring prevention and therapeutic interventions to the specific drivers of a patient’s "
+   },
+   {
+    "op": "removed",
+    "text": "disease—whether "
+   },
+   {
+    "op": "added",
+    "text": "disease, which may be "
+   },
+   {
+    "op": "same",
+    "text": "metabolic, mechanical, or "
+   },
+   {
+    "op": "removed",
+    "text": "inflammatory—holds the key to "
+   },
+   {
+    "op": "added",
+    "text": "inflammatory, is necessary for "
+   },
+   {
+    "op": "same",
+    "text": "altering the natural history of osteoarthritis. "
+   },
+   {
+    "op": "removed",
+    "text": "Ultimately, reframing "
+   },
+   {
+    "op": "added",
+    "text": "Reframing "
+   },
+   {
+    "op": "same",
+    "text": "the clinical approach from "
+   },
+   {
+    "op": "removed",
+    "text": "broad-brush "
+   },
+   {
+    "op": "added",
+    "text": "broad "
+   },
+   {
+    "op": "same",
+    "text": "categorization to individualized risk profiling is "
+   },
+   {
+    "op": "removed",
+    "text": "essential to reducing the staggering "
+   },
+   {
+    "op": "added",
+    "text": "necessary for reducing the "
+   },
+   {
+    "op": "same",
+    "text": "global burden of joint degeneration and improving long-term patient mobility and quality of life."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-009",
+  "level": "long",
+  "seconds": 19.3,
+  "numbers_ok": true,
+  "output": "The management of strabismus and associated sensory anomalies has presented persistent challenges to clinicians, which has led to the development of a range of therapeutic options that include surgical alignment, optical prisms, and specialized filters. The occluder is a simple intervention that has held a central position in the field of ophthalmology and visual science, although it is often underestimated. Historically, occlusion was used mainly to eliminate diplopia, to suppress amblyogenic inputs, or to force fixation in the deviating eye during the critical period of visual development. In current clinical practice, the recognized applications of ocular occlusion include effects beyond those seen in traditional amblyopia therapy and binocular suppression. In recent decades, clinicians and researchers have observed that certain patients with binocular coordination disorders experience debilitating sensory symptoms that include motion-induced dizziness, spatial disorientation, and visual motion sensitivity. These symptoms often result from a mismatch between vestibular inputs and conflicting binocular retinal slip, which is particularly prevalent in individuals with intermittent exotropia, phorias, or subtle decompensated strabismus. As a result, partial, translucent, or threshold occlusion is used as a clinical tool to dampen excessive peripheral motion cues and alleviate visually induced vertigo without completely sacrificing the patient's field of view or social confidence. Despite widespread anecdotal reports of success with tailored occlusion therapy in reducing visual motion sensitivity, the physiological mechanisms that govern the interaction between strabismus-induced binocular rivalry and vestibular processing remain incompletely understood. A standardized consensus about the optimal density, duration, and placement of occlusive devices for motion-sensitive strabismic patients is not present in the current literature. This gap indicates a need for re-evaluation of occlusion that shifts its perception from a purely passive historical remedy to an active, mechanism-based neuro-ophthalmic intervention. This article examines the historical evolution of occluders and current clinical applications in visual motion processing to connect historical practices with modern neuro-optometric knowledge, which may provide a clearer framework for optimizing outcomes for patients with complex strabismic disorders and sensory hypersensitivity.",
+  "score_before": 100,
+  "score_after": 71,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The management of strabismus and associated sensory anomalies has "
+   },
+   {
+    "op": "removed",
+    "text": "long challenged clinicians, prompting "
+   },
+   {
+    "op": "added",
+    "text": "presented persistent challenges to clinicians, which has led to "
+   },
+   {
+    "op": "same",
+    "text": "the development of "
+   },
+   {
+    "op": "removed",
+    "text": "various therapeutic modalities ranging from surgical alignment to optical prisms "
+   },
+   {
+    "op": "added",
+    "text": "a range of therapeutic options that include surgical alignment, optical prisms, "
+   },
+   {
+    "op": "same",
+    "text": "and specialized filters. "
+   },
+   {
+    "op": "removed",
+    "text": "Among these interventions, the simple occluder occupies a foundational yet frequently underestimated "
+   },
+   {
+    "op": "added",
+    "text": "The occluder is a simple intervention that has held a central "
+   },
+   {
+    "op": "same",
+    "text": "position in the "
+   },
+   {
+    "op": "removed",
+    "text": "history "
+   },
+   {
+    "op": "added",
+    "text": "field "
+   },
+   {
+    "op": "same",
+    "text": "of ophthalmology and visual "
+   },
+   {
+    "op": "removed",
+    "text": "science. "
+   },
+   {
+    "op": "added",
+    "text": "science, although it is often underestimated. "
+   },
+   {
+    "op": "same",
+    "text": "Historically, occlusion was "
+   },
+   {
+    "op": "removed",
+    "text": "primarily utilized as a crude mechanism "
+   },
+   {
+    "op": "added",
+    "text": "used mainly "
+   },
+   {
+    "op": "same",
+    "text": "to eliminate diplopia, "
+   },
+   {
+    "op": "added",
+    "text": "to "
+   },
+   {
+    "op": "same",
+    "text": "suppress amblyogenic inputs, or "
+   },
+   {
+    "op": "added",
+    "text": "to "
+   },
+   {
+    "op": "same",
+    "text": "force fixation in the deviating eye during the critical period of visual development. "
+   },
+   {
+    "op": "removed",
+    "text": "However, contemporary clinical practice recognizes that the implications "
+   },
+   {
+    "op": "added",
+    "text": "In current clinical practice, the recognized applications "
+   },
+   {
+    "op": "same",
+    "text": "of ocular occlusion "
+   },
+   {
+    "op": "removed",
+    "text": "extend far beyond "
+   },
+   {
+    "op": "added",
+    "text": "include effects beyond those seen in "
+   },
+   {
+    "op": "same",
+    "text": "traditional amblyopia therapy and binocular suppression. In recent decades, clinicians and researchers have observed that certain patients "
+   },
+   {
+    "op": "removed",
+    "text": "suffering from "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "binocular coordination disorders experience debilitating sensory "
+   },
+   {
+    "op": "removed",
+    "text": "symptoms, including "
+   },
+   {
+    "op": "added",
+    "text": "symptoms that include "
+   },
+   {
+    "op": "same",
+    "text": "motion-induced dizziness, spatial disorientation, and visual motion sensitivity. These symptoms often "
+   },
+   {
+    "op": "removed",
+    "text": "arise "
+   },
+   {
+    "op": "added",
+    "text": "result "
+   },
+   {
+    "op": "same",
+    "text": "from a mismatch between vestibular inputs and conflicting binocular retinal slip, "
+   },
+   {
+    "op": "removed",
+    "text": "a phenomenon "
+   },
+   {
+    "op": "added",
+    "text": "which is "
+   },
+   {
+    "op": "same",
+    "text": "particularly prevalent in individuals with intermittent exotropia, phorias, or subtle decompensated strabismus. "
+   },
+   {
+    "op": "removed",
+    "text": "Consequently, the strategic application of "
+   },
+   {
+    "op": "added",
+    "text": "As a result, "
+   },
+   {
+    "op": "same",
+    "text": "partial, translucent, or threshold occlusion "
+   },
+   {
+    "op": "removed",
+    "text": "has emerged as a nuanced clinical tool designed "
+   },
+   {
+    "op": "added",
+    "text": "is used as a clinical tool "
+   },
+   {
+    "op": "same",
+    "text": "to dampen excessive peripheral motion cues and alleviate visually induced vertigo without completely sacrificing the patient's field of view or social confidence. Despite "
+   },
+   {
+    "op": "removed",
+    "text": "the widespread anecdotal success of "
+   },
+   {
+    "op": "added",
+    "text": "widespread anecdotal reports of success with "
+   },
+   {
+    "op": "same",
+    "text": "tailored occlusion therapy in "
+   },
+   {
+    "op": "removed",
+    "text": "mitigating "
+   },
+   {
+    "op": "added",
+    "text": "reducing "
+   },
+   {
+    "op": "same",
+    "text": "visual motion sensitivity, the "
+   },
+   {
+    "op": "removed",
+    "text": "precise physiological mechanisms governing "
+   },
+   {
+    "op": "added",
+    "text": "physiological mechanisms that govern "
+   },
+   {
+    "op": "same",
+    "text": "the interaction between strabismus-induced binocular rivalry and vestibular processing remain incompletely understood. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, a standardized consensus regarding "
+   },
+   {
+    "op": "added",
+    "text": "A standardized consensus about "
+   },
+   {
+    "op": "same",
+    "text": "the optimal density, duration, and placement of occlusive devices for motion-sensitive strabismic patients is "
+   },
+   {
+    "op": "removed",
+    "text": "still lacking "
+   },
+   {
+    "op": "added",
+    "text": "not present "
+   },
+   {
+    "op": "same",
+    "text": "in the current literature. This gap "
+   },
+   {
+    "op": "removed",
+    "text": "highlights the necessity for a comprehensive re-evaluation of occlusion, shifting "
+   },
+   {
+    "op": "added",
+    "text": "indicates a need for re-evaluation of occlusion that shifts "
+   },
+   {
+    "op": "same",
+    "text": "its perception from a purely passive historical remedy to an active, mechanism-based neuro-ophthalmic intervention. "
+   },
+   {
+    "op": "removed",
+    "text": "By examining "
+   },
+   {
+    "op": "added",
+    "text": "This article examines "
+   },
+   {
+    "op": "same",
+    "text": "the historical evolution of occluders "
+   },
+   {
+    "op": "removed",
+    "text": "alongside contemporary "
+   },
+   {
+    "op": "added",
+    "text": "and current "
+   },
+   {
+    "op": "same",
+    "text": "clinical applications in visual motion "
+   },
+   {
+    "op": "removed",
+    "text": "processing, this article aims to bridge "
+   },
+   {
+    "op": "added",
+    "text": "processing to connect "
+   },
+   {
+    "op": "same",
+    "text": "historical practices with modern neuro-optometric "
+   },
+   {
+    "op": "removed",
+    "text": "insights, ultimately providing "
+   },
+   {
+    "op": "added",
+    "text": "knowledge, which may provide "
+   },
+   {
+    "op": "same",
+    "text": "a clearer framework for optimizing "
+   },
+   {
+    "op": "removed",
+    "text": "patient outcomes in "
+   },
+   {
+    "op": "added",
+    "text": "outcomes for patients with "
+   },
+   {
+    "op": "same",
+    "text": "complex strabismic disorders "
+   },
+   {
+    "op": "removed",
+    "text": "accompanied by "
+   },
+   {
+    "op": "added",
+    "text": "and "
+   },
+   {
+    "op": "same",
+    "text": "sensory hypersensitivity."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-012",
+  "level": "long",
+  "seconds": 34.1,
+  "numbers_ok": true,
+  "output": "The coexistence of obstructive sleep apnea and chronic insomnia, frequently recognized in clinical practice as comorbid insomnia and sleep apnea, represents a complex and high-risk phenotype that significantly amplifies patient morbidity compared to either condition occurring in isolation. These sleep disorders have historically been diagnosed and managed as distinct clinical entities, but they are connected by underlying bidirectional pathophysiological mechanisms that sustain ongoing physiological stress. Central to this overlap is the dysregulation of the autonomic nervous system, shown by continuous sympathetic overactivity. Obstructive sleep apnea produces intermittent hypoxia, recurrent arousals, and profound negative intrathoracic pressure surges, while insomnia produces persistent cognitive and physiological hyperarousal that is marked by increased metabolic rates and cortical instability. The interaction of these pathways produces an accumulating burden of systemic inflammation, endothelial dysfunction, and oxidative stress that is greater than the pathophysiological effects seen with only one disorder present. The persistent neuroendocrine and vascular stress acts as a strong contributor to the onset and worsening of severe systemic complications. Patients who have this combined nocturnal disorder have an increased incidence of cardiovascular complications which include resistant hypertension, accelerated atherosclerosis, cardiac arrhythmias, and ischemic events. Chronic impairment of restorative sleep architecture and ongoing neurocognitive stress in these patients raises the risk of severe psychiatric conditions such as major depressive disorder, generalized anxiety, and cognitive decline. Despite the high prevalence of this dual condition and its clinical implications, current therapeutic approaches remain largely compartmentalized, often failing to address the relationship between airway collapse and central arousal mechanisms. Recognizing comorbid insomnia and sleep apnea not as a coincidence of symptoms but as a unified pathophysiological syndrome driven by shared autonomic and inflammatory pathways is essential for advancing diagnostic paradigms and developing integrated, mechanism-targeted therapeutic interventions to reduce long-term cardiovascular and psychiatric risks.",
+  "score_before": 99,
+  "score_after": 66,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The coexistence of obstructive sleep apnea and chronic insomnia, frequently recognized in clinical practice as comorbid insomnia and sleep apnea, represents a complex and high-risk phenotype that significantly amplifies patient morbidity compared to either condition occurring in isolation. "
+   },
+   {
+    "op": "removed",
+    "text": "Traditionally evaluated and treated "
+   },
+   {
+    "op": "added",
+    "text": "These sleep disorders have historically been diagnosed and managed "
+   },
+   {
+    "op": "same",
+    "text": "as distinct clinical entities, "
+   },
+   {
+    "op": "removed",
+    "text": "these sleep disorders share deep "
+   },
+   {
+    "op": "added",
+    "text": "but they are connected by underlying "
+   },
+   {
+    "op": "same",
+    "text": "bidirectional pathophysiological mechanisms that sustain "
+   },
+   {
+    "op": "removed",
+    "text": "a vicious cycle of physiological distress. At the core of this intersection lies autonomic nervous system dysregulation, characterized by persistent sympathetic hyperactivation. While obstructive sleep apnea induces "
+   },
+   {
+    "op": "added",
+    "text": "ongoing physiological stress. Central to this overlap is the dysregulation of the autonomic nervous system, shown by continuous sympathetic overactivity. Obstructive sleep apnea produces "
+   },
+   {
+    "op": "same",
+    "text": "intermittent hypoxia, recurrent arousals, and profound negative intrathoracic pressure surges, "
+   },
+   {
+    "op": "removed",
+    "text": "insomnia introduces "
+   },
+   {
+    "op": "added",
+    "text": "while insomnia produces "
+   },
+   {
+    "op": "same",
+    "text": "persistent cognitive and physiological "
+   },
+   {
+    "op": "removed",
+    "text": "hyperarousal, marked by elevated "
+   },
+   {
+    "op": "added",
+    "text": "hyperarousal that is marked by increased "
+   },
+   {
+    "op": "same",
+    "text": "metabolic rates and cortical instability. "
+   },
+   {
+    "op": "removed",
+    "text": "Together, these convergent pathways generate a compounding "
+   },
+   {
+    "op": "added",
+    "text": "The interaction of these pathways produces an accumulating "
+   },
+   {
+    "op": "same",
+    "text": "burden of systemic inflammation, endothelial dysfunction, and oxidative stress that "
+   },
+   {
+    "op": "removed",
+    "text": "far exceeds the pathophysiological impact of a single diagnosis. This sustained "
+   },
+   {
+    "op": "added",
+    "text": "is greater than the pathophysiological effects seen with only one disorder present. The persistent "
+   },
+   {
+    "op": "same",
+    "text": "neuroendocrine and vascular "
+   },
+   {
+    "op": "removed",
+    "text": "strain serves as a potent catalyst for the development and progression "
+   },
+   {
+    "op": "added",
+    "text": "stress acts as a strong contributor to the onset and worsening "
+   },
+   {
+    "op": "same",
+    "text": "of severe systemic complications. "
+   },
+   {
+    "op": "removed",
+    "text": "Cardiovascular sequelae, including "
+   },
+   {
+    "op": "added",
+    "text": "Patients who have this combined nocturnal disorder have an increased incidence of cardiovascular complications which include "
+   },
+   {
+    "op": "same",
+    "text": "resistant hypertension, accelerated atherosclerosis, cardiac arrhythmias, and ischemic "
+   },
+   {
+    "op": "removed",
+    "text": "events, are notably exacerbated in patients presenting with this overlapping nocturnal pathology. Simultaneously, the chronic disruption "
+   },
+   {
+    "op": "added",
+    "text": "events. Chronic impairment "
+   },
+   {
+    "op": "same",
+    "text": "of restorative sleep architecture and "
+   },
+   {
+    "op": "removed",
+    "text": "the continuous neurocognitive strain foster vulnerability to severe psychiatric comorbidities, most notably "
+   },
+   {
+    "op": "added",
+    "text": "ongoing neurocognitive stress in these patients raises the risk of severe psychiatric conditions such as "
+   },
+   {
+    "op": "same",
+    "text": "major depressive disorder, generalized anxiety, and cognitive decline. Despite the high prevalence of this dual condition and its "
+   },
+   {
+    "op": "removed",
+    "text": "profound "
+   },
+   {
+    "op": "same",
+    "text": "clinical implications, current therapeutic approaches remain largely compartmentalized, often failing to address the "
+   },
+   {
+    "op": "removed",
+    "text": "intricate interplay "
+   },
+   {
+    "op": "added",
+    "text": "relationship "
+   },
+   {
+    "op": "same",
+    "text": "between airway collapse and central arousal mechanisms. Recognizing comorbid insomnia and sleep apnea not "
+   },
+   {
+    "op": "removed",
+    "text": "merely "
+   },
+   {
+    "op": "same",
+    "text": "as a coincidence of "
+   },
+   {
+    "op": "removed",
+    "text": "symptoms, "
+   },
+   {
+    "op": "added",
+    "text": "symptoms "
+   },
+   {
+    "op": "same",
+    "text": "but as a unified pathophysiological syndrome driven by shared autonomic and inflammatory "
+   },
+   {
+    "op": "removed",
+    "text": "pathways, "
+   },
+   {
+    "op": "added",
+    "text": "pathways "
+   },
+   {
+    "op": "same",
+    "text": "is essential for advancing diagnostic paradigms and developing integrated, mechanism-targeted therapeutic interventions to "
+   },
+   {
+    "op": "removed",
+    "text": "mitigate "
+   },
+   {
+    "op": "added",
+    "text": "reduce "
+   },
+   {
+    "op": "same",
+    "text": "long-term cardiovascular and psychiatric risks."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-015",
+  "level": "long",
+  "seconds": 22.9,
+  "numbers_ok": true,
+  "output": "Obstructive sleep apnea syndrome is a common chronic respiratory disorder defined by repeated episodes of upper airway collapse during sleep, which result in intermittent hypoxia, fragmented sleep patterns, and recurrent arousals. Obstructive sleep apnea syndrome is known to cause daytime neurocognitive dysfunction and a reduced quality of life, and there is increasing recognition that obstructive sleep apnea syndrome is an independent risk factor for the development and progression of cardiovascular diseases such as systemic hypertension, coronary artery disease, heart failure, and stroke. Although there is increasing epidemiological evidence that sleep-disordered breathing is associated with adverse cardiovascular outcomes, the pathophysiological mechanisms that underlie this association are still under active investigation. Systemic oxidative stress is a central and unifying mediator of vascular injury among the proposed mechanisms. The cyclic pattern of hypoxia followed by re-oxygenation in individuals with obstructive sleep apnea is similar to the pathophysiological processes observed in ischemia-reperfusion injury, which triggers a cascade of harmful cellular events. Recurrent periods of oxygen deprivation stimulate excessive production of reactive oxygen species within the vascular endothelium, which overwhelms endogenous antioxidant defense mechanisms. The imbalance in redox state that follows leads to dysfunction of the endothelium, lowers the bioavailability of nitric oxide, increases the rate of atherosclerosis, and starts a systemic inflammatory response. These molecular perturbations produce increased sympathetic nervous system activity and metabolic dysregulation, which together generate conditions that are unfavorable for the cardiovascular system. Continuous positive airway pressure therapy remains the gold standard of treatment, but its efficacy in reducing cardiovascular risk has shown variable results in clinical trials, which shows the urgent need to better understand the specific biochemical pathways involved. Determining the specific molecular links between oxidative stress and cardiovascular pathology in obstructive sleep apnea syndrome is critical for identifying novel therapeutic targets and improving prognostic stratification for affected patients.",
+  "score_before": 100,
+  "score_after": 61,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Obstructive sleep apnea syndrome is a "
+   },
+   {
+    "op": "removed",
+    "text": "highly prevalent "
+   },
+   {
+    "op": "added",
+    "text": "common "
+   },
+   {
+    "op": "same",
+    "text": "chronic respiratory disorder "
+   },
+   {
+    "op": "removed",
+    "text": "characterized by repetitive "
+   },
+   {
+    "op": "added",
+    "text": "defined by repeated "
+   },
+   {
+    "op": "same",
+    "text": "episodes of upper airway collapse during sleep, "
+   },
+   {
+    "op": "removed",
+    "text": "leading to "
+   },
+   {
+    "op": "added",
+    "text": "which result in "
+   },
+   {
+    "op": "same",
+    "text": "intermittent hypoxia, fragmented sleep patterns, and recurrent arousals. "
+   },
+   {
+    "op": "removed",
+    "text": "Beyond its well-documented detrimental effects on daytime neurocognitive function and "
+   },
+   {
+    "op": "added",
+    "text": "Obstructive sleep apnea syndrome is known to cause daytime neurocognitive dysfunction and a reduced "
+   },
+   {
+    "op": "same",
+    "text": "quality of life, "
+   },
+   {
+    "op": "removed",
+    "text": "this condition has increasingly been recognized as an independent and formidable "
+   },
+   {
+    "op": "added",
+    "text": "and there is increasing recognition that obstructive sleep apnea syndrome is an independent "
+   },
+   {
+    "op": "same",
+    "text": "risk factor for the development and progression of cardiovascular "
+   },
+   {
+    "op": "removed",
+    "text": "diseases, including "
+   },
+   {
+    "op": "added",
+    "text": "diseases such as "
+   },
+   {
+    "op": "same",
+    "text": "systemic hypertension, coronary artery disease, heart failure, and stroke. "
+   },
+   {
+    "op": "removed",
+    "text": "Despite the growing epidemiological evidence linking sleep-disordered breathing to "
+   },
+   {
+    "op": "added",
+    "text": "Although there is increasing epidemiological evidence that sleep-disordered breathing is associated with "
+   },
+   {
+    "op": "same",
+    "text": "adverse cardiovascular outcomes, the "
+   },
+   {
+    "op": "removed",
+    "text": "precise pathophysiological pathways driving this association remain a subject of intense investigation. Among the proposed mechanisms, systemic oxidative stress has emerged as "
+   },
+   {
+    "op": "added",
+    "text": "pathophysiological mechanisms that underlie this association are still under active investigation. Systemic oxidative stress is "
+   },
+   {
+    "op": "same",
+    "text": "a central and unifying mediator of vascular "
+   },
+   {
+    "op": "removed",
+    "text": "injury. "
+   },
+   {
+    "op": "added",
+    "text": "injury among the proposed mechanisms. "
+   },
+   {
+    "op": "same",
+    "text": "The cyclic pattern of hypoxia followed by re-oxygenation in "
+   },
+   {
+    "op": "removed",
+    "text": "patients "
+   },
+   {
+    "op": "added",
+    "text": "individuals "
+   },
+   {
+    "op": "same",
+    "text": "with obstructive sleep apnea "
+   },
+   {
+    "op": "removed",
+    "text": "closely mirrors "
+   },
+   {
+    "op": "added",
+    "text": "is similar to "
+   },
+   {
+    "op": "same",
+    "text": "the pathophysiological processes observed in ischemia-reperfusion injury, "
+   },
+   {
+    "op": "removed",
+    "text": "triggering "
+   },
+   {
+    "op": "added",
+    "text": "which triggers "
+   },
+   {
+    "op": "same",
+    "text": "a cascade of "
+   },
+   {
+    "op": "removed",
+    "text": "deleterious cellular events. This recurrent oxygen deprivation stimulates the "
+   },
+   {
+    "op": "added",
+    "text": "harmful cellular events. Recurrent periods of oxygen deprivation stimulate "
+   },
+   {
+    "op": "same",
+    "text": "excessive production of reactive oxygen species within the vascular endothelium, "
+   },
+   {
+    "op": "removed",
+    "text": "overwhelming "
+   },
+   {
+    "op": "added",
+    "text": "which overwhelms "
+   },
+   {
+    "op": "same",
+    "text": "endogenous antioxidant defense mechanisms. The "
+   },
+   {
+    "op": "removed",
+    "text": "resulting redox imbalance promotes endothelial dysfunction, reduces nitric oxide bioavailability, accelerates atherosclerosis, and incites "
+   },
+   {
+    "op": "added",
+    "text": "imbalance in redox state that follows leads to dysfunction of the endothelium, lowers the bioavailability of nitric oxide, increases the rate of atherosclerosis, and starts "
+   },
+   {
+    "op": "same",
+    "text": "a systemic inflammatory response. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, these molecular perturbations contribute to heightened "
+   },
+   {
+    "op": "added",
+    "text": "These molecular perturbations produce increased "
+   },
+   {
+    "op": "same",
+    "text": "sympathetic nervous system activity and metabolic dysregulation, "
+   },
+   {
+    "op": "removed",
+    "text": "creating a hostile milieu "
+   },
+   {
+    "op": "added",
+    "text": "which together generate conditions that are unfavorable "
+   },
+   {
+    "op": "same",
+    "text": "for the cardiovascular system. "
+   },
+   {
+    "op": "removed",
+    "text": "While continuous "
+   },
+   {
+    "op": "added",
+    "text": "Continuous "
+   },
+   {
+    "op": "same",
+    "text": "positive airway pressure therapy remains the gold standard of treatment, "
+   },
+   {
+    "op": "added",
+    "text": "but "
+   },
+   {
+    "op": "same",
+    "text": "its efficacy in "
+   },
+   {
+    "op": "removed",
+    "text": "mitigating "
+   },
+   {
+    "op": "added",
+    "text": "reducing "
+   },
+   {
+    "op": "same",
+    "text": "cardiovascular risk has shown variable results in clinical trials, "
+   },
+   {
+    "op": "removed",
+    "text": "underscoring "
+   },
+   {
+    "op": "added",
+    "text": "which shows "
+   },
+   {
+    "op": "same",
+    "text": "the urgent need "
+   },
+   {
+    "op": "removed",
+    "text": "for a more comprehensive understanding of the intricate "
+   },
+   {
+    "op": "added",
+    "text": "to better understand the specific "
+   },
+   {
+    "op": "same",
+    "text": "biochemical pathways involved. "
+   },
+   {
+    "op": "removed",
+    "text": "Elucidating "
+   },
+   {
+    "op": "added",
+    "text": "Determining "
+   },
+   {
+    "op": "same",
+    "text": "the specific molecular links between oxidative stress and cardiovascular pathology in obstructive sleep apnea syndrome is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "critical for identifying novel therapeutic targets and improving prognostic stratification for affected patients."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-018",
+  "level": "long",
+  "seconds": 16.5,
+  "numbers_ok": true,
+  "output": "The transition from medical school to residency is a critical point in a physician’s professional life that involves a rapid increase in clinical responsibility, chronic sleep deprivation, and exposure to intense human suffering. Although this period is traditionally considered necessary for developing clinical competence, evidence suggests that the occupational toll on trainees is dangerously high. Post-traumatic stress disorder is now understood to be one of the prevalent and underrecognized psychological burdens experienced by resident physicians. Post-traumatic stress disorder, which was once primarily associated with combat veterans and survivors of catastrophic trauma, is increasingly documented in the hospital environment. Residents are frequently exposed to acute medical emergencies, patient deaths, and systemic breakdowns that fulfill the diagnostic requirements for traumatic stressors. The structure of authority and the presence of cultural stigma in academic medicine often result in trainees suppressing their emotional responses, which leads to trauma being internalized instead of being addressed. The prevalence of post-traumatic stress symptoms among residents not only compromises their personal well-being, manifesting as burnout, depression, and alarming rates of suicidal ideation, but also poses a direct threat to patient safety and the quality of care delivered. Deficits in concentration, emotional numbing, and increased hypervigilance diminish the quality of clinical decision-making and reduce the empathy that is required for the physician-patient relationship. Despite increasing recognition of physician burnout as a systemic issue, investigations specifically examining the etiology, prevalence, and course of post-traumatic stress disorder in resident physicians remain limited. Institutional interventions often involve wellness initiatives that do not address underlying occupational trauma, which includes prolonged work hours and insufficient mental health resources. Identifying post-traumatic stress disorder as an occupational risk in residency requires urgent epidemiological research and structural changes. Protection of the future healthcare workforce and maintenance of patient outcomes depend on the development of evidence-based protocols for prevention, early detection, and appropriate intervention that are specific to the particular risks experienced by resident physicians.",
+  "score_before": 66,
+  "score_after": 5,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The transition from medical school to residency "
+   },
+   {
+    "op": "removed",
+    "text": "marks a critical juncture "
+   },
+   {
+    "op": "added",
+    "text": "is a critical point "
+   },
+   {
+    "op": "same",
+    "text": "in a physician’s professional "
+   },
+   {
+    "op": "removed",
+    "text": "life, characterized by a rapid escalation "
+   },
+   {
+    "op": "added",
+    "text": "life that involves a rapid increase "
+   },
+   {
+    "op": "same",
+    "text": "in clinical responsibility, chronic sleep deprivation, and exposure to intense human suffering. "
+   },
+   {
+    "op": "removed",
+    "text": "While this formative "
+   },
+   {
+    "op": "added",
+    "text": "Although this "
+   },
+   {
+    "op": "same",
+    "text": "period is traditionally "
+   },
+   {
+    "op": "removed",
+    "text": "viewed as a necessary crucible for clinical competence, an accumulating body of "
+   },
+   {
+    "op": "added",
+    "text": "considered necessary for developing clinical competence, "
+   },
+   {
+    "op": "same",
+    "text": "evidence suggests that the occupational toll on trainees is dangerously high. "
+   },
+   {
+    "op": "removed",
+    "text": "Among the various psychological burdens borne by resident physicians, post-traumatic stress disorder has emerged as a pervasive yet underrecognized crisis. Once "
+   },
+   {
+    "op": "added",
+    "text": "Post-traumatic stress disorder is now understood to be one of the prevalent and underrecognized psychological burdens experienced by resident physicians. Post-traumatic stress disorder, which was once "
+   },
+   {
+    "op": "same",
+    "text": "primarily associated with combat veterans and survivors of catastrophic trauma, "
+   },
+   {
+    "op": "removed",
+    "text": "the clinical symptomatology of post-traumatic stress "
+   },
+   {
+    "op": "same",
+    "text": "is increasingly documented "
+   },
+   {
+    "op": "removed",
+    "text": "within "
+   },
+   {
+    "op": "added",
+    "text": "in "
+   },
+   {
+    "op": "same",
+    "text": "the hospital environment. Residents "
+   },
+   {
+    "op": "removed",
+    "text": "routinely confront "
+   },
+   {
+    "op": "added",
+    "text": "are frequently exposed to "
+   },
+   {
+    "op": "same",
+    "text": "acute medical emergencies, patient "
+   },
+   {
+    "op": "removed",
+    "text": "mortality, and systemic failures that meet the diagnostic criteria "
+   },
+   {
+    "op": "added",
+    "text": "deaths, and systemic breakdowns that fulfill the diagnostic requirements "
+   },
+   {
+    "op": "same",
+    "text": "for traumatic stressors. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, the inherent power differentials and cultural stigma within "
+   },
+   {
+    "op": "added",
+    "text": "The structure of authority and the presence of cultural stigma in "
+   },
+   {
+    "op": "same",
+    "text": "academic medicine often "
+   },
+   {
+    "op": "removed",
+    "text": "compel trainees to suppress "
+   },
+   {
+    "op": "added",
+    "text": "result in trainees suppressing "
+   },
+   {
+    "op": "same",
+    "text": "their emotional responses, "
+   },
+   {
+    "op": "removed",
+    "text": "fostering an environment where trauma is internalized rather than "
+   },
+   {
+    "op": "added",
+    "text": "which leads to trauma being internalized instead of being "
+   },
+   {
+    "op": "same",
+    "text": "addressed. The prevalence of post-traumatic stress symptoms among residents not only compromises their personal well-being, manifesting as burnout, depression, and alarming rates of suicidal ideation, but also poses a direct threat to patient safety and the quality of care delivered. "
+   },
+   {
+    "op": "removed",
+    "text": "Impaired "
+   },
+   {
+    "op": "added",
+    "text": "Deficits in "
+   },
+   {
+    "op": "same",
+    "text": "concentration, emotional numbing, and "
+   },
+   {
+    "op": "removed",
+    "text": "heightened hypervigilance degrade "
+   },
+   {
+    "op": "added",
+    "text": "increased hypervigilance diminish the quality of "
+   },
+   {
+    "op": "same",
+    "text": "clinical decision-making and "
+   },
+   {
+    "op": "removed",
+    "text": "erode the empathy essential "
+   },
+   {
+    "op": "added",
+    "text": "reduce the empathy that is required "
+   },
+   {
+    "op": "same",
+    "text": "for the physician-patient relationship. Despite "
+   },
+   {
+    "op": "removed",
+    "text": "the growing "
+   },
+   {
+    "op": "added",
+    "text": "increasing "
+   },
+   {
+    "op": "same",
+    "text": "recognition of physician burnout as a systemic issue, "
+   },
+   {
+    "op": "removed",
+    "text": "targeted investigations into the specific "
+   },
+   {
+    "op": "added",
+    "text": "investigations specifically examining the "
+   },
+   {
+    "op": "same",
+    "text": "etiology, prevalence, and "
+   },
+   {
+    "op": "removed",
+    "text": "trajectory "
+   },
+   {
+    "op": "added",
+    "text": "course "
+   },
+   {
+    "op": "same",
+    "text": "of post-traumatic stress disorder in "
+   },
+   {
+    "op": "removed",
+    "text": "this demographic remain remarkably scarce. Institutional interventions frequently rely on superficial "
+   },
+   {
+    "op": "added",
+    "text": "resident physicians remain limited. Institutional interventions often involve "
+   },
+   {
+    "op": "same",
+    "text": "wellness initiatives that "
+   },
+   {
+    "op": "removed",
+    "text": "fail to address the root causes of occupational trauma, such as grueling "
+   },
+   {
+    "op": "added",
+    "text": "do not address underlying occupational trauma, which includes prolonged "
+   },
+   {
+    "op": "same",
+    "text": "work hours and "
+   },
+   {
+    "op": "removed",
+    "text": "inadequate mental health support. Recognizing post-traumatic stress "
+   },
+   {
+    "op": "added",
+    "text": "insufficient mental health resources. Identifying post-traumatic stress disorder "
+   },
+   {
+    "op": "same",
+    "text": "as an occupational "
+   },
+   {
+    "op": "removed",
+    "text": "hazard in residency is an urgent imperative that demands rigorous "
+   },
+   {
+    "op": "added",
+    "text": "risk in residency requires urgent "
+   },
+   {
+    "op": "same",
+    "text": "epidemiological research and structural "
+   },
+   {
+    "op": "removed",
+    "text": "reform. To safeguard "
+   },
+   {
+    "op": "added",
+    "text": "changes. Protection of "
+   },
+   {
+    "op": "same",
+    "text": "the future healthcare workforce and "
+   },
+   {
+    "op": "removed",
+    "text": "ensure optimal patient outcomes, the medical community must move beyond silent endurance and cultivate evidence-based frameworks "
+   },
+   {
+    "op": "added",
+    "text": "maintenance of patient outcomes depend on the development of evidence-based protocols "
+   },
+   {
+    "op": "same",
+    "text": "for prevention, early "
+   },
+   {
+    "op": "removed",
+    "text": "identification, and compassionate intervention tailored to the unique vulnerabilities of "
+   },
+   {
+    "op": "added",
+    "text": "detection, and appropriate intervention that are specific to the particular risks experienced by "
+   },
+   {
+    "op": "same",
+    "text": "resident physicians."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-021",
+  "level": "long",
+  "seconds": 12.8,
+  "numbers_ok": true,
+  "output": "In evaluating the merits of the appeal, the undersigned has reviewed all available medical evidence, service treatment records, and lay testimony of record. The Veteran seeks service connection for residuals of a back condition, bilateral knee disabilities, and a right shoulder disorder, stating that these musculoskeletal conditions were incurred during active military service or are proximately related to the rigors of active duty. The evidentiary record does not establish the requisite nexus between the current diagnoses and the period of service. Service medical records do not contain contemporaneous complaints, treatment, or clinical findings regarding the musculoskeletal system during the active duty period, aside from minor acute strains that resolved without chronicity. The medical opinions obtained throughout the appellate review process, including the Department of Veterans Affairs examinations, consistently concluded that the current orthopedic conditions are less likely than not related to service. The examiners stated that the disabilities are attributable to the natural progression of the conditions, advancing age, and post-service physical activities rather than to any specific in-service injury or event. While the Veteran's subjective reports of persistent pain are fully acknowledged and respected, the law requires competent medical evidence establishing a positive link between current disability and active service to warrant the grant of service connection. Lay statements alone, in the absence of corroborating medical rationale or continuous post-service symptomatology, are legally insufficient to establish the required nexus for chronic disorders of this nature. Consequently, after resolving all reasonable doubt in the Veteran's favor, the preponderance of the evidence weighs heavily against the claim, so service connection for the aforementioned orthopedic conditions is continued to be denied under the applicable statutory and regulatory provisions.",
+  "score_before": 100,
+  "score_after": 97,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In evaluating the merits of the appeal, the undersigned has "
+   },
+   {
+    "op": "removed",
+    "text": "carefully "
+   },
+   {
+    "op": "same",
+    "text": "reviewed all available medical evidence, service treatment records, and lay testimony of record. The Veteran seeks service connection for residuals of a back condition, bilateral knee disabilities, and a right shoulder disorder, "
+   },
+   {
+    "op": "removed",
+    "text": "contending "
+   },
+   {
+    "op": "added",
+    "text": "stating "
+   },
+   {
+    "op": "same",
+    "text": "that these musculoskeletal "
+   },
+   {
+    "op": "removed",
+    "text": "ailments "
+   },
+   {
+    "op": "added",
+    "text": "conditions "
+   },
+   {
+    "op": "same",
+    "text": "were incurred during active military service or are "
+   },
+   {
+    "op": "removed",
+    "text": "otherwise "
+   },
+   {
+    "op": "same",
+    "text": "proximately related to the rigors of active duty. "
+   },
+   {
+    "op": "removed",
+    "text": "However, the evidentiary record fails to "
+   },
+   {
+    "op": "added",
+    "text": "The evidentiary record does not "
+   },
+   {
+    "op": "same",
+    "text": "establish the requisite nexus between the current diagnoses and the period of service. Service medical records "
+   },
+   {
+    "op": "removed",
+    "text": "are notably devoid of any "
+   },
+   {
+    "op": "added",
+    "text": "do not contain "
+   },
+   {
+    "op": "same",
+    "text": "contemporaneous complaints, treatment, or clinical findings regarding the musculoskeletal system during the active duty period, aside from "
+   },
+   {
+    "op": "removed",
+    "text": "minor, "
+   },
+   {
+    "op": "added",
+    "text": "minor "
+   },
+   {
+    "op": "same",
+    "text": "acute strains that resolved without chronicity. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "medical opinions obtained throughout the appellate review process, including the "
+   },
+   {
+    "op": "removed",
+    "text": "comprehensive "
+   },
+   {
+    "op": "same",
+    "text": "Department of Veterans Affairs examinations, consistently concluded that the current orthopedic conditions are less likely than not related to service. The examiners "
+   },
+   {
+    "op": "removed",
+    "text": "noted "
+   },
+   {
+    "op": "added",
+    "text": "stated "
+   },
+   {
+    "op": "same",
+    "text": "that the disabilities are attributable to "
+   },
+   {
+    "op": "removed",
+    "text": "natural progression, "
+   },
+   {
+    "op": "added",
+    "text": "the natural progression of the conditions, "
+   },
+   {
+    "op": "same",
+    "text": "advancing age, and post-service physical "
+   },
+   {
+    "op": "removed",
+    "text": "activities, rather than "
+   },
+   {
+    "op": "added",
+    "text": "activities rather than to "
+   },
+   {
+    "op": "same",
+    "text": "any specific in-service injury or event. While the Veteran's subjective reports of persistent pain are fully acknowledged and respected, the law requires competent medical evidence establishing a positive link between current disability and active service to warrant the grant of service connection. Lay statements alone, in the absence of corroborating medical rationale or continuous post-service symptomatology, are legally insufficient to establish the required nexus for chronic disorders of this nature. Consequently, after resolving all reasonable doubt in the Veteran's favor, the preponderance of the evidence weighs heavily against the claim, "
+   },
+   {
+    "op": "removed",
+    "text": "necessitating the continued denial of "
+   },
+   {
+    "op": "added",
+    "text": "so "
+   },
+   {
+    "op": "same",
+    "text": "service connection for the aforementioned orthopedic conditions "
+   },
+   {
+    "op": "added",
+    "text": "is continued to be denied "
+   },
+   {
+    "op": "same",
+    "text": "under the applicable statutory and regulatory provisions."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-024",
+  "level": "long",
+  "seconds": 8.0,
+  "numbers_ok": true,
+  "output": "The Board has thoroughly reviewed the record to determine whether the Department of Veterans Affairs fulfilled its statutory duty to notify and assist the veteran in the development of the present claim, as required by the applicable laws and regulations. Based on a careful examination of the procedural history and the evidence of record, the Board finds that all necessary notice and assistance requirements have been fully satisfied. The agency provided timely notification to the veteran specifying the information and medical or lay evidence needed to substantiate the claim, and the notification clearly identified the evidence the veteran was responsible for providing and the evidence the agency would attempt to obtain. This notification was properly sent to the veteran’s last known address and afforded a reasonable opportunity to respond. The agency has discharged its duty to assist by making reasonable efforts to obtain relevant records, including pertinent service medical records, appropriate VA medical facility records, and relevant private treatment records identified by the veteran. The record reflects that all available service treatment records and post-service medical documentation reasonably related to the claimed condition were requested, and where those records were unavailable, the veteran was appropriately notified. There is no indication in the record of any unfulfilled request for records, nor has the veteran identified any specific, relevant evidence that the agency failed to make reasonable efforts to procure. Because the medical evidence of record is sufficient to adjudicate the claim and does not reflect an unresolved ambiguity that would warrant a medical examination or opinion under the relevant legal standards, a VA medical examination was not required to ensure a fair adjudication. The Board concludes that the agency’s duty to notify and assist has been fully met, and no further development is necessary prior to reaching a final decision on the merits of the appeal.",
+  "score_before": 94,
+  "score_after": 82,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Board has thoroughly reviewed the record to determine whether the Department of Veterans Affairs fulfilled its statutory duty to notify and assist the veteran in the development of the present claim, as "
+   },
+   {
+    "op": "removed",
+    "text": "mandated "
+   },
+   {
+    "op": "added",
+    "text": "required "
+   },
+   {
+    "op": "same",
+    "text": "by the applicable laws and regulations. "
+   },
+   {
+    "op": "removed",
+    "text": "Upon "
+   },
+   {
+    "op": "added",
+    "text": "Based on a "
+   },
+   {
+    "op": "same",
+    "text": "careful examination of the procedural history and the evidence of record, the Board finds that all necessary notice and assistance requirements have been fully satisfied. "
+   },
+   {
+    "op": "removed",
+    "text": "Specifically, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "agency provided timely notification to the veteran "
+   },
+   {
+    "op": "removed",
+    "text": "detailing "
+   },
+   {
+    "op": "added",
+    "text": "specifying "
+   },
+   {
+    "op": "same",
+    "text": "the information and medical or lay evidence needed to substantiate the claim, "
+   },
+   {
+    "op": "removed",
+    "text": "clearly distinguishing between "
+   },
+   {
+    "op": "added",
+    "text": "and the notification clearly identified "
+   },
+   {
+    "op": "same",
+    "text": "the evidence the veteran was responsible for providing and the evidence the agency would attempt to obtain. This notification was properly sent to the veteran’s last known address and afforded a reasonable opportunity to respond. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "agency has discharged its duty to assist by making reasonable efforts to obtain relevant records, including pertinent service medical records, appropriate VA medical facility records, and relevant private treatment records identified by the veteran. The record reflects that all available service treatment records and post-service medical documentation reasonably related to the claimed condition were requested, and where those records were unavailable, the veteran was appropriately notified. There is no indication in the record of any unfulfilled request for records, nor has the veteran identified any specific, relevant evidence that the agency failed to make reasonable efforts to procure. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, because "
+   },
+   {
+    "op": "added",
+    "text": "Because "
+   },
+   {
+    "op": "same",
+    "text": "the medical evidence of record is sufficient to adjudicate the claim and does not reflect an unresolved ambiguity that would warrant a medical examination or opinion under the relevant legal standards, a VA medical examination was not required to ensure a fair adjudication. "
+   },
+   {
+    "op": "removed",
+    "text": "Accordingly, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Board concludes that the agency’s duty to notify and assist has been fully met, and no further development is necessary prior to reaching a final decision on the merits of the appeal."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-027",
+  "level": "long",
+  "seconds": 8.4,
+  "numbers_ok": true,
+  "output": "In considering the appropriate disability rating for the Veteran's service-connected sinusitis, the undersigned has conducted a thorough review of the complete claims file, which includes service treatment records, post-service private and VA medical records, and the clinical observations from the most recent VA examination. Service connection for sinusitis was previously granted on a direct basis, as the chronicity and severity of the condition originated during the Veteran's period of active military service. The main issue now before the agency is whether the current ten percent evaluation accurately represents the extent and severity of the disability as outlined in the relevant diagnostic codes, or if the frequency and severity of the Veteran's symptoms justify a higher rating. Under the governing regulations, sinusitis is evaluated based on the frequency of acute infections that require medical intervention, such as treatment with antibiotics, or on the presence of non-infectious symptoms that include chronic congestion, headaches, and tenderness. A ten-percent evaluation is generally assigned for chronic sinusitis that demonstrates characteristic pain, intermittent purulent discharge, and frequent episodes of infection that require medical care. A rating of thirty percent requires evidence that shows characteristic pain, intermittent purulent discharge, and constant headaches, or a severe condition with frequent infections that require continuous or near-continuous antibiotic treatment. Review of the medical evidence of record shows that the Veteran has consistently reported chronic sinus congestion, facial pressure, and occasional headaches. However, the treatment records do not document the frequency of acute infections or the necessity for continuous or near-continuous medical intervention that would support a rating in excess of ten percent. The clinical notes from the recent VA examination specifically document that while the Veteran suffers from mild to moderate chronic sinusitis, there is an absence of frequent incapacitating episodes requiring prolonged physician visits or intensive pharmacotherapy regimens. There is no evidence of extensive bone destruction or other severe complications that might otherwise compel a higher schedular evaluation. It is also noted that the Veteran has not submitted any private medical evidence detailing treatment that would contradict the findings of the VA examiner or establish a greater level of disability during the relevant appeal period. The current ten-percent evaluation is accurate and fully supported by the preponderance of the evidence. Consideration was given to the appropriateness of referral for an extraschedular rating under the regulations, but the record does not show that the Veteran's sinusitis demonstrates an exceptional or unusual disability picture with marked interference with employment or peculiar features that would make the periodic schedular evaluations inadequate. The ten-percent evaluation for sinusitis is confirmed and continued.",
+  "score_before": 93,
+  "score_after": 67,
+  "iterations": 1,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In "
+   },
+   {
+    "op": "removed",
+    "text": "evaluating the proper "
+   },
+   {
+    "op": "added",
+    "text": "considering the appropriate "
+   },
+   {
+    "op": "same",
+    "text": "disability rating for the Veteran's service-connected sinusitis, the undersigned has "
+   },
+   {
+    "op": "removed",
+    "text": "carefully reviewed the entire claims file, including "
+   },
+   {
+    "op": "added",
+    "text": "conducted a thorough review of the complete claims file, which includes "
+   },
+   {
+    "op": "same",
+    "text": "service treatment records, "
+   },
+   {
+    "op": "removed",
+    "text": "subsequent "
+   },
+   {
+    "op": "added",
+    "text": "post-service "
+   },
+   {
+    "op": "same",
+    "text": "private and VA medical "
+   },
+   {
+    "op": "removed",
+    "text": "documentation, "
+   },
+   {
+    "op": "added",
+    "text": "records, "
+   },
+   {
+    "op": "same",
+    "text": "and the clinical "
+   },
+   {
+    "op": "removed",
+    "text": "findings "
+   },
+   {
+    "op": "added",
+    "text": "observations "
+   },
+   {
+    "op": "same",
+    "text": "from the most recent VA examination. Service connection for sinusitis was previously "
+   },
+   {
+    "op": "removed",
+    "text": "established "
+   },
+   {
+    "op": "added",
+    "text": "granted "
+   },
+   {
+    "op": "same",
+    "text": "on a direct basis, "
+   },
+   {
+    "op": "removed",
+    "text": "recognizing that "
+   },
+   {
+    "op": "added",
+    "text": "as "
+   },
+   {
+    "op": "same",
+    "text": "the chronicity and severity of the condition "
+   },
+   {
+    "op": "removed",
+    "text": "had its inception "
+   },
+   {
+    "op": "added",
+    "text": "originated "
+   },
+   {
+    "op": "same",
+    "text": "during the Veteran's "
+   },
+   {
+    "op": "added",
+    "text": "period of "
+   },
+   {
+    "op": "same",
+    "text": "active military service. The "
+   },
+   {
+    "op": "removed",
+    "text": "central issue currently "
+   },
+   {
+    "op": "added",
+    "text": "main issue now "
+   },
+   {
+    "op": "same",
+    "text": "before the agency is whether the current "
+   },
+   {
+    "op": "removed",
+    "text": "evaluation of ten percent adequately reflects the full "
+   },
+   {
+    "op": "added",
+    "text": "ten percent evaluation accurately represents the "
+   },
+   {
+    "op": "same",
+    "text": "extent and severity of the disability "
+   },
+   {
+    "op": "removed",
+    "text": "under the applicable "
+   },
+   {
+    "op": "added",
+    "text": "as outlined in the relevant "
+   },
+   {
+    "op": "same",
+    "text": "diagnostic codes, or if "
+   },
+   {
+    "op": "removed",
+    "text": "a higher rating is warranted based on "
+   },
+   {
+    "op": "same",
+    "text": "the frequency and "
+   },
+   {
+    "op": "removed",
+    "text": "intensity of the symptoms experienced. Pursuant to "
+   },
+   {
+    "op": "added",
+    "text": "severity of the Veteran's symptoms justify a higher rating. Under "
+   },
+   {
+    "op": "same",
+    "text": "the governing regulations, sinusitis is evaluated based on the frequency of acute infections "
+   },
+   {
+    "op": "removed",
+    "text": "requiring "
+   },
+   {
+    "op": "added",
+    "text": "that require "
+   },
+   {
+    "op": "same",
+    "text": "medical intervention, such as "
+   },
+   {
+    "op": "removed",
+    "text": "courses of antibiotics, or based on non-infectious symptoms such as "
+   },
+   {
+    "op": "added",
+    "text": "treatment with antibiotics, or on the presence of non-infectious symptoms that include "
+   },
+   {
+    "op": "same",
+    "text": "chronic congestion, headaches, and tenderness. A ten-percent evaluation is generally assigned for chronic sinusitis "
+   },
+   {
+    "op": "removed",
+    "text": "showing "
+   },
+   {
+    "op": "added",
+    "text": "that demonstrates "
+   },
+   {
+    "op": "same",
+    "text": "characteristic pain, intermittent purulent discharge, and frequent episodes of infection "
+   },
+   {
+    "op": "removed",
+    "text": "requiring medical care. To warrant a higher "
+   },
+   {
+    "op": "added",
+    "text": "that require medical care. A "
+   },
+   {
+    "op": "same",
+    "text": "rating of thirty "
+   },
+   {
+    "op": "removed",
+    "text": "percent, the evidence must demonstrate "
+   },
+   {
+    "op": "added",
+    "text": "percent requires evidence that shows "
+   },
+   {
+    "op": "same",
+    "text": "characteristic pain, intermittent purulent discharge, and constant headaches, or a severe condition with frequent infections "
+   },
+   {
+    "op": "removed",
+    "text": "requiring "
+   },
+   {
+    "op": "added",
+    "text": "that require "
+   },
+   {
+    "op": "same",
+    "text": "continuous or near-continuous antibiotic treatment. "
+   },
+   {
+    "op": "removed",
+    "text": "Upon review "
+   },
+   {
+    "op": "added",
+    "text": "Review "
+   },
+   {
+    "op": "same",
+    "text": "of the medical evidence of "
+   },
+   {
+    "op": "removed",
+    "text": "record, "
+   },
+   {
+    "op": "added",
+    "text": "record shows that "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran has consistently reported "
+   },
+   {
+    "op": "removed",
+    "text": "experiencing "
+   },
+   {
+    "op": "same",
+    "text": "chronic sinus congestion, facial pressure, and occasional headaches. However, the treatment records do not document the frequency of acute infections or the necessity for continuous or near-continuous medical intervention that would support a rating in excess of ten percent. The clinical notes from the recent VA examination specifically document that while the Veteran suffers from mild to moderate chronic sinusitis, there is an absence of frequent incapacitating episodes requiring prolonged physician visits or intensive pharmacotherapy regimens. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, there "
+   },
+   {
+    "op": "added",
+    "text": "There "
+   },
+   {
+    "op": "same",
+    "text": "is no evidence of extensive bone destruction or other severe complications that might otherwise compel a higher schedular evaluation. It is also noted that the Veteran has not submitted any private medical evidence detailing treatment that would contradict the findings of the VA examiner or establish a greater level of disability during the relevant appeal period. "
+   },
+   {
+    "op": "removed",
+    "text": "Accordingly, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "current ten-percent evaluation is "
+   },
+   {
+    "op": "removed",
+    "text": "determined to be both "
+   },
+   {
+    "op": "same",
+    "text": "accurate and fully supported by the preponderance of the evidence. Consideration "
+   },
+   {
+    "op": "removed",
+    "text": "has been given to whether "
+   },
+   {
+    "op": "added",
+    "text": "was given to the appropriateness of "
+   },
+   {
+    "op": "same",
+    "text": "referral for an extraschedular rating "
+   },
+   {
+    "op": "removed",
+    "text": "is appropriate under the regulations. However, the record fails to demonstrate "
+   },
+   {
+    "op": "added",
+    "text": "under the regulations, but the record does not show "
+   },
+   {
+    "op": "same",
+    "text": "that the Veteran's sinusitis "
+   },
+   {
+    "op": "removed",
+    "text": "presents such "
+   },
+   {
+    "op": "added",
+    "text": "demonstrates "
+   },
+   {
+    "op": "same",
+    "text": "an exceptional or unusual disability "
+   },
+   {
+    "op": "removed",
+    "text": "picture, with such related "
+   },
+   {
+    "op": "added",
+    "text": "picture with "
+   },
+   {
+    "op": "same",
+    "text": "marked interference with employment or peculiar "
+   },
+   {
+    "op": "removed",
+    "text": "features, as to render "
+   },
+   {
+    "op": "added",
+    "text": "features that would make "
+   },
+   {
+    "op": "same",
+    "text": "the periodic schedular evaluations inadequate. "
+   },
+   {
+    "op": "removed",
+    "text": "Therefore, the existing "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "ten-percent evaluation for sinusitis "
+   },
+   {
+    "op": "removed",
+    "text": "must be "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "confirmed and continued."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-030",
+  "level": "long",
+  "seconds": 8.6,
+  "numbers_ok": true,
+  "output": "The evaluation of the veteran’s appeal concerns entitlement to benefits under the American Recovery and Reinvestment Act of 2009 in relation to service in the organized military forces of the Commonwealth of the Philippines. Eligibility for these compensation benefits requires that the veteran meet specific statutory criteria established to recognize the wartime service of certain Filipino veterans who served under United States command during World War II. The relevant legal framework establishes that entitlement depends on whether the veteran’s name appears on official and recognized rosters and service records maintained by the Department of Defense and the Department of the Army that document active-duty status during the qualifying periods. The evidence of record does not demonstrate that the veteran was duly enlisted and served within the recognized guerrilla forces or the Philippine Scouts during the prescribed dates of the conflict. A review of the historical military registries and the reconstructed records from the National Personnel Records Center and allied archives does not show authentic documentation that establishes the active service required for this specific enactment. While the Board acknowledges the historical contributions and sacrifices made by Filipino nationals in defense of freedom during the Pacific theater, it is bound by the explicit eligibility thresholds enacted by Congress. The American Recovery and Reinvestment Act requires compliance with established verification procedures, and benefit entitlement cannot be based only on unverified personal statements, family accounts, or broad claims of wartime participation without corroborating documentation from official military archives. As verification from the designated service departments is not present in the claims file, the legal criteria for establishing service connection and entitlement to benefits under the referenced statute have not been met. Therefore, the claim for benefits under the American Recovery and Reinvestment Act is denied, as the preponderance of the evidence shows that the statutory requirements for recognition are not fulfilled.",
+  "score_before": 89,
+  "score_after": 52,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The "
+   },
+   {
+    "op": "removed",
+    "text": "veteran’s appeal requires an evaluation of "
+   },
+   {
+    "op": "added",
+    "text": "evaluation of the veteran’s appeal concerns "
+   },
+   {
+    "op": "same",
+    "text": "entitlement to benefits under the American Recovery and Reinvestment Act of "
+   },
+   {
+    "op": "removed",
+    "text": "2009, specifically concerning "
+   },
+   {
+    "op": "added",
+    "text": "2009 in relation to "
+   },
+   {
+    "op": "same",
+    "text": "service in the organized military forces of the Commonwealth of the Philippines. Eligibility for these "
+   },
+   {
+    "op": "removed",
+    "text": "specific compensation benefits depends upon meeting precise "
+   },
+   {
+    "op": "added",
+    "text": "compensation benefits requires that the veteran meet specific "
+   },
+   {
+    "op": "same",
+    "text": "statutory criteria established to recognize the wartime service of certain Filipino veterans who "
+   },
+   {
+    "op": "removed",
+    "text": "fought "
+   },
+   {
+    "op": "added",
+    "text": "served "
+   },
+   {
+    "op": "same",
+    "text": "under United States command during World War II. "
+   },
+   {
+    "op": "removed",
+    "text": "Under the governing legal framework, the critical determination rests "
+   },
+   {
+    "op": "added",
+    "text": "The relevant legal framework establishes that entitlement depends "
+   },
+   {
+    "op": "same",
+    "text": "on whether the veteran’s name appears on "
+   },
+   {
+    "op": "removed",
+    "text": "official, "
+   },
+   {
+    "op": "added",
+    "text": "official and "
+   },
+   {
+    "op": "same",
+    "text": "recognized rosters and service records maintained by the Department of Defense and the Department of the "
+   },
+   {
+    "op": "removed",
+    "text": "Army, which verify "
+   },
+   {
+    "op": "added",
+    "text": "Army that document "
+   },
+   {
+    "op": "same",
+    "text": "active-duty status during the "
+   },
+   {
+    "op": "removed",
+    "text": "relevant "
+   },
+   {
+    "op": "same",
+    "text": "qualifying periods. The evidence of record "
+   },
+   {
+    "op": "removed",
+    "text": "fails to "
+   },
+   {
+    "op": "added",
+    "text": "does not "
+   },
+   {
+    "op": "same",
+    "text": "demonstrate that the veteran was duly enlisted and served within the recognized guerrilla forces or the Philippine Scouts during the prescribed dates of the conflict. A "
+   },
+   {
+    "op": "removed",
+    "text": "comprehensive "
+   },
+   {
+    "op": "same",
+    "text": "review of the historical military "
+   },
+   {
+    "op": "removed",
+    "text": "registries, including "
+   },
+   {
+    "op": "added",
+    "text": "registries and "
+   },
+   {
+    "op": "same",
+    "text": "the reconstructed records "
+   },
+   {
+    "op": "removed",
+    "text": "provided by "
+   },
+   {
+    "op": "added",
+    "text": "from "
+   },
+   {
+    "op": "same",
+    "text": "the National Personnel Records Center and allied "
+   },
+   {
+    "op": "removed",
+    "text": "archives, does not contain any authentic documentation establishing the requisite active service for the purposes of "
+   },
+   {
+    "op": "added",
+    "text": "archives does not show authentic documentation that establishes the active service required for "
+   },
+   {
+    "op": "same",
+    "text": "this specific enactment. While the Board acknowledges the "
+   },
+   {
+    "op": "removed",
+    "text": "profound "
+   },
+   {
+    "op": "same",
+    "text": "historical contributions and sacrifices made by Filipino nationals in defense of freedom during the Pacific theater, it is bound by the explicit eligibility thresholds enacted by Congress. The American Recovery and Reinvestment Act "
+   },
+   {
+    "op": "removed",
+    "text": "mandates strict adherence to official "
+   },
+   {
+    "op": "added",
+    "text": "requires compliance with established "
+   },
+   {
+    "op": "same",
+    "text": "verification procedures, and "
+   },
+   {
+    "op": "removed",
+    "text": "benefits cannot be granted based solely "
+   },
+   {
+    "op": "added",
+    "text": "benefit entitlement cannot be based only "
+   },
+   {
+    "op": "same",
+    "text": "on unverified personal "
+   },
+   {
+    "op": "removed",
+    "text": "history, family testimony, or generalized assertions "
+   },
+   {
+    "op": "added",
+    "text": "statements, family accounts, or broad claims "
+   },
+   {
+    "op": "same",
+    "text": "of wartime participation without corroborating "
+   },
+   {
+    "op": "removed",
+    "text": "archival proof "
+   },
+   {
+    "op": "added",
+    "text": "documentation "
+   },
+   {
+    "op": "same",
+    "text": "from official military "
+   },
+   {
+    "op": "removed",
+    "text": "repositories. Because the necessary "
+   },
+   {
+    "op": "added",
+    "text": "archives. As "
+   },
+   {
+    "op": "same",
+    "text": "verification from the "
+   },
+   {
+    "op": "removed",
+    "text": "authorized "
+   },
+   {
+    "op": "added",
+    "text": "designated "
+   },
+   {
+    "op": "same",
+    "text": "service departments is "
+   },
+   {
+    "op": "removed",
+    "text": "absent from "
+   },
+   {
+    "op": "added",
+    "text": "not present in "
+   },
+   {
+    "op": "same",
+    "text": "the claims file, the legal "
+   },
+   {
+    "op": "removed",
+    "text": "requirements "
+   },
+   {
+    "op": "added",
+    "text": "criteria "
+   },
+   {
+    "op": "same",
+    "text": "for establishing service connection and "
+   },
+   {
+    "op": "removed",
+    "text": "benefit entitlement under the cited "
+   },
+   {
+    "op": "added",
+    "text": "entitlement to benefits under the referenced "
+   },
+   {
+    "op": "same",
+    "text": "statute have not been "
+   },
+   {
+    "op": "removed",
+    "text": "satisfied. Consequently, "
+   },
+   {
+    "op": "added",
+    "text": "met. Therefore, "
+   },
+   {
+    "op": "same",
+    "text": "the claim for benefits under the American Recovery and Reinvestment Act "
+   },
+   {
+    "op": "removed",
+    "text": "must be "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "denied, as the preponderance of the evidence "
+   },
+   {
+    "op": "removed",
+    "text": "demonstrates "
+   },
+   {
+    "op": "added",
+    "text": "shows "
+   },
+   {
+    "op": "same",
+    "text": "that the statutory "
+   },
+   {
+    "op": "removed",
+    "text": "prerequisites "
+   },
+   {
+    "op": "added",
+    "text": "requirements "
+   },
+   {
+    "op": "same",
+    "text": "for recognition are not "
+   },
+   {
+    "op": "removed",
+    "text": "met. "
+   },
+   {
+    "op": "added",
+    "text": "fulfilled. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-033",
+  "level": "short",
+  "seconds": 10.4,
+  "numbers_ok": true,
+  "output": "Congenital hearing loss occurs in approximately one to two of every one thousand live births and constitutes a significant global health concern with profound consequences for the development of speech, language, and cognition. While environmental factors contribute to a portion of these cases, a substantial majority stem from genetic abnormalities. Advances in molecular diagnostics, especially next-generation sequencing, have transformed the identification of the complex genetic architecture found in hereditary hearing loss. Identification of specific pathogenic variants in infants plays an essential role in early clinical intervention, prognostic counseling, and personalized clinical management. Although molecular diagnostic technologies have advanced, the incorporation of genetic findings into standard neonatal clinical care remains limited, which makes continued research into the relationship between genotype and phenotype necessary.",
+  "score_before": 100,
+  "score_after": 50,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Congenital hearing loss "
+   },
+   {
+    "op": "removed",
+    "text": "affects "
+   },
+   {
+    "op": "added",
+    "text": "occurs in "
+   },
+   {
+    "op": "same",
+    "text": "approximately one to two "
+   },
+   {
+    "op": "removed",
+    "text": "per "
+   },
+   {
+    "op": "added",
+    "text": "of "
+   },
+   {
+    "op": "same",
+    "text": "every one thousand live "
+   },
+   {
+    "op": "removed",
+    "text": "births, presenting "
+   },
+   {
+    "op": "added",
+    "text": "births and constitutes "
+   },
+   {
+    "op": "same",
+    "text": "a significant global health "
+   },
+   {
+    "op": "removed",
+    "text": "challenge with profound implications for "
+   },
+   {
+    "op": "added",
+    "text": "concern with profound consequences for the development of "
+   },
+   {
+    "op": "same",
+    "text": "speech, language, and "
+   },
+   {
+    "op": "removed",
+    "text": "cognitive development. "
+   },
+   {
+    "op": "added",
+    "text": "cognition. "
+   },
+   {
+    "op": "same",
+    "text": "While environmental factors contribute to a portion of these cases, a substantial majority stem from genetic abnormalities. Advances in molecular diagnostics, "
+   },
+   {
+    "op": "removed",
+    "text": "particularly "
+   },
+   {
+    "op": "added",
+    "text": "especially "
+   },
+   {
+    "op": "same",
+    "text": "next-generation sequencing, have "
+   },
+   {
+    "op": "removed",
+    "text": "revolutionized our ability to uncover "
+   },
+   {
+    "op": "added",
+    "text": "transformed the identification of "
+   },
+   {
+    "op": "same",
+    "text": "the complex genetic architecture "
+   },
+   {
+    "op": "removed",
+    "text": "underlying "
+   },
+   {
+    "op": "added",
+    "text": "found in "
+   },
+   {
+    "op": "same",
+    "text": "hereditary hearing loss. "
+   },
+   {
+    "op": "removed",
+    "text": "Identifying "
+   },
+   {
+    "op": "added",
+    "text": "Identification of "
+   },
+   {
+    "op": "same",
+    "text": "specific pathogenic variants in infants "
+   },
+   {
+    "op": "removed",
+    "text": "is crucial for "
+   },
+   {
+    "op": "added",
+    "text": "plays an essential role in "
+   },
+   {
+    "op": "same",
+    "text": "early clinical intervention, prognostic counseling, and personalized "
+   },
+   {
+    "op": "removed",
+    "text": "management. Despite these technological leaps, translating "
+   },
+   {
+    "op": "added",
+    "text": "clinical management. Although molecular diagnostic technologies have advanced, the incorporation of "
+   },
+   {
+    "op": "same",
+    "text": "genetic findings into "
+   },
+   {
+    "op": "removed",
+    "text": "routine neonatal care remains challenging, necessitating further investigation into genotype-phenotype correlations. "
+   },
+   {
+    "op": "added",
+    "text": "standard neonatal clinical care remains limited, which makes continued research into the relationship between genotype and phenotype necessary. "
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-036",
+  "level": "short",
+  "seconds": 14.1,
+  "numbers_ok": true,
+  "output": "Hereditary hearing loss is a significant clinical challenge that is characterized by profound genetic heterogeneity and phenotypic heterogeneity. Approximately half of all congenital and early-onset hearing impairments stem from genetic factors. These conditions are classified as syndromic forms that involve multiple organ systems or as non-syndromic forms that involve only the auditory apparatus. Inheritance patterns in hereditary hearing loss include autosomal dominant forms, autosomal recessive forms, X-linked forms, and mitochondrial forms. Researchers have so far identified more than one hundred causative genes that are associated with these disorders, which span critical cellular processes.",
+  "score_before": 100,
+  "score_after": 52,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Hereditary hearing loss "
+   },
+   {
+    "op": "removed",
+    "text": "represents "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "a significant clinical challenge "
+   },
+   {
+    "op": "added",
+    "text": "that is "
+   },
+   {
+    "op": "same",
+    "text": "characterized by profound genetic "
+   },
+   {
+    "op": "added",
+    "text": "heterogeneity "
+   },
+   {
+    "op": "same",
+    "text": "and phenotypic heterogeneity. Approximately half of all congenital and early-onset hearing impairments stem from genetic factors. These conditions are "
+   },
+   {
+    "op": "removed",
+    "text": "broadly categorized into syndromic forms, which "
+   },
+   {
+    "op": "added",
+    "text": "classified as syndromic forms that "
+   },
+   {
+    "op": "same",
+    "text": "involve multiple organ "
+   },
+   {
+    "op": "removed",
+    "text": "systems, and non-syndromic forms, which affect solely "
+   },
+   {
+    "op": "added",
+    "text": "systems or as non-syndromic forms that involve only "
+   },
+   {
+    "op": "same",
+    "text": "the auditory apparatus. "
+   },
+   {
+    "op": "removed",
+    "text": "The inheritance patterns are equally diverse, encompassing autosomal dominant, autosomal recessive, X-linked, and mitochondrial modes. To date, researchers have identified over "
+   },
+   {
+    "op": "added",
+    "text": "Inheritance patterns in hereditary hearing loss include autosomal dominant forms, autosomal recessive forms, X-linked forms, and mitochondrial forms. Researchers have so far identified more than "
+   },
+   {
+    "op": "same",
+    "text": "one hundred causative genes "
+   },
+   {
+    "op": "added",
+    "text": "that are "
+   },
+   {
+    "op": "same",
+    "text": "associated with these disorders, "
+   },
+   {
+    "op": "removed",
+    "text": "spanning "
+   },
+   {
+    "op": "added",
+    "text": "which span "
+   },
+   {
+    "op": "same",
+    "text": "critical cellular processes."
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-039",
+  "level": "short",
+  "seconds": 4.5,
+  "numbers_ok": true,
+  "output": "Knee osteoarthritis is a debilitating joint disorder characterized by progressive degradation of articular cartilage, subchondral bone remodeling, and chronic inflammation. Knee osteoarthritis is a leading cause of global disability and chronic pain among older adults, and understanding the development of knee osteoarthritis remains a primary focus of musculoskeletal research. The etiology of knee osteoarthritis is multifactorial, arising from systemic and biomechanical variables that include advanced age, genetic predisposition, metabolic syndrome, joint injury, and abnormal mechanical loading. Accurately diagnosing knee osteoarthritis early in the disease trajectory continues to present significant clinical challenges, as conventional radiographic findings frequently correlate poorly with patient-reported symptom severity. Modern diagnostic frameworks increasingly emphasize integrating advanced imaging modalities with emerging biochemical biomarkers to achieve timely and precise identification and improve patient outcomes.",
+  "score_before": 99,
+  "score_after": 32,
+  "iterations": 0,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Knee osteoarthritis is a debilitating joint disorder characterized by "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "progressive degradation of articular cartilage, subchondral bone remodeling, and chronic inflammation. "
+   },
+   {
+    "op": "removed",
+    "text": "As "
+   },
+   {
+    "op": "added",
+    "text": "Knee osteoarthritis is "
+   },
+   {
+    "op": "same",
+    "text": "a leading cause of global disability and chronic pain among older adults, "
+   },
+   {
+    "op": "removed",
+    "text": "understanding its development "
+   },
+   {
+    "op": "added",
+    "text": "and understanding the development of knee osteoarthritis "
+   },
+   {
+    "op": "same",
+    "text": "remains a primary focus of musculoskeletal research. The etiology of "
+   },
+   {
+    "op": "removed",
+    "text": "the condition is notoriously multifactorial, stemming from a complex interplay of "
+   },
+   {
+    "op": "added",
+    "text": "knee osteoarthritis is multifactorial, arising from "
+   },
+   {
+    "op": "same",
+    "text": "systemic and biomechanical "
+   },
+   {
+    "op": "removed",
+    "text": "variables, including "
+   },
+   {
+    "op": "added",
+    "text": "variables that include "
+   },
+   {
+    "op": "same",
+    "text": "advanced age, genetic predisposition, metabolic syndrome, joint injury, and abnormal mechanical loading. Accurately diagnosing knee osteoarthritis early in "
+   },
+   {
+    "op": "removed",
+    "text": "its "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "disease trajectory continues to present significant clinical challenges, as conventional radiographic findings frequently correlate poorly with patient-reported symptom severity. "
+   },
+   {
+    "op": "removed",
+    "text": "Consequently, modern "
+   },
+   {
+    "op": "added",
+    "text": "Modern "
+   },
+   {
+    "op": "same",
+    "text": "diagnostic frameworks increasingly emphasize integrating advanced imaging modalities with emerging biochemical biomarkers to achieve "
+   },
+   {
+    "op": "removed",
+    "text": "timely, "
+   },
+   {
+    "op": "added",
+    "text": "timely and "
+   },
+   {
+    "op": "same",
+    "text": "precise identification and improve "
+   },
+   {
+    "op": "removed",
+    "text": "overall "
+   },
+   {
+    "op": "same",
+    "text": "patient outcomes."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-042",
+  "level": "short",
+  "seconds": 10.1,
+  "numbers_ok": true,
+  "output": "Depression among adolescents living with human immunodeficiency virus represents a critical public health challenge in sub-Saharan Africa, particularly within resource-limited settings like Malawi. Adolescents living with chronic illness experience an added burden of psychological distress, stigma, and developmental transitions, which results in a significantly higher risk of depressive disorders. Despite the well-documented intersection of mental health and poor viral suppression, clinical depression frequently remains underdiagnosed and undertreated in this vulnerable population. Accurate identification is hindered by a lack of culturally validated screening instruments tailored for local youth. It is necessary to address this diagnostic gap by conducting a rigorous evaluation of existing psychometric tools in order to ensure reliable and equitable integration of mental health care.",
+  "score_before": 74,
+  "score_after": 1,
+  "iterations": 1,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Depression among adolescents living with human immunodeficiency virus represents a critical public health challenge in sub-Saharan Africa, particularly within resource-limited settings like Malawi. Adolescents "
+   },
+   {
+    "op": "removed",
+    "text": "navigating chronic illness face a compounding "
+   },
+   {
+    "op": "added",
+    "text": "living with chronic illness experience an added "
+   },
+   {
+    "op": "same",
+    "text": "burden of psychological distress, stigma, and developmental transitions, which "
+   },
+   {
+    "op": "removed",
+    "text": "significantly elevates their risk for "
+   },
+   {
+    "op": "added",
+    "text": "results in a significantly higher risk of "
+   },
+   {
+    "op": "same",
+    "text": "depressive disorders. Despite the well-documented intersection of mental health and poor viral suppression, clinical depression frequently remains underdiagnosed and undertreated in this vulnerable population. Accurate identification is hindered by a lack of culturally validated screening instruments tailored for local youth. "
+   },
+   {
+    "op": "removed",
+    "text": "Addressing "
+   },
+   {
+    "op": "added",
+    "text": "It is necessary to address "
+   },
+   {
+    "op": "same",
+    "text": "this diagnostic gap "
+   },
+   {
+    "op": "removed",
+    "text": "is essential, necessitating "
+   },
+   {
+    "op": "added",
+    "text": "by conducting "
+   },
+   {
+    "op": "same",
+    "text": "a rigorous evaluation of existing psychometric tools "
+   },
+   {
+    "op": "added",
+    "text": "in order "
+   },
+   {
+    "op": "same",
+    "text": "to ensure reliable and equitable "
+   },
+   {
+    "op": "removed",
+    "text": "mental health care integration. "
+   },
+   {
+    "op": "added",
+    "text": "integration of mental health care. "
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-045",
+  "level": "short",
+  "seconds": 12.5,
+  "numbers_ok": true,
+  "output": "Maternal mental health difficulties that include antenatal depression, postnatal depression, and parenting stress are major public health concerns that significantly affect mothers and their developing children. The distinct and overlapping risk factors that predict these interconnected conditions have not been fully characterized in clinical practice, despite extensive research. Socioeconomic disadvantage, a personal or familial history of psychiatric illness, and inadequate perceived social support are established contributors to maternal mental health difficulties, but the mechanisms by which these vulnerabilities influence outcomes in the perinatal and postpartum periods have not been fully clarified. Early identification of reliable predictive indicators is required to optimize timely screening protocols, to guide targeted preventive interventions, and to reduce adverse long-term outcomes for families.",
+  "score_before": 100,
+  "score_after": 98,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Maternal mental health "
+   },
+   {
+    "op": "removed",
+    "text": "difficulties, specifically "
+   },
+   {
+    "op": "added",
+    "text": "difficulties that include "
+   },
+   {
+    "op": "same",
+    "text": "antenatal depression, postnatal depression, and parenting "
+   },
+   {
+    "op": "removed",
+    "text": "stress, represent significant "
+   },
+   {
+    "op": "added",
+    "text": "stress are major "
+   },
+   {
+    "op": "same",
+    "text": "public health concerns "
+   },
+   {
+    "op": "removed",
+    "text": "with profound implications for both the mother and the developing child. Despite extensive research, the "
+   },
+   {
+    "op": "added",
+    "text": "that significantly affect mothers and their developing children. The "
+   },
+   {
+    "op": "same",
+    "text": "distinct and overlapping risk factors "
+   },
+   {
+    "op": "removed",
+    "text": "predictive of "
+   },
+   {
+    "op": "added",
+    "text": "that predict "
+   },
+   {
+    "op": "same",
+    "text": "these interconnected conditions "
+   },
+   {
+    "op": "removed",
+    "text": "remain incompletely understood in contemporary clinical practice. While socioeconomic "
+   },
+   {
+    "op": "added",
+    "text": "have not been fully characterized in clinical practice, despite extensive research. Socioeconomic "
+   },
+   {
+    "op": "same",
+    "text": "disadvantage, a personal or familial history of psychiatric illness, and inadequate perceived social support are "
+   },
+   {
+    "op": "removed",
+    "text": "widely recognized contributors, the specific "
+   },
+   {
+    "op": "added",
+    "text": "established contributors to maternal mental health difficulties, but the "
+   },
+   {
+    "op": "same",
+    "text": "mechanisms by which these vulnerabilities "
+   },
+   {
+    "op": "removed",
+    "text": "translate across "
+   },
+   {
+    "op": "added",
+    "text": "influence outcomes in "
+   },
+   {
+    "op": "same",
+    "text": "the perinatal and postpartum periods "
+   },
+   {
+    "op": "removed",
+    "text": "require further elucidation. Identifying robust, early "
+   },
+   {
+    "op": "added",
+    "text": "have not been fully clarified. Early identification of reliable "
+   },
+   {
+    "op": "same",
+    "text": "predictive indicators is "
+   },
+   {
+    "op": "removed",
+    "text": "essential for optimizing "
+   },
+   {
+    "op": "added",
+    "text": "required to optimize "
+   },
+   {
+    "op": "same",
+    "text": "timely screening protocols, "
+   },
+   {
+    "op": "removed",
+    "text": "guiding "
+   },
+   {
+    "op": "added",
+    "text": "to guide "
+   },
+   {
+    "op": "same",
+    "text": "targeted preventive interventions, and "
+   },
+   {
+    "op": "removed",
+    "text": "ultimately mitigating adverse long-term family outcomes. "
+   },
+   {
+    "op": "added",
+    "text": "to reduce adverse long-term outcomes for families. "
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-048",
+  "level": "short",
+  "seconds": 8.6,
+  "numbers_ok": true,
+  "output": "Obstructive sleep apnea syndrome is a prevalent disorder characterized by recurrent episodes of upper airway collapse during sleep, which leads to intermittent hypoxia and sleep fragmentation. A primary physiological consequence of obstructive sleep apnea syndrome is the chronic upregulation of sympathetic nervous system activity, which contributes to significant cardiovascular morbidity, including systemic hypertension and arrhythmias. Although the apnea-hypopnea index remains the standard diagnostic metric for quantifying disease severity, the direct correlation between the apnea-hypopnea index and heightened sympathetic vasomotor tone requires further investigation. Understanding the relationship between sympathetic nervous system activity and obstructive sleep apnea syndrome is important for identifying patients at elevated cardiovascular risk and for optimizing targeted therapeutic interventions in clinical practice.",
+  "score_before": 100,
+  "score_after": 65,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Obstructive sleep apnea syndrome is a prevalent disorder characterized by recurrent episodes of upper airway collapse during sleep, "
+   },
+   {
+    "op": "removed",
+    "text": "leading "
+   },
+   {
+    "op": "added",
+    "text": "which leads "
+   },
+   {
+    "op": "same",
+    "text": "to intermittent hypoxia and sleep fragmentation. A primary physiological consequence of "
+   },
+   {
+    "op": "removed",
+    "text": "this condition "
+   },
+   {
+    "op": "added",
+    "text": "obstructive sleep apnea syndrome "
+   },
+   {
+    "op": "same",
+    "text": "is the chronic upregulation of sympathetic nervous system activity, which "
+   },
+   {
+    "op": "removed",
+    "text": "significantly contributes to "
+   },
+   {
+    "op": "added",
+    "text": "contributes to significant "
+   },
+   {
+    "op": "same",
+    "text": "cardiovascular morbidity, including systemic hypertension and arrhythmias. Although the apnea-hypopnea index remains the standard diagnostic metric for quantifying disease severity, "
+   },
+   {
+    "op": "removed",
+    "text": "its direct correlation with "
+   },
+   {
+    "op": "added",
+    "text": "the direct correlation between the apnea-hypopnea index and "
+   },
+   {
+    "op": "same",
+    "text": "heightened sympathetic vasomotor tone requires further investigation. Understanding "
+   },
+   {
+    "op": "removed",
+    "text": "this intricate relationship is crucial "
+   },
+   {
+    "op": "added",
+    "text": "the relationship between sympathetic nervous system activity and obstructive sleep apnea syndrome is important "
+   },
+   {
+    "op": "same",
+    "text": "for identifying patients at elevated cardiovascular risk and "
+   },
+   {
+    "op": "added",
+    "text": "for "
+   },
+   {
+    "op": "same",
+    "text": "optimizing targeted therapeutic interventions in clinical practice."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-051",
+  "level": "short",
+  "seconds": 4.3,
+  "numbers_ok": true,
+  "output": "The medical evidence of record reflects thorough evaluation and treatment for the Veteran's bilateral foot conditions, including multiple surgical interventions. Treatment records from the Department of Veterans Affairs and private providers document chronic pes planus, hammertoes, and related structural abnormalities, which required extensive corrective procedures. The most recent examination details persistent postoperative pain, reduced range of motion, and functional limitations during weight-bearing activities. Although the evidence demonstrates persistent symptoms after surgery, the adjudicator must compare these clinical findings with the statutory and regulatory standards to determine the appropriate disability rating for the residuals of these conditions.",
+  "score_before": 100,
+  "score_after": 100,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The medical evidence of record reflects thorough evaluation and treatment for the Veteran's bilateral foot conditions, including multiple surgical interventions. Treatment records from the Department of Veterans Affairs and private providers document chronic pes planus, hammertoes, and related structural abnormalities, "
+   },
+   {
+    "op": "removed",
+    "text": "necessitating "
+   },
+   {
+    "op": "added",
+    "text": "which required "
+   },
+   {
+    "op": "same",
+    "text": "extensive corrective procedures. The most recent examination details persistent postoperative pain, reduced range of motion, and functional limitations during weight-bearing activities. "
+   },
+   {
+    "op": "removed",
+    "text": "While the evidence confirms ongoing symptomatology following "
+   },
+   {
+    "op": "added",
+    "text": "Although the evidence demonstrates persistent symptoms after "
+   },
+   {
+    "op": "same",
+    "text": "surgery, the adjudicator must "
+   },
+   {
+    "op": "removed",
+    "text": "weigh "
+   },
+   {
+    "op": "added",
+    "text": "compare "
+   },
+   {
+    "op": "same",
+    "text": "these clinical findings "
+   },
+   {
+    "op": "removed",
+    "text": "against "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "the statutory and regulatory "
+   },
+   {
+    "op": "removed",
+    "text": "criteria "
+   },
+   {
+    "op": "added",
+    "text": "standards "
+   },
+   {
+    "op": "same",
+    "text": "to determine the appropriate disability rating "
+   },
+   {
+    "op": "removed",
+    "text": "warranted "
+   },
+   {
+    "op": "same",
+    "text": "for the residuals of these conditions."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-054",
+  "level": "short",
+  "seconds": 2.4,
+  "numbers_ok": true,
+  "output": "The appellant asserts that the Department of Veterans Affairs did not meet its statutory obligation to provide sufficient notice of the information and evidence required to substantiate the claim. Under the legal burden of proof established by the United States Court of Appeals for Veterans Claims, when a claimant raises an allegation of deficiency in the notification process, the agency must then demonstrate compliance with relevant statutory and regulatory requirements. The record shows that the notification letter failed to include critical information, and the Agency has not presented evidence to rebut the presumption that the notice was inadequate.",
+  "score_before": 88,
+  "score_after": 80,
+  "iterations": 1,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The appellant "
+   },
+   {
+    "op": "removed",
+    "text": "contends "
+   },
+   {
+    "op": "added",
+    "text": "asserts "
+   },
+   {
+    "op": "same",
+    "text": "that the Department of Veterans Affairs "
+   },
+   {
+    "op": "removed",
+    "text": "failed to fulfill its statutory duty to provide adequate notice regarding "
+   },
+   {
+    "op": "added",
+    "text": "did not meet its statutory obligation to provide sufficient notice of "
+   },
+   {
+    "op": "same",
+    "text": "the information and evidence "
+   },
+   {
+    "op": "removed",
+    "text": "necessary "
+   },
+   {
+    "op": "added",
+    "text": "required "
+   },
+   {
+    "op": "same",
+    "text": "to substantiate the claim. "
+   },
+   {
+    "op": "removed",
+    "text": "Regarding "
+   },
+   {
+    "op": "added",
+    "text": "Under "
+   },
+   {
+    "op": "same",
+    "text": "the legal burden of proof "
+   },
+   {
+    "op": "removed",
+    "text": "on this issue, "
+   },
+   {
+    "op": "added",
+    "text": "established by "
+   },
+   {
+    "op": "same",
+    "text": "the United States Court of Appeals for Veterans "
+   },
+   {
+    "op": "removed",
+    "text": "Claims has established that once a claimant alleges a failure "
+   },
+   {
+    "op": "added",
+    "text": "Claims, when a claimant raises an allegation of deficiency "
+   },
+   {
+    "op": "same",
+    "text": "in the notification process, the "
+   },
+   {
+    "op": "removed",
+    "text": "burden shifts to the agency to "
+   },
+   {
+    "op": "added",
+    "text": "agency must then "
+   },
+   {
+    "op": "same",
+    "text": "demonstrate compliance with "
+   },
+   {
+    "op": "removed",
+    "text": "the applicable "
+   },
+   {
+    "op": "added",
+    "text": "relevant "
+   },
+   {
+    "op": "same",
+    "text": "statutory and regulatory "
+   },
+   {
+    "op": "removed",
+    "text": "mandates. The record reveals "
+   },
+   {
+    "op": "added",
+    "text": "requirements. The record shows "
+   },
+   {
+    "op": "same",
+    "text": "that the notification letter "
+   },
+   {
+    "op": "removed",
+    "text": "lacked essential details, "
+   },
+   {
+    "op": "added",
+    "text": "failed to include critical information, "
+   },
+   {
+    "op": "same",
+    "text": "and the Agency has not "
+   },
+   {
+    "op": "removed",
+    "text": "rebutted this presumption of inadequacy. "
+   },
+   {
+    "op": "added",
+    "text": "presented evidence to rebut the presumption that the notice was inadequate. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-057",
+  "level": "short",
+  "seconds": 9.8,
+  "numbers_ok": true,
+  "output": "The evidence of record establishes that the Veteran experienced significant acoustic trauma during active military service. Service records confirm that the Veteran served as a field artillery crewman, an occupational specialty inherently associated with continuous, high-intensity noise exposure from heavy weaponry and ordnance detonation. Furthermore, the post-service medical records of the Veteran document a consistent history of bilateral tinnitus and sensorineural hearing loss which began during active military service and which have persisted continuously since discharge. Lay statements submitted by the Veteran and fellow service members further corroborate frequent exposure to unprotected acoustic blasts during training exercises and field operations. When evaluated in totality, the medical and service evidence is consistent with the established scientific understanding regarding the cumulative and chronic impact of military-related noise exposure on auditory health.",
+  "score_before": 86,
+  "score_after": 66,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The evidence of record establishes that the Veteran experienced significant acoustic trauma during active military service. Service records confirm that the Veteran served as a field artillery crewman, an occupational specialty inherently associated with continuous, high-intensity noise exposure from heavy weaponry and ordnance detonation. Furthermore, the "
+   },
+   {
+    "op": "removed",
+    "text": "Veteran's "
+   },
+   {
+    "op": "same",
+    "text": "post-service medical records "
+   },
+   {
+    "op": "added",
+    "text": "of the Veteran "
+   },
+   {
+    "op": "same",
+    "text": "document a consistent history of bilateral tinnitus and sensorineural hearing "
+   },
+   {
+    "op": "removed",
+    "text": "loss, which onset during service and "
+   },
+   {
+    "op": "added",
+    "text": "loss which began during active military service and which "
+   },
+   {
+    "op": "same",
+    "text": "have persisted continuously since discharge. Lay statements submitted by the Veteran and fellow service members further corroborate frequent exposure to unprotected acoustic blasts during training exercises and field operations. When evaluated in totality, the medical and service evidence is consistent with the established scientific understanding regarding the cumulative and chronic impact of military-related noise exposure on auditory health."
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-060",
+  "level": "short",
+  "seconds": 6.5,
+  "numbers_ok": true,
+  "output": "The record demonstrates that the Veteran experienced significant acoustic trauma during active military service, notably from routine exposure to heavy artillery fire and tactical vehicle engines without consistent hearing protection. Medical literature and established audiological principles consistently demonstrate that continuous or intermittent exposure to high-intensity sound waves results in cumulative, irreversible damage to the delicate sensory hair cells in the inner ear. This physiological deterioration interferes with normal auditory neural pathways, which presents clinically as persistent ringing or buzzing referred to as tinnitus. Although the formal diagnosis was established post-service, the medical nexus is supported by the unbroken chain of auditory complaints originating during active duty, confirming that the current disability is proximately related to service-connected noise exposure.",
+  "score_before": 100,
+  "score_after": 99,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The record demonstrates that the Veteran experienced significant acoustic trauma during active military service, notably from routine exposure to heavy artillery fire and tactical vehicle engines without consistent hearing protection. Medical literature and established audiological principles consistently "
+   },
+   {
+    "op": "removed",
+    "text": "show "
+   },
+   {
+    "op": "added",
+    "text": "demonstrate "
+   },
+   {
+    "op": "same",
+    "text": "that continuous or intermittent exposure to high-intensity sound waves "
+   },
+   {
+    "op": "removed",
+    "text": "causes "
+   },
+   {
+    "op": "added",
+    "text": "results in "
+   },
+   {
+    "op": "same",
+    "text": "cumulative, irreversible damage to the delicate sensory hair cells "
+   },
+   {
+    "op": "removed",
+    "text": "within "
+   },
+   {
+    "op": "added",
+    "text": "in "
+   },
+   {
+    "op": "same",
+    "text": "the inner ear. This physiological deterioration "
+   },
+   {
+    "op": "removed",
+    "text": "directly disrupts "
+   },
+   {
+    "op": "added",
+    "text": "interferes with "
+   },
+   {
+    "op": "same",
+    "text": "normal auditory neural pathways, "
+   },
+   {
+    "op": "removed",
+    "text": "manifesting clinically as the "
+   },
+   {
+    "op": "added",
+    "text": "which presents clinically as "
+   },
+   {
+    "op": "same",
+    "text": "persistent ringing or buzzing "
+   },
+   {
+    "op": "removed",
+    "text": "sensation known "
+   },
+   {
+    "op": "added",
+    "text": "referred to "
+   },
+   {
+    "op": "same",
+    "text": "as tinnitus. Although the formal diagnosis was established post-service, the medical nexus is supported by the unbroken chain of auditory complaints originating during active duty, confirming that the current disability is proximately related to service-connected noise exposure."
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ }
+]

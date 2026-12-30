@@ -1,0 +1,3230 @@
+[
+ {
+  "id": "ai-001",
+  "level": "long",
+  "seconds": 36.1,
+  "numbers_ok": true,
+  "output": "Hearing loss is a prevalent condition that affects adults worldwide and leads to significant effects on individual health, social participation, and quality of life. Traditional assessments of hearing impairment have predominantly relied on audiometric evaluations that quantify the degree of hearing loss. These measurements often do not consider how hearing loss is related to changes in a person's ability to function and in participation in societal roles. The International Classification of Functioning, Disability, and Health (ICF) provides a framework to address these limitations by examining the nature of health and disability. The ICF shifts the focus from physical impairment alone to understanding the wider spectrum of how physical impairments interact with personal and environmental factors. This approach emphasizes an individual's ability to function in daily life rather than solely identifying specific deficits. The application of the ICF framework in assessing adult hearing loss provides an inclusive picture of how hearing impairment influences an individual's activities and participation. With the ICF categorizing the impact of hearing loss in domains like communication, social interaction, and employment beyond physical effects, the challenges that people with hearing difficulties face are represented more accurately. This approach not only supports the development of targeted interventions and policies but also promotes a personalized understanding of disability. The perspective established by this approach leads professionals to adjust rehabilitation strategies that correspond to the specific needs and objectives of each individual and allows for better patient outcomes. This comprehensive assessment shows that a paradigm shift in the understanding of hearing loss is needed, which supports the widespread use of the ICF in clinical practice and research to improve the management of hearing-related disabilities.",
+  "score_before": 100,
+  "score_after": 67,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Hearing loss is a prevalent condition that "
+   },
+   {
+    "op": "removed",
+    "text": "significantly affects adults worldwide, leading to profound implications for "
+   },
+   {
+    "op": "added",
+    "text": "affects adults worldwide and leads to significant effects on "
+   },
+   {
+    "op": "same",
+    "text": "individual health, social participation, and quality of life. Traditional assessments of hearing impairment have predominantly "
+   },
+   {
+    "op": "removed",
+    "text": "focused on audiometric evaluations, quantifying "
+   },
+   {
+    "op": "added",
+    "text": "relied on audiometric evaluations that quantify "
+   },
+   {
+    "op": "same",
+    "text": "the degree of hearing loss. "
+   },
+   {
+    "op": "removed",
+    "text": "However, these measurements often fail to encapsulate the complex interplay between hearing loss and its effects on a person's functional capacity and "
+   },
+   {
+    "op": "added",
+    "text": "These measurements often do not consider how hearing loss is related to changes in a person's ability to function and in "
+   },
+   {
+    "op": "same",
+    "text": "participation in societal roles. The International Classification of Functioning, Disability, and Health (ICF) "
+   },
+   {
+    "op": "removed",
+    "text": "offers a comprehensive "
+   },
+   {
+    "op": "added",
+    "text": "provides a "
+   },
+   {
+    "op": "same",
+    "text": "framework to address these limitations by "
+   },
+   {
+    "op": "removed",
+    "text": "considering the multifaceted "
+   },
+   {
+    "op": "added",
+    "text": "examining the "
+   },
+   {
+    "op": "same",
+    "text": "nature of health and disability. The ICF shifts the focus from "
+   },
+   {
+    "op": "removed",
+    "text": "mere physical impairment "
+   },
+   {
+    "op": "added",
+    "text": "physical impairment alone "
+   },
+   {
+    "op": "same",
+    "text": "to understanding the "
+   },
+   {
+    "op": "removed",
+    "text": "broader "
+   },
+   {
+    "op": "added",
+    "text": "wider "
+   },
+   {
+    "op": "same",
+    "text": "spectrum of how "
+   },
+   {
+    "op": "removed",
+    "text": "such "
+   },
+   {
+    "op": "added",
+    "text": "physical "
+   },
+   {
+    "op": "same",
+    "text": "impairments interact with personal and environmental factors. This approach "
+   },
+   {
+    "op": "removed",
+    "text": "aligns with a more holistic understanding of health, emphasizing "
+   },
+   {
+    "op": "added",
+    "text": "emphasizes "
+   },
+   {
+    "op": "same",
+    "text": "an individual's ability to function in daily life rather than "
+   },
+   {
+    "op": "removed",
+    "text": "merely "
+   },
+   {
+    "op": "added",
+    "text": "solely "
+   },
+   {
+    "op": "same",
+    "text": "identifying specific deficits. The application of the ICF framework in assessing adult hearing loss provides an inclusive picture of how hearing impairment influences an individual's activities and participation. "
+   },
+   {
+    "op": "removed",
+    "text": "By categorizing the impacts "
+   },
+   {
+    "op": "added",
+    "text": "With the ICF categorizing the impact "
+   },
+   {
+    "op": "same",
+    "text": "of hearing loss "
+   },
+   {
+    "op": "removed",
+    "text": "beyond its physical manifestations, into domains such as "
+   },
+   {
+    "op": "added",
+    "text": "in domains like "
+   },
+   {
+    "op": "same",
+    "text": "communication, social interaction, and "
+   },
+   {
+    "op": "removed",
+    "text": "employment, the ICF enables a more accurate reflection of the real-world challenges faced by those with hearing difficulties. "
+   },
+   {
+    "op": "added",
+    "text": "employment beyond physical effects, the challenges that people with hearing difficulties face are represented more accurately. "
+   },
+   {
+    "op": "same",
+    "text": "This approach not only supports the development of targeted interventions and policies but also promotes a personalized understanding of disability. "
+   },
+   {
+    "op": "removed",
+    "text": "Consequently, this facilitated perspective paves the way for improved patient outcomes, encouraging professionals to tailor "
+   },
+   {
+    "op": "added",
+    "text": "The perspective established by this approach leads professionals to adjust "
+   },
+   {
+    "op": "same",
+    "text": "rehabilitation strategies that "
+   },
+   {
+    "op": "removed",
+    "text": "align with the unique needs and goals of individuals. "
+   },
+   {
+    "op": "added",
+    "text": "correspond to the specific needs and objectives of each individual and allows for better patient outcomes. "
+   },
+   {
+    "op": "same",
+    "text": "This comprehensive assessment "
+   },
+   {
+    "op": "removed",
+    "text": "underscores the necessity for "
+   },
+   {
+    "op": "added",
+    "text": "shows that "
+   },
+   {
+    "op": "same",
+    "text": "a paradigm shift in "
+   },
+   {
+    "op": "removed",
+    "text": "understanding hearing loss, advocating for the widespread adoption "
+   },
+   {
+    "op": "added",
+    "text": "the understanding of hearing loss is needed, which supports the widespread use "
+   },
+   {
+    "op": "same",
+    "text": "of the ICF in clinical practice and research to "
+   },
+   {
+    "op": "removed",
+    "text": "enhance "
+   },
+   {
+    "op": "added",
+    "text": "improve "
+   },
+   {
+    "op": "same",
+    "text": "the management of hearing-related "
+   },
+   {
+    "op": "removed",
+    "text": "disabilities effectively. "
+   },
+   {
+    "op": "added",
+    "text": "disabilities. "
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-004",
+  "level": "long",
+  "seconds": 37.4,
+  "numbers_ok": true,
+  "output": "Migraine is a common neurological disorder that produces significant effects in children and adolescents and presents substantial challenges for patients and healthcare providers. Epidemiological studies indicate that migraine prevalence in this demographic ranges from 3% to 10%, with an increasing incidence observed during adolescence, particularly among females. The disorder is characterized by recurrent headaches, often accompanied by nausea, vomiting, photophobia, and phonophobia. Although the complete etiology of migraine is recognized as complex and involving multiple factors, genetic predisposition is identified as an important contributor. Family studies reveal a significant hereditary component, with a notable percentage of children reporting a family history of migraines. Environmental triggers, such as stress, irregular sleep, dietary factors, and hormonal changes, are implicated in migraine pathophysiology. Migraine in young sufferers can lead to frequent school absences, concentration difficulties, and lower academic performance, which can affect quality of life and future opportunities. Socially, migraine sufferers often experience restrictions in sports and recreational activities, which are important for socialization and psychological development during formative years. Individuals with chronic migraine frequently encounter stigma and misunderstanding regarding the severity and legitimacy of their condition, which may result in social isolation and diminished self-esteem. The psychological burden for this group is increased by anxiety and depression, which occur more frequently than in those without migraine. These pervasive impacts indicate the need for early diagnosis and effective management strategies tailored to the pediatric population. Advances in understanding migraine pathophysiology have led to improved pharmacological and non-pharmacological treatment approaches, with the aim to reduce frequency, severity, and duration of attacks in young patients. Although advances have been made, the condition continues to be a complex clinical challenge, and research remains necessary to further elucidate its aspects and improve therapeutic interventions.",
+  "score_before": 100,
+  "score_after": 58,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Migraine is a common neurological disorder that "
+   },
+   {
+    "op": "removed",
+    "text": "significantly affects children and adolescents, posing substantial challenges to both "
+   },
+   {
+    "op": "added",
+    "text": "produces significant effects in children and adolescents and presents substantial challenges for "
+   },
+   {
+    "op": "same",
+    "text": "patients and healthcare providers. Epidemiological studies indicate that migraine prevalence in this demographic ranges from 3% to 10%, with an increasing incidence observed during adolescence, particularly among females. The disorder is characterized by recurrent headaches, often accompanied by nausea, vomiting, photophobia, and phonophobia. "
+   },
+   {
+    "op": "removed",
+    "text": "While the precise "
+   },
+   {
+    "op": "added",
+    "text": "Although the complete "
+   },
+   {
+    "op": "same",
+    "text": "etiology of migraine "
+   },
+   {
+    "op": "removed",
+    "text": "remains complex and multifactorial, "
+   },
+   {
+    "op": "added",
+    "text": "is recognized as complex and involving multiple factors, "
+   },
+   {
+    "op": "same",
+    "text": "genetic predisposition is "
+   },
+   {
+    "op": "removed",
+    "text": "considered a critical factor. "
+   },
+   {
+    "op": "added",
+    "text": "identified as an important contributor. "
+   },
+   {
+    "op": "same",
+    "text": "Family studies reveal a significant hereditary component, with a notable percentage of children reporting a family history of migraines. Environmental triggers, such as stress, irregular sleep, dietary factors, and hormonal changes, are "
+   },
+   {
+    "op": "removed",
+    "text": "also "
+   },
+   {
+    "op": "same",
+    "text": "implicated in migraine pathophysiology. "
+   },
+   {
+    "op": "removed",
+    "text": "The impacts of migraine on young sufferers are profound and multifaceted. Academically, migraines "
+   },
+   {
+    "op": "added",
+    "text": "Migraine in young sufferers "
+   },
+   {
+    "op": "same",
+    "text": "can lead to frequent school absences, concentration difficulties, and lower academic performance, which "
+   },
+   {
+    "op": "removed",
+    "text": "can, in turn, affect the overall "
+   },
+   {
+    "op": "added",
+    "text": "can affect "
+   },
+   {
+    "op": "same",
+    "text": "quality of life and future opportunities. Socially, migraine sufferers often experience restrictions in sports and recreational activities, which are "
+   },
+   {
+    "op": "removed",
+    "text": "vital "
+   },
+   {
+    "op": "added",
+    "text": "important "
+   },
+   {
+    "op": "same",
+    "text": "for socialization and psychological development during formative years. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, chronic migraineurs often face "
+   },
+   {
+    "op": "added",
+    "text": "Individuals with chronic migraine frequently encounter "
+   },
+   {
+    "op": "same",
+    "text": "stigma and misunderstanding "
+   },
+   {
+    "op": "removed",
+    "text": "about "
+   },
+   {
+    "op": "added",
+    "text": "regarding "
+   },
+   {
+    "op": "same",
+    "text": "the severity and legitimacy of their condition, "
+   },
+   {
+    "op": "removed",
+    "text": "potentially leading to "
+   },
+   {
+    "op": "added",
+    "text": "which may result in "
+   },
+   {
+    "op": "same",
+    "text": "social isolation and "
+   },
+   {
+    "op": "removed",
+    "text": "reduced "
+   },
+   {
+    "op": "added",
+    "text": "diminished "
+   },
+   {
+    "op": "same",
+    "text": "self-esteem. The psychological burden "
+   },
+   {
+    "op": "removed",
+    "text": "is compounded "
+   },
+   {
+    "op": "added",
+    "text": "for this group is increased "
+   },
+   {
+    "op": "same",
+    "text": "by anxiety and depression, which "
+   },
+   {
+    "op": "removed",
+    "text": "are more prevalent in this group compared to their non-migraineur peers. "
+   },
+   {
+    "op": "added",
+    "text": "occur more frequently than in those without migraine. "
+   },
+   {
+    "op": "same",
+    "text": "These pervasive impacts "
+   },
+   {
+    "op": "removed",
+    "text": "underscore "
+   },
+   {
+    "op": "added",
+    "text": "indicate "
+   },
+   {
+    "op": "same",
+    "text": "the need for early diagnosis and effective management strategies tailored to the pediatric population. Advances in understanding migraine pathophysiology have led to improved pharmacological and non-pharmacological treatment approaches, "
+   },
+   {
+    "op": "removed",
+    "text": "aiming "
+   },
+   {
+    "op": "added",
+    "text": "with the aim "
+   },
+   {
+    "op": "same",
+    "text": "to reduce frequency, severity, and duration of attacks in young patients. "
+   },
+   {
+    "op": "removed",
+    "text": "Despite these advancements, the condition remains "
+   },
+   {
+    "op": "added",
+    "text": "Although advances have been made, the condition continues to be "
+   },
+   {
+    "op": "same",
+    "text": "a complex clinical challenge, "
+   },
+   {
+    "op": "removed",
+    "text": "necessitating ongoing research to better understand its myriad facets and to optimize "
+   },
+   {
+    "op": "added",
+    "text": "and research remains necessary to further elucidate its aspects and improve "
+   },
+   {
+    "op": "same",
+    "text": "therapeutic interventions."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-007",
+  "level": "long",
+  "seconds": 17.4,
+  "numbers_ok": true,
+  "output": "Sleep-disordered breathing (SDB), characterized by repeated episodes of apnea or hypopnea during sleep, has emerged as a significant comorbidity affecting the management and treatment outcomes of various cardiovascular conditions, particularly atrial fibrillation (AF). Atrial fibrillation, the most common sustained cardiac arrhythmia, is associated with substantial morbidity and mortality due to its potential to lead to stroke, heart failure, and other complications. Despite advances in pharmacological therapies and procedural interventions, managing AF remains clinically challenging, compounded by the intricate interplay between AF and SDB. Emerging evidence indicates that SDB, most notably obstructive sleep apnea, exacerbates the pathophysiology of AF through mechanisms involving intermittent hypoxia, sympathetic nervous system activation, and systemic inflammation, all of which create an arrhythmogenic substrate conducive to the onset and maintenance of AF. These pathophysiological links indicate the necessity of considering sleep-disordered breathing (SDB) in the therapeutic approach for atrial fibrillation (AF). Patients with AF frequently experience reduced quality of life and increased healthcare utilization, outcomes which may be reduced by addressing coexisting SDB. Epidemiological studies have consistently demonstrated the high prevalence of SDB in AF populations, which suggests that a significant subset of AF patients may be undiagnosed or inadequately treated for sleep-related issues. The integration of sleep assessments and targeted SDB treatments, such as continuous positive airway pressure (CPAP), presents an opportunity to optimize AF outcomes. Recent clinical trials and observational studies have indicated that SDB treatment may reduce AF recurrence after ablation, decrease the burden of arrhythmias, and improve the effectiveness of antiarrhythmic drugs and electrical cardioversion. Recognizing and treating SDB in this patient population could have broader implications for cardiovascular health, which may reduce the incidence of other related phenomena such as hypertension and myocardial ischemia. As research continues to clarify these interactions, there is a compelling argument for interdisciplinary collaboration between cardiologists, sleep specialists, and other healthcare providers to approach the management of AF with attention to the nuances of sleep-disordered breathing, which may improve long-term patient outcomes.",
+  "score_before": 98,
+  "score_after": 84,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Sleep-disordered breathing (SDB), characterized by repeated episodes of apnea or hypopnea during sleep, has emerged as a significant comorbidity affecting the management and treatment outcomes of various cardiovascular conditions, particularly atrial fibrillation (AF). Atrial fibrillation, the most common sustained cardiac arrhythmia, is associated with substantial morbidity and mortality due to its potential to lead to stroke, heart failure, and other complications. Despite advances in pharmacological therapies and procedural interventions, managing AF remains clinically challenging, compounded by the intricate interplay between AF and SDB. Emerging evidence indicates that SDB, most notably obstructive sleep apnea, exacerbates the pathophysiology of AF through mechanisms involving intermittent hypoxia, sympathetic nervous system activation, and systemic inflammation, all of which create an arrhythmogenic substrate conducive to the onset and maintenance of AF. These pathophysiological links "
+   },
+   {
+    "op": "removed",
+    "text": "underscore "
+   },
+   {
+    "op": "added",
+    "text": "indicate "
+   },
+   {
+    "op": "same",
+    "text": "the necessity of considering "
+   },
+   {
+    "op": "removed",
+    "text": "SDB "
+   },
+   {
+    "op": "added",
+    "text": "sleep-disordered breathing (SDB) "
+   },
+   {
+    "op": "same",
+    "text": "in the therapeutic "
+   },
+   {
+    "op": "removed",
+    "text": "stratagem for AF. "
+   },
+   {
+    "op": "added",
+    "text": "approach for atrial fibrillation (AF). "
+   },
+   {
+    "op": "same",
+    "text": "Patients with AF frequently experience reduced quality of life and increased healthcare utilization, "
+   },
+   {
+    "op": "removed",
+    "text": "consequences which can be potentially mitigated "
+   },
+   {
+    "op": "added",
+    "text": "outcomes which may be reduced "
+   },
+   {
+    "op": "same",
+    "text": "by addressing coexisting SDB. Epidemiological studies have consistently demonstrated the high prevalence of SDB in AF populations, "
+   },
+   {
+    "op": "removed",
+    "text": "suggesting "
+   },
+   {
+    "op": "added",
+    "text": "which suggests "
+   },
+   {
+    "op": "same",
+    "text": "that a significant subset of AF patients may be undiagnosed or inadequately treated for "
+   },
+   {
+    "op": "removed",
+    "text": "their sleep-related issues. Consequently, the "
+   },
+   {
+    "op": "added",
+    "text": "sleep-related issues. The "
+   },
+   {
+    "op": "same",
+    "text": "integration of sleep assessments and targeted SDB treatments, such as continuous positive airway pressure (CPAP), presents an opportunity to optimize AF outcomes. Recent clinical trials and observational studies have indicated that SDB treatment may reduce AF recurrence "
+   },
+   {
+    "op": "removed",
+    "text": "post-ablation, "
+   },
+   {
+    "op": "added",
+    "text": "after ablation, "
+   },
+   {
+    "op": "same",
+    "text": "decrease the burden of arrhythmias, and "
+   },
+   {
+    "op": "removed",
+    "text": "enhance "
+   },
+   {
+    "op": "added",
+    "text": "improve "
+   },
+   {
+    "op": "same",
+    "text": "the effectiveness of antiarrhythmic drugs and electrical cardioversion. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, recognizing "
+   },
+   {
+    "op": "added",
+    "text": "Recognizing "
+   },
+   {
+    "op": "same",
+    "text": "and treating SDB in this patient population could have broader implications for cardiovascular health, "
+   },
+   {
+    "op": "removed",
+    "text": "potentially reducing "
+   },
+   {
+    "op": "added",
+    "text": "which may reduce "
+   },
+   {
+    "op": "same",
+    "text": "the incidence of other related phenomena such as hypertension and myocardial ischemia. As research continues to "
+   },
+   {
+    "op": "removed",
+    "text": "shed light on "
+   },
+   {
+    "op": "added",
+    "text": "clarify "
+   },
+   {
+    "op": "same",
+    "text": "these interactions, there "
+   },
+   {
+    "op": "removed",
+    "text": "exists "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "a compelling argument for interdisciplinary collaboration between cardiologists, sleep specialists, and other healthcare providers to "
+   },
+   {
+    "op": "removed",
+    "text": "holistically "
+   },
+   {
+    "op": "same",
+    "text": "approach the management of "
+   },
+   {
+    "op": "removed",
+    "text": "AF, ensuring that "
+   },
+   {
+    "op": "added",
+    "text": "AF with attention to "
+   },
+   {
+    "op": "same",
+    "text": "the nuances of sleep-disordered "
+   },
+   {
+    "op": "removed",
+    "text": "breathing are adequately addressed to "
+   },
+   {
+    "op": "added",
+    "text": "breathing, which may "
+   },
+   {
+    "op": "same",
+    "text": "improve long-term patient outcomes."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-010",
+  "level": "long",
+  "seconds": 31.8,
+  "numbers_ok": true,
+  "output": "Low back pain is a pervasive ailment that often disrupts daily life and leads to significant individual and societal burdens. Low back pain accounts for substantial health care utilization, job absenteeism, and disability worldwide, and it is a leading cause of years lived with a disability. Approaches to diagnosing and managing low back pain can differ markedly between primary care settings and specialized care settings despite the prevalence of low back pain. This article aims to explore the nuances of these divergent pathways and to emphasize the need for an informed and integrated approach to handling low back pain at its various stages. In primary care settings, general practitioners are typically at the frontline of treatment, offering an initial assessment and management strategy. Their management of low back pain is generally defined by a broad perspective that considers the patient's overall health and lifestyle. Primary care practitioners often focus on non-invasive treatments that include physical therapy, exercise, and patient education. They are important in early intervention, which may prevent progression to chronic pain and may lower the need for more intensive intervention. Short consultation times, limited resources, and different levels of specialist access can be significant challenges. These limitations may cause delayed or inappropriate referrals, insufficient education of patients about prognosis and self-management, and less than optimal use of evidence-based guidelines. Specialized care settings that often include orthopedic surgeons, rheumatologists, or pain specialists provide an approach that is more targeted and complex. Specialists use advanced diagnostic tools and interventions that include imaging modalities and surgical options which are not usually available in primary care. This access may allow a more precise diagnosis and individualized treatment plan, and it may also result in over-reliance on invasive procedures and may at times lead to overtreatment. Patients in specialized settings might receive more detailed evaluations but at a higher cost and with possible exposure to unnecessary interventions. The intersection and collaboration between primary care and specialized care is important for optimal low back pain management. A multidisciplinary approach that incorporates the strengths of each field may provide patients with balanced care that is accessible and tailored to specific needs. Effective communication and continuity of care between general practitioners and specialists can ensure that patients experience transitions between different levels of care and receive the most appropriate interventions at each stage. Managing low back pain calls for bridging the gap between primary and specialized care to create a coordinated structure that is patient-centered and includes the full scope of medical expertise.",
+  "score_before": 100,
+  "score_after": 52,
+  "iterations": 2,
+  "blocks_total": 4,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Low back pain is a pervasive "
+   },
+   {
+    "op": "removed",
+    "text": "ailment, often disrupting "
+   },
+   {
+    "op": "added",
+    "text": "ailment that often disrupts "
+   },
+   {
+    "op": "same",
+    "text": "daily life and "
+   },
+   {
+    "op": "removed",
+    "text": "leading "
+   },
+   {
+    "op": "added",
+    "text": "leads "
+   },
+   {
+    "op": "same",
+    "text": "to significant individual and societal burdens. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "Low back pain "
+   },
+   {
+    "op": "same",
+    "text": "accounts for substantial health care utilization, job absenteeism, and disability worldwide, "
+   },
+   {
+    "op": "removed",
+    "text": "becoming "
+   },
+   {
+    "op": "added",
+    "text": "and it is "
+   },
+   {
+    "op": "same",
+    "text": "a leading cause of years lived with a disability. "
+   },
+   {
+    "op": "removed",
+    "text": "Despite its prevalence, approaches "
+   },
+   {
+    "op": "added",
+    "text": "Approaches "
+   },
+   {
+    "op": "same",
+    "text": "to diagnosing and managing low back pain can differ markedly between primary care "
+   },
+   {
+    "op": "added",
+    "text": "settings "
+   },
+   {
+    "op": "same",
+    "text": "and specialized care "
+   },
+   {
+    "op": "removed",
+    "text": "settings. "
+   },
+   {
+    "op": "added",
+    "text": "settings despite the prevalence of low back pain. "
+   },
+   {
+    "op": "same",
+    "text": "This article aims to explore the nuances of these divergent pathways and "
+   },
+   {
+    "op": "added",
+    "text": "to "
+   },
+   {
+    "op": "same",
+    "text": "emphasize the need for an informed and integrated approach to handling low back pain at its various stages. In primary care settings, general practitioners "
+   },
+   {
+    "op": "removed",
+    "text": "(GPs) "
+   },
+   {
+    "op": "same",
+    "text": "are typically at the frontline of treatment, offering an initial assessment and management strategy. Their "
+   },
+   {
+    "op": "removed",
+    "text": "approach is generally characterized "
+   },
+   {
+    "op": "added",
+    "text": "management of low back pain is generally defined "
+   },
+   {
+    "op": "same",
+    "text": "by a broad "
+   },
+   {
+    "op": "removed",
+    "text": "perspective, addressing low back pain within the context of "
+   },
+   {
+    "op": "added",
+    "text": "perspective that considers "
+   },
+   {
+    "op": "same",
+    "text": "the patient's overall health and lifestyle. Primary care practitioners often "
+   },
+   {
+    "op": "removed",
+    "text": "emphasize non-invasive treatments such as "
+   },
+   {
+    "op": "added",
+    "text": "focus on non-invasive treatments that include "
+   },
+   {
+    "op": "same",
+    "text": "physical therapy, exercise, and patient education. They "
+   },
+   {
+    "op": "removed",
+    "text": "play a pivotal role "
+   },
+   {
+    "op": "added",
+    "text": "are important "
+   },
+   {
+    "op": "same",
+    "text": "in early intervention, "
+   },
+   {
+    "op": "removed",
+    "text": "potentially preventing the "
+   },
+   {
+    "op": "added",
+    "text": "which may prevent "
+   },
+   {
+    "op": "same",
+    "text": "progression to chronic pain and "
+   },
+   {
+    "op": "removed",
+    "text": "reducing "
+   },
+   {
+    "op": "added",
+    "text": "may lower "
+   },
+   {
+    "op": "same",
+    "text": "the need for more intensive "
+   },
+   {
+    "op": "removed",
+    "text": "interventions. However, constraints such as short "
+   },
+   {
+    "op": "added",
+    "text": "intervention. Short "
+   },
+   {
+    "op": "same",
+    "text": "consultation times, limited resources, and "
+   },
+   {
+    "op": "removed",
+    "text": "varying levels of access to specialist support can pose "
+   },
+   {
+    "op": "added",
+    "text": "different levels of specialist access can be "
+   },
+   {
+    "op": "same",
+    "text": "significant challenges. These limitations "
+   },
+   {
+    "op": "removed",
+    "text": "can sometimes result in "
+   },
+   {
+    "op": "added",
+    "text": "may cause "
+   },
+   {
+    "op": "same",
+    "text": "delayed or inappropriate referrals, insufficient "
+   },
+   {
+    "op": "removed",
+    "text": "patient education regarding "
+   },
+   {
+    "op": "added",
+    "text": "education of patients about "
+   },
+   {
+    "op": "same",
+    "text": "prognosis and self-management, and "
+   },
+   {
+    "op": "removed",
+    "text": "suboptimal utilization "
+   },
+   {
+    "op": "added",
+    "text": "less than optimal use "
+   },
+   {
+    "op": "same",
+    "text": "of evidence-based guidelines. "
+   },
+   {
+    "op": "removed",
+    "text": "On the other hand, specialized care settings, usually involving "
+   },
+   {
+    "op": "added",
+    "text": "Specialized care settings that often include "
+   },
+   {
+    "op": "same",
+    "text": "orthopedic surgeons, rheumatologists, or pain "
+   },
+   {
+    "op": "removed",
+    "text": "specialists, provide a more focused but often more complex approach. Specialists have access to "
+   },
+   {
+    "op": "added",
+    "text": "specialists provide an approach that is more targeted and complex. Specialists use "
+   },
+   {
+    "op": "same",
+    "text": "advanced diagnostic tools and "
+   },
+   {
+    "op": "removed",
+    "text": "interventions, such as "
+   },
+   {
+    "op": "added",
+    "text": "interventions that include "
+   },
+   {
+    "op": "same",
+    "text": "imaging modalities and surgical "
+   },
+   {
+    "op": "removed",
+    "text": "options, which are typically not "
+   },
+   {
+    "op": "added",
+    "text": "options which are not usually "
+   },
+   {
+    "op": "same",
+    "text": "available in primary care. "
+   },
+   {
+    "op": "removed",
+    "text": "While this can lead to "
+   },
+   {
+    "op": "added",
+    "text": "This access may allow "
+   },
+   {
+    "op": "same",
+    "text": "a more precise diagnosis and individualized treatment "
+   },
+   {
+    "op": "removed",
+    "text": "plans, "
+   },
+   {
+    "op": "added",
+    "text": "plan, and "
+   },
+   {
+    "op": "same",
+    "text": "it may also "
+   },
+   {
+    "op": "removed",
+    "text": "lead to an "
+   },
+   {
+    "op": "added",
+    "text": "result in "
+   },
+   {
+    "op": "same",
+    "text": "over-reliance on invasive "
+   },
+   {
+    "op": "removed",
+    "text": "procedures, sometimes resulting in "
+   },
+   {
+    "op": "added",
+    "text": "procedures and may at times lead to "
+   },
+   {
+    "op": "same",
+    "text": "overtreatment. Patients in specialized settings might receive more "
+   },
+   {
+    "op": "removed",
+    "text": "comprehensive "
+   },
+   {
+    "op": "added",
+    "text": "detailed "
+   },
+   {
+    "op": "same",
+    "text": "evaluations but at a higher cost and with possible exposure to unnecessary interventions. The intersection and collaboration between primary care and specialized care "
+   },
+   {
+    "op": "removed",
+    "text": "are crucial "
+   },
+   {
+    "op": "added",
+    "text": "is important "
+   },
+   {
+    "op": "same",
+    "text": "for optimal low back pain management. A multidisciplinary "
+   },
+   {
+    "op": "removed",
+    "text": "approach, incorporating "
+   },
+   {
+    "op": "added",
+    "text": "approach that incorporates "
+   },
+   {
+    "op": "same",
+    "text": "the strengths of each "
+   },
+   {
+    "op": "removed",
+    "text": "field, has the potential to offer patients "
+   },
+   {
+    "op": "added",
+    "text": "field may provide patients with "
+   },
+   {
+    "op": "same",
+    "text": "balanced care that is "
+   },
+   {
+    "op": "removed",
+    "text": "both "
+   },
+   {
+    "op": "same",
+    "text": "accessible and tailored to "
+   },
+   {
+    "op": "removed",
+    "text": "their "
+   },
+   {
+    "op": "same",
+    "text": "specific needs. Effective communication and continuity of care between general practitioners and specialists can ensure that patients experience "
+   },
+   {
+    "op": "removed",
+    "text": "seamless "
+   },
+   {
+    "op": "same",
+    "text": "transitions between different levels of care and receive the most appropriate interventions at each stage. "
+   },
+   {
+    "op": "removed",
+    "text": "As we navigate the complexities of managing low back pain, it is imperative to bridge "
+   },
+   {
+    "op": "added",
+    "text": "Managing low back pain calls for bridging "
+   },
+   {
+    "op": "same",
+    "text": "the gap between primary and specialized "
+   },
+   {
+    "op": "removed",
+    "text": "care, creating a cohesive and patient-centered framework that honors both the breadth and depth "
+   },
+   {
+    "op": "added",
+    "text": "care to create a coordinated structure that is patient-centered and includes the full scope "
+   },
+   {
+    "op": "same",
+    "text": "of medical expertise."
+   }
+  ],
+  "warnings": [
+   "1 of 4 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-013",
+  "level": "long",
+  "seconds": 22.8,
+  "numbers_ok": true,
+  "output": "Migraine headaches are a prevalent and debilitating neurological disorder characterized by intense, throbbing pain that is often accompanied by nausea, vomiting, and sensitivity to light and sound. Migraines affect approximately 12-15% of the global population and impose a significant burden on individuals and healthcare systems. The precise pathophysiology of migraines remains only partially understood, but it is widely believed that genetic, environmental, and biological factors contribute to the onset of migraine headaches. In recent decades, there has been increasing interest in the role of dietary habits in the frequency and severity of migraine episodes. Observational studies and anecdotal evidence have suggested that certain foods and drinks may act as triggers in susceptible individuals. Frequently reported dietary triggers are caffeinated drinks, alcohol, chocolate, cheese, and foods that contain monosodium glutamate (MSG). Dietary insufficiencies, such as low magnesium and riboflavin intake, have been considered in research as possible factors in migraine pathogenesis. Variations in blood glucose levels linked to dietary habits may influence neuronal excitability and, in turn, provoke migraine attacks. Recent research is identifying the interactions of specific dietary components with migraine pathophysiology, which may indicate new therapeutic approaches. Elimination diets and ketogenic diets have been studied for their possible capacity to decrease migraine frequency, but additional well-conducted clinical trials are necessary to confirm these results. Because knowledge about the relationship between diet and migraines is still developing, it is necessary to conduct randomized controlled trials with strong methodological design to clarify causal relationships and to guide dietary recommendations for the prevention and management of migraines. Clarifying these connections allows healthcare providers to assist patients in identifying personalized dietary strategies to reduce migraine symptoms and improve quality of life for individuals affected by this chronic condition.",
+  "score_before": 97,
+  "score_after": 24,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Migraine headaches are a prevalent and debilitating neurological disorder characterized by intense, throbbing "
+   },
+   {
+    "op": "removed",
+    "text": "pain, "
+   },
+   {
+    "op": "added",
+    "text": "pain that is "
+   },
+   {
+    "op": "same",
+    "text": "often accompanied by nausea, vomiting, and sensitivity to light and sound. "
+   },
+   {
+    "op": "removed",
+    "text": "Affecting "
+   },
+   {
+    "op": "added",
+    "text": "Migraines affect "
+   },
+   {
+    "op": "same",
+    "text": "approximately 12-15% of the global "
+   },
+   {
+    "op": "removed",
+    "text": "population, migraines "
+   },
+   {
+    "op": "added",
+    "text": "population and "
+   },
+   {
+    "op": "same",
+    "text": "impose a significant burden on individuals and healthcare "
+   },
+   {
+    "op": "removed",
+    "text": "systems alike. While the "
+   },
+   {
+    "op": "added",
+    "text": "systems. The "
+   },
+   {
+    "op": "same",
+    "text": "precise pathophysiology of migraines remains only partially understood, "
+   },
+   {
+    "op": "added",
+    "text": "but "
+   },
+   {
+    "op": "same",
+    "text": "it is widely believed that genetic, environmental, and biological factors contribute to "
+   },
+   {
+    "op": "removed",
+    "text": "their onset. Over "
+   },
+   {
+    "op": "added",
+    "text": "the onset of migraine headaches. In "
+   },
+   {
+    "op": "same",
+    "text": "recent decades, there has been increasing interest in the role "
+   },
+   {
+    "op": "removed",
+    "text": "that dietary habits play "
+   },
+   {
+    "op": "added",
+    "text": "of dietary habits "
+   },
+   {
+    "op": "same",
+    "text": "in the frequency and severity of migraine episodes. Observational studies and anecdotal evidence have suggested that certain foods and drinks may act as triggers in susceptible individuals. "
+   },
+   {
+    "op": "removed",
+    "text": "Commonly implicated dietary triggers include caffeinated beverages, "
+   },
+   {
+    "op": "added",
+    "text": "Frequently reported dietary triggers are caffeinated drinks, "
+   },
+   {
+    "op": "same",
+    "text": "alcohol, chocolate, cheese, and foods "
+   },
+   {
+    "op": "removed",
+    "text": "containing "
+   },
+   {
+    "op": "added",
+    "text": "that contain "
+   },
+   {
+    "op": "same",
+    "text": "monosodium glutamate (MSG). "
+   },
+   {
+    "op": "removed",
+    "text": "On the other hand, dietary deficiencies, such as inadequate "
+   },
+   {
+    "op": "added",
+    "text": "Dietary insufficiencies, such as low "
+   },
+   {
+    "op": "same",
+    "text": "magnesium and riboflavin intake, have "
+   },
+   {
+    "op": "removed",
+    "text": "also been explored as potential contributors to migraine pathogenesis. Additionally, variations "
+   },
+   {
+    "op": "added",
+    "text": "been considered in research as possible factors in migraine pathogenesis. Variations "
+   },
+   {
+    "op": "same",
+    "text": "in blood glucose levels linked to dietary habits may influence neuronal excitability and, in turn, provoke migraine attacks. "
+   },
+   {
+    "op": "removed",
+    "text": "Emerging research is beginning to unravel the complex interactions between "
+   },
+   {
+    "op": "added",
+    "text": "Recent research is identifying the interactions of "
+   },
+   {
+    "op": "same",
+    "text": "specific dietary components "
+   },
+   {
+    "op": "removed",
+    "text": "and migraine pathophysiology, suggesting novel therapeutic avenues. For instance, elimination "
+   },
+   {
+    "op": "added",
+    "text": "with migraine pathophysiology, which may indicate new therapeutic approaches. Elimination "
+   },
+   {
+    "op": "same",
+    "text": "diets and ketogenic diets have been "
+   },
+   {
+    "op": "removed",
+    "text": "investigated for their potential to reduce migraine frequency, though more rigorous "
+   },
+   {
+    "op": "added",
+    "text": "studied for their possible capacity to decrease migraine frequency, but additional well-conducted "
+   },
+   {
+    "op": "same",
+    "text": "clinical trials are "
+   },
+   {
+    "op": "removed",
+    "text": "needed to substantiate these findings. As the understanding of diet-migraine interactions continues to evolve, there is a critical need for well-designed, "
+   },
+   {
+    "op": "added",
+    "text": "necessary to confirm these results. Because knowledge about the relationship between diet and migraines is still developing, it is necessary to conduct "
+   },
+   {
+    "op": "same",
+    "text": "randomized controlled trials "
+   },
+   {
+    "op": "removed",
+    "text": "to discern causative relationships and develop evidence-based "
+   },
+   {
+    "op": "added",
+    "text": "with strong methodological design to clarify causal relationships and to guide "
+   },
+   {
+    "op": "same",
+    "text": "dietary recommendations for "
+   },
+   {
+    "op": "removed",
+    "text": "migraine prevention and management. By elucidating these connections, healthcare providers can better "
+   },
+   {
+    "op": "added",
+    "text": "the prevention and management of migraines. Clarifying these connections allows healthcare providers to "
+   },
+   {
+    "op": "same",
+    "text": "assist patients in identifying personalized dietary strategies to "
+   },
+   {
+    "op": "removed",
+    "text": "mitigate migraine symptoms, ultimately improving "
+   },
+   {
+    "op": "added",
+    "text": "reduce migraine symptoms and improve "
+   },
+   {
+    "op": "same",
+    "text": "quality of life for "
+   },
+   {
+    "op": "removed",
+    "text": "those "
+   },
+   {
+    "op": "added",
+    "text": "individuals "
+   },
+   {
+    "op": "same",
+    "text": "affected by this chronic condition."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-016",
+  "level": "long",
+  "seconds": 27.1,
+  "numbers_ok": true,
+  "output": "Sleep disturbances are now widely acknowledged as key elements of post-traumatic stress disorder (PTSD), functioning both as symptoms and as contributors that exacerbate the condition. Chronic sleep disruptions such as nightmares, insomnia, and fragmented sleep are prevalent among individuals with PTSD, which not only reflect the distressing experiences of trauma but also perpetuate the psychological and physiological burden of the disorder. The cyclical relationship between sleep disturbances and PTSD suggests that poor sleep may heighten emotional reactivity and impair fear extinction, which sustains core symptoms of PTSD such as hyperarousal and intrusive memories. The connection between sleep disturbances and PTSD points to a possible bidirectional mechanism that influences the development, intensity, and therapeutic response of PTSD. Numerous studies have documented the prevalence of sleep disturbances in individuals with PTSD, with research indicating that a significant majority of these individuals report chronic nightmares and prolonged sleep latency. These disturbances are not merely passive symptoms but may actively interfere with the processing and integration of traumatic memories, which obstructs recovery processes. The detrimental impact of disrupted sleep on cognitive and emotional functioning can intensify PTSD symptoms, which leads to a cycle in which trauma-related anxiety disrupts sleep patterns and disrupted sleep patterns then increase daytime symptoms and distress. A clear understanding of this relationship is required for developing intervention strategies. Current therapeutic approaches for PTSD, including cognitive behavioral therapy and pharmacological treatments, often target sleep disturbances as a component of the overall treatment plan. However, the intricate role of sleep in the pathology of PTSD suggests that targeted therapies addressing sleep disturbances directly—such as cognitive behavioral therapy for insomnia (CBT-I) and prazosin for nightmares—may offer significant benefits. These interventions hold promise not only in alleviating sleep-specific issues but also in achieving broader therapeutic efficacy for PTSD. Ongoing research examining the interplay between sleep and trauma may help identify new approaches for enhancing clinical outcomes and the quality of life in those diagnosed with PTSD.",
+  "score_before": 100,
+  "score_after": 96,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Sleep disturbances are "
+   },
+   {
+    "op": "removed",
+    "text": "increasingly recognized as fundamental components "
+   },
+   {
+    "op": "added",
+    "text": "now widely acknowledged as key elements "
+   },
+   {
+    "op": "same",
+    "text": "of post-traumatic stress disorder (PTSD), "
+   },
+   {
+    "op": "removed",
+    "text": "presenting "
+   },
+   {
+    "op": "added",
+    "text": "functioning "
+   },
+   {
+    "op": "same",
+    "text": "both as symptoms and as "
+   },
+   {
+    "op": "removed",
+    "text": "exacerbating factors of the condition. Prevalent among individuals with PTSD are chronic "
+   },
+   {
+    "op": "added",
+    "text": "contributors that exacerbate the condition. Chronic "
+   },
+   {
+    "op": "same",
+    "text": "sleep disruptions such as nightmares, insomnia, and fragmented "
+   },
+   {
+    "op": "removed",
+    "text": "sleep, "
+   },
+   {
+    "op": "added",
+    "text": "sleep are prevalent among individuals with PTSD, "
+   },
+   {
+    "op": "same",
+    "text": "which not only reflect the distressing experiences of trauma but also perpetuate the psychological and physiological burden of the disorder. The cyclical relationship between sleep disturbances and PTSD suggests that poor sleep may heighten emotional reactivity and impair fear extinction, "
+   },
+   {
+    "op": "removed",
+    "text": "thereby sustaining the "
+   },
+   {
+    "op": "added",
+    "text": "which sustains "
+   },
+   {
+    "op": "same",
+    "text": "core symptoms of PTSD such as hyperarousal and intrusive memories. "
+   },
+   {
+    "op": "removed",
+    "text": "This interplay highlights sleep disturbances as a potential bidirectional pathway affecting PTSD onset, severity, and treatment outcomes. "
+   },
+   {
+    "op": "added",
+    "text": "The connection between sleep disturbances and PTSD points to a possible bidirectional mechanism that influences the development, intensity, and therapeutic response of PTSD. "
+   },
+   {
+    "op": "same",
+    "text": "Numerous studies have "
+   },
+   {
+    "op": "removed",
+    "text": "underscored "
+   },
+   {
+    "op": "added",
+    "text": "documented "
+   },
+   {
+    "op": "same",
+    "text": "the prevalence of sleep disturbances in "
+   },
+   {
+    "op": "removed",
+    "text": "those suffering from "
+   },
+   {
+    "op": "added",
+    "text": "individuals with "
+   },
+   {
+    "op": "same",
+    "text": "PTSD, with research indicating that a significant majority of these individuals report chronic nightmares and prolonged sleep latency. These disturbances are not merely passive symptoms but may actively interfere with the processing and integration of traumatic memories, "
+   },
+   {
+    "op": "removed",
+    "text": "thus obstructing "
+   },
+   {
+    "op": "added",
+    "text": "which obstructs "
+   },
+   {
+    "op": "same",
+    "text": "recovery processes. The detrimental impact of disrupted sleep on cognitive and emotional functioning can intensify PTSD symptoms, "
+   },
+   {
+    "op": "removed",
+    "text": "leading to a vicious cycle where "
+   },
+   {
+    "op": "added",
+    "text": "which leads to a cycle in which "
+   },
+   {
+    "op": "same",
+    "text": "trauma-related anxiety disrupts sleep "
+   },
+   {
+    "op": "removed",
+    "text": "patterns, which in turn exacerbate "
+   },
+   {
+    "op": "added",
+    "text": "patterns and disrupted sleep patterns then increase "
+   },
+   {
+    "op": "same",
+    "text": "daytime symptoms and distress. "
+   },
+   {
+    "op": "removed",
+    "text": "Understanding "
+   },
+   {
+    "op": "added",
+    "text": "A clear understanding of "
+   },
+   {
+    "op": "same",
+    "text": "this relationship is "
+   },
+   {
+    "op": "removed",
+    "text": "pivotal for the development of comprehensive "
+   },
+   {
+    "op": "added",
+    "text": "required for developing "
+   },
+   {
+    "op": "same",
+    "text": "intervention strategies. Current therapeutic approaches for PTSD, including cognitive behavioral therapy and pharmacological treatments, often target sleep disturbances as a component of the overall treatment plan. However, the intricate role of sleep in the pathology of PTSD suggests that targeted therapies addressing sleep disturbances directly—such as cognitive behavioral therapy for insomnia (CBT-I) and prazosin for nightmares—may offer significant benefits. These interventions hold promise not only in alleviating sleep-specific issues but also in achieving broader therapeutic efficacy for PTSD. "
+   },
+   {
+    "op": "removed",
+    "text": "As research continues to unravel the complex dynamics "
+   },
+   {
+    "op": "added",
+    "text": "Ongoing research examining the interplay "
+   },
+   {
+    "op": "same",
+    "text": "between sleep and "
+   },
+   {
+    "op": "removed",
+    "text": "trauma, focusing on the sleep-PTSD nexus may illuminate novel pathways for improving "
+   },
+   {
+    "op": "added",
+    "text": "trauma may help identify new approaches for enhancing "
+   },
+   {
+    "op": "same",
+    "text": "clinical outcomes and "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "quality of life "
+   },
+   {
+    "op": "removed",
+    "text": "for affected individuals. "
+   },
+   {
+    "op": "added",
+    "text": "in those diagnosed with PTSD. "
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-019",
+  "level": "long",
+  "seconds": 17.5,
+  "numbers_ok": true,
+  "output": "In reviewing the appeal regarding the evaluation of disability ratings for the Veteran’s right lower extremity and knee conditions, we have conducted an analysis of the medical evidence and relevant criteria. The appellant asserts that the assigned disability ratings do not adequately reflect the severity of his conditions. Our evaluation included consideration of the full medical history, focusing on the current level of disability, as specified in the applicable regulations. The medical records demonstrate chronic pain, limited range of motion, and episodes of instability in the right knee, conditions which are substantiated by both VA examinations and private medical assessments. The current rating under Diagnostic Code 5260 accounts for limitation of flexion, while Diagnostic Code 5261 addresses limitation of extension. Upon analysis, we determined that the evidence supports significant functional impairment beyond what is captured by limitation measurement alone. Consistent reports of the Veteran’s difficulties with walking, standing for extended periods, and navigating stairs indicate a higher level of functional loss. Furthermore, consideration has been given to pain flare-ups, which contribute to additional limitation of movement and increased instability. Given these factors, the Board finds that the Veteran’s condition more closely approximates the criteria for a higher evaluation under the diagnostic codes pertaining to knee disabilities. The evaluation must also include the DeLuca factors, which concern additional functional loss caused by pain, fatigability, incoordination, or decreased endurance with repeated use over time. The medical evidence reflects additional limitations due to these factors, thus justifying an increased rating. In summary, the preponderance of evidence supports the conclusion that entitlement to an increased disability rating is warranted for the Veteran’s right knee condition, as the overall impairment significantly impacts his daily functioning and quality of life beyond the current evaluation.",
+  "score_before": 99,
+  "score_after": 98,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 2,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In reviewing the appeal regarding the evaluation of disability ratings for the Veteran’s right lower extremity and knee conditions, we have conducted "
+   },
+   {
+    "op": "removed",
+    "text": "a comprehensive "
+   },
+   {
+    "op": "added",
+    "text": "an "
+   },
+   {
+    "op": "same",
+    "text": "analysis of the medical evidence and relevant criteria. The appellant "
+   },
+   {
+    "op": "removed",
+    "text": "contends that the disability ratings assigned "
+   },
+   {
+    "op": "added",
+    "text": "asserts that the assigned disability ratings "
+   },
+   {
+    "op": "same",
+    "text": "do not adequately reflect the severity of his conditions. Our evaluation included consideration of the full medical history, focusing on the current level of disability, as specified in the applicable regulations. The medical records demonstrate chronic pain, limited range of motion, and episodes of instability in the right knee, conditions which are substantiated by both VA examinations and private medical assessments. The current rating under Diagnostic Code 5260 accounts for limitation of flexion, while Diagnostic Code 5261 addresses limitation of extension. Upon analysis, we determined that the evidence supports significant functional impairment beyond what is captured by limitation measurement alone. Consistent reports of the Veteran’s difficulties with walking, standing for extended periods, and navigating stairs indicate a higher level of functional loss. Furthermore, consideration has been given to pain flare-ups, which contribute to additional limitation of movement and increased instability. Given these factors, the Board finds that the Veteran’s condition more closely approximates the criteria for a higher evaluation under the diagnostic codes pertaining to knee disabilities. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, the evaluation must consider "
+   },
+   {
+    "op": "added",
+    "text": "The evaluation must also include "
+   },
+   {
+    "op": "same",
+    "text": "the DeLuca factors, "
+   },
+   {
+    "op": "removed",
+    "text": "related to functional loss due to "
+   },
+   {
+    "op": "added",
+    "text": "which concern additional functional loss caused by "
+   },
+   {
+    "op": "same",
+    "text": "pain, fatigability, incoordination, or "
+   },
+   {
+    "op": "removed",
+    "text": "reduced endurance, particularly "
+   },
+   {
+    "op": "added",
+    "text": "decreased endurance "
+   },
+   {
+    "op": "same",
+    "text": "with repeated use over time. The medical evidence reflects additional limitations due to these factors, thus justifying an increased rating. In summary, the preponderance of evidence supports the conclusion that entitlement to an increased disability rating is warranted for the Veteran’s right knee condition, as the overall impairment significantly impacts his daily functioning and quality of life beyond the current evaluation."
+   }
+  ],
+  "warnings": [
+   "2 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-022",
+  "level": "long",
+  "seconds": 12.1,
+  "numbers_ok": true,
+  "output": "In evaluating the Veteran's appeal concerning the severity of their low back disability and subsequent disability rating, the medical evidence, personal testimony, and applicable regulations must be carefully examined. The Veteran reports that their condition results in significant pain and limits their ability to participate in daily activities, including activities that are essential for occupational functioning. These subjective reports are supported by medical documentation that reveals degenerative changes and chronic pain management treatments. According to the VA's Schedule for Rating Disabilities, under Diagnostic Code 5242 for degenerative arthritis of the spine, ratings are primarily determined based on the range of motion, the presence of muscle spasms, and evidence of significant functional limitations. Recent exam findings demonstrate a reduced forward flexion of the thoracolumbar spine to 30 degrees or less, which suggests a more severe impairment than currently rated. There is evidence of muscle spasms and difficulties in sitting, walking, and standing for prolonged periods, which substantiates the need for a reassessment of the current evaluation. Pain on movement has also been consistently documented and contributes to functional loss, which should be factored into the determination of the appropriate rating percentage. While acknowledging that pain is a subjective experience, the credible supporting evidence aligns with an escalation in symptoms and impairment levels. The Board finds that the current evaluation may not adequately reflect the Veteran's disability severity, which indicates that an increased disability rating is warranted to more accurately represent the Veteran's level of impairment and the impact on everyday life and occupational capabilities. This approach adheres to the requirement for a thorough and sympathetic review of all verifiable claims of increased disability.",
+  "score_before": 88,
+  "score_after": 46,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In evaluating the Veteran's appeal concerning the severity of their low back disability and subsequent disability rating, "
+   },
+   {
+    "op": "removed",
+    "text": "it is essential to carefully examine "
+   },
+   {
+    "op": "same",
+    "text": "the medical evidence, personal testimony, and applicable "
+   },
+   {
+    "op": "removed",
+    "text": "regulations. The Veteran has stated "
+   },
+   {
+    "op": "added",
+    "text": "regulations must be carefully examined. The Veteran reports "
+   },
+   {
+    "op": "same",
+    "text": "that their condition results in significant pain and limits their "
+   },
+   {
+    "op": "removed",
+    "text": "capacity to perform "
+   },
+   {
+    "op": "added",
+    "text": "ability to participate in "
+   },
+   {
+    "op": "same",
+    "text": "daily activities, including "
+   },
+   {
+    "op": "removed",
+    "text": "those integral to "
+   },
+   {
+    "op": "added",
+    "text": "activities that are essential for "
+   },
+   {
+    "op": "same",
+    "text": "occupational functioning. These subjective reports are supported by medical documentation "
+   },
+   {
+    "op": "removed",
+    "text": "revealing "
+   },
+   {
+    "op": "added",
+    "text": "that reveals "
+   },
+   {
+    "op": "same",
+    "text": "degenerative changes and chronic pain management treatments. According to the VA's Schedule for Rating Disabilities, under Diagnostic Code 5242 for degenerative arthritis of the spine, ratings are primarily determined based on the range of motion, the presence of muscle spasms, and evidence of significant functional limitations. Recent exam findings demonstrate a reduced forward flexion of the thoracolumbar spine to 30 degrees or less, which suggests a more severe impairment than currently rated. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, there "
+   },
+   {
+    "op": "added",
+    "text": "There "
+   },
+   {
+    "op": "same",
+    "text": "is evidence of muscle spasms and difficulties in sitting, walking, and standing for prolonged periods, which substantiates the need for a reassessment of the current evaluation. Pain on movement has also been consistently documented and contributes to functional loss, which should be factored into the determination of the appropriate rating percentage. While acknowledging that pain is a subjective experience, the credible supporting evidence aligns with an escalation in symptoms and impairment levels. "
+   },
+   {
+    "op": "removed",
+    "text": "In light of these considerations, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Board finds that the current evaluation may not adequately reflect the Veteran's disability "
+   },
+   {
+    "op": "removed",
+    "text": "severity. Therefore, "
+   },
+   {
+    "op": "added",
+    "text": "severity, which indicates that "
+   },
+   {
+    "op": "same",
+    "text": "an increased disability rating "
+   },
+   {
+    "op": "removed",
+    "text": "appears warranted to "
+   },
+   {
+    "op": "added",
+    "text": "is warranted to more "
+   },
+   {
+    "op": "same",
+    "text": "accurately represent the Veteran's level of impairment and "
+   },
+   {
+    "op": "removed",
+    "text": "its impact on their "
+   },
+   {
+    "op": "added",
+    "text": "the impact on "
+   },
+   {
+    "op": "same",
+    "text": "everyday life and occupational capabilities. This approach adheres to the "
+   },
+   {
+    "op": "removed",
+    "text": "mandate "
+   },
+   {
+    "op": "added",
+    "text": "requirement "
+   },
+   {
+    "op": "same",
+    "text": "for a thorough and sympathetic review of all verifiable claims of increased disability."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-025",
+  "level": "long",
+  "seconds": 14.3,
+  "numbers_ok": true,
+  "output": "In evaluating the case of the Veteran’s right shoulder pain and associated complications, a thorough review of the medical evidence has been conducted. The Veteran’s service records document a history of right shoulder discomfort that began during active duty, with several instances of treatment for shoulder injuries noted. The main issue is whether the medical evaluation and subsequent treatment addressed the chronic nature of the condition and whether any residual complications warrant a change in disability rating. Medical evaluations by the Department of Veterans Affairs (VA) show that the Veteran underwent physical examinations, imaging studies such as X-rays and MRIs, and consultations with orthopedic specialists. These evaluations diagnosed the Veteran with chronic tendinitis and rotator cuff impingement syndrome, which are consistent with his reported symptoms of persistent pain, limited range of motion, and weakened shoulder function. Treatment plans consist of physical therapy, corticosteroid injections, and pain management measures. The Veteran states that physical therapy, corticosteroid injections, and pain management have not resulted in significant or lasting improvement, and further asserts that the assessments did not fully reflect the extent of his functional limitations or the severity of pain flare-ups as they occur during usual daily conditions. The Veteran reports complications during routine daily activities that result in significant limitations in occupational functioning and overall quality of life. Evidence from lay statements provided by the Veteran and corroborated by observations from family members suggests that his ability to perform tasks involving overhead movements and lifting has been severely compromised. Follow-up evaluations reveal episodes of acute worsening that further impair his functional status. The Board has considered this evidence together with medical expert opinions that recognize the potential for chronic pain conditions to present with periods of worsening and remission. Standard evaluations establish a baseline for functional impairment, but the specific aspects of the Veteran’s daily life require additional attention. Balancing the clinical findings with the practical implications on the Veteran’s livelihood, there is a substantiated basis for addressing a higher level of disability compensation to reflect his current limitations and provide adequate support for ongoing management of the condition.",
+  "score_before": 100,
+  "score_after": 97,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In evaluating the case of the Veteran’s right shoulder pain and associated complications, a thorough review of the medical evidence has been conducted. The Veteran’s service records "
+   },
+   {
+    "op": "removed",
+    "text": "reflect "
+   },
+   {
+    "op": "added",
+    "text": "document "
+   },
+   {
+    "op": "same",
+    "text": "a history of right shoulder discomfort "
+   },
+   {
+    "op": "removed",
+    "text": "originating "
+   },
+   {
+    "op": "added",
+    "text": "that began "
+   },
+   {
+    "op": "same",
+    "text": "during active duty, with several "
+   },
+   {
+    "op": "removed",
+    "text": "documented "
+   },
+   {
+    "op": "same",
+    "text": "instances of treatment for shoulder "
+   },
+   {
+    "op": "removed",
+    "text": "injuries. The primary contention revolves around "
+   },
+   {
+    "op": "added",
+    "text": "injuries noted. The main issue is "
+   },
+   {
+    "op": "same",
+    "text": "whether the medical evaluation and subsequent treatment "
+   },
+   {
+    "op": "removed",
+    "text": "adequately "
+   },
+   {
+    "op": "same",
+    "text": "addressed the chronic nature of "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "condition and whether any residual complications warrant a change in disability rating. "
+   },
+   {
+    "op": "removed",
+    "text": "According to the medical evaluations conducted "
+   },
+   {
+    "op": "added",
+    "text": "Medical evaluations "
+   },
+   {
+    "op": "same",
+    "text": "by the Department of Veterans Affairs "
+   },
+   {
+    "op": "removed",
+    "text": "(VA), "
+   },
+   {
+    "op": "added",
+    "text": "(VA) show that "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran underwent "
+   },
+   {
+    "op": "removed",
+    "text": "a comprehensive assessment that included "
+   },
+   {
+    "op": "same",
+    "text": "physical examinations, imaging studies such as X-rays and MRIs, and consultations with orthopedic specialists. These evaluations diagnosed the Veteran with chronic tendinitis and rotator cuff impingement syndrome, which are consistent with his reported symptoms of persistent pain, limited range of motion, and weakened shoulder function. Treatment plans "
+   },
+   {
+    "op": "removed",
+    "text": "have included "
+   },
+   {
+    "op": "added",
+    "text": "consist of "
+   },
+   {
+    "op": "same",
+    "text": "physical therapy, corticosteroid injections, and pain management "
+   },
+   {
+    "op": "removed",
+    "text": "strategies. Nonetheless, the Veteran asserts that these interventions have not yielded "
+   },
+   {
+    "op": "added",
+    "text": "measures. The Veteran states that physical therapy, corticosteroid injections, and pain management have not resulted in "
+   },
+   {
+    "op": "same",
+    "text": "significant or lasting "
+   },
+   {
+    "op": "removed",
+    "text": "improvements, arguing "
+   },
+   {
+    "op": "added",
+    "text": "improvement, and further asserts "
+   },
+   {
+    "op": "same",
+    "text": "that the assessments "
+   },
+   {
+    "op": "removed",
+    "text": "have failed to fully capture "
+   },
+   {
+    "op": "added",
+    "text": "did not fully reflect "
+   },
+   {
+    "op": "same",
+    "text": "the extent of his functional limitations "
+   },
+   {
+    "op": "removed",
+    "text": "and pain flare-ups under typical conditions of life. Notably, the Veteran also points to complications that arise "
+   },
+   {
+    "op": "added",
+    "text": "or the severity of pain flare-ups as they occur during usual daily conditions. The Veteran reports complications "
+   },
+   {
+    "op": "same",
+    "text": "during routine daily "
+   },
+   {
+    "op": "removed",
+    "text": "activities, significantly impacting occupational responsibilities "
+   },
+   {
+    "op": "added",
+    "text": "activities that result in significant limitations in occupational functioning "
+   },
+   {
+    "op": "same",
+    "text": "and overall quality of life. Evidence from lay statements provided by the Veteran and corroborated by observations from family members suggests that his ability to perform tasks involving overhead movements and lifting has been severely compromised. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, follow-up "
+   },
+   {
+    "op": "added",
+    "text": "Follow-up "
+   },
+   {
+    "op": "same",
+    "text": "evaluations reveal episodes of acute "
+   },
+   {
+    "op": "removed",
+    "text": "exacerbations "
+   },
+   {
+    "op": "added",
+    "text": "worsening "
+   },
+   {
+    "op": "same",
+    "text": "that further impair his functional status. The Board has considered this evidence "
+   },
+   {
+    "op": "removed",
+    "text": "alongside "
+   },
+   {
+    "op": "added",
+    "text": "together with "
+   },
+   {
+    "op": "same",
+    "text": "medical expert opinions that recognize the potential for chronic pain conditions to present with periods of "
+   },
+   {
+    "op": "removed",
+    "text": "exacerbation and remission. Therefore, while standard evaluations provide a baseline of functional impairment, the unique circumstances "
+   },
+   {
+    "op": "added",
+    "text": "worsening and remission. Standard evaluations establish a baseline for functional impairment, but the specific aspects "
+   },
+   {
+    "op": "same",
+    "text": "of the Veteran’s "
+   },
+   {
+    "op": "removed",
+    "text": "day-to-day challenges merit careful consideration. "
+   },
+   {
+    "op": "added",
+    "text": "daily life require additional attention. "
+   },
+   {
+    "op": "same",
+    "text": "Balancing the clinical findings with the practical implications on the Veteran’s livelihood, there is a substantiated basis for addressing a higher level of disability compensation to "
+   },
+   {
+    "op": "removed",
+    "text": "accurately "
+   },
+   {
+    "op": "same",
+    "text": "reflect his current limitations and provide adequate support for ongoing management of the condition."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-028",
+  "level": "long",
+  "seconds": 5.6,
+  "numbers_ok": true,
+  "output": "In evaluating the Veteran's appeal regarding the denial of service connection for his stated disability, careful consideration has been given to the VA's process and criteria for establishing such connections. The VA's decision-making process requires demonstrating that the claimed disability is attributable to the Veteran's military service, which involves a three-pronged approach: evidence of a current disability, evidence of an in-service incurrence or aggravation of a disease or injury, and a causal link between the in-service disease or injury and the current disability. In this case, the Veteran has provided competent medical evidence diagnosing the current disability, which satisfies the first requirement of the VA's process. However, the second and third prongs are not met. The Veteran's service treatment records do not contain documentation of complaints, treatment, or diagnosis related to the claimed condition during active service. Post-service medical records do not demonstrate a direct nexus between the present disability and military service. The absence of contemporaneous medical evidence from the Veteran's time in service fails to fulfill the second requirement, which leads to a disconnect with the third. The Veteran's lay statements, despite being sincere and consistent, do not independently establish the required service connection in the absence of supporting medical evidence or documentation. The VA is required by regulation to rely on medical evidence to substantiate claims that involve complex medical determinations. The Veteran’s personal testimony and the presence of a professional diagnosis of the current condition are noted, but the preponderance of the evidence does not support the establishment of service connection in accordance with VA regulation. As all three elements necessary to substantiate the claim are not satisfied, service connection cannot be granted at this time.",
+  "score_before": 88,
+  "score_after": 23,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In evaluating the Veteran's appeal regarding the denial of service connection for his stated disability, careful consideration has been given to the VA's process and criteria for establishing such connections. The "
+   },
+   {
+    "op": "removed",
+    "text": "cornerstone of the "
+   },
+   {
+    "op": "same",
+    "text": "VA's decision-making process "
+   },
+   {
+    "op": "removed",
+    "text": "involves "
+   },
+   {
+    "op": "added",
+    "text": "requires "
+   },
+   {
+    "op": "same",
+    "text": "demonstrating that the claimed disability is attributable to the Veteran's military "
+   },
+   {
+    "op": "removed",
+    "text": "service. This standard requires "
+   },
+   {
+    "op": "added",
+    "text": "service, which involves "
+   },
+   {
+    "op": "same",
+    "text": "a three-pronged approach: evidence of a current disability, evidence of an in-service incurrence or aggravation of a disease or injury, and a causal link between the in-service disease or injury and the current disability. In this case, the Veteran has "
+   },
+   {
+    "op": "removed",
+    "text": "indeed "
+   },
+   {
+    "op": "same",
+    "text": "provided competent medical evidence diagnosing the current disability, "
+   },
+   {
+    "op": "removed",
+    "text": "satisfying "
+   },
+   {
+    "op": "added",
+    "text": "which satisfies "
+   },
+   {
+    "op": "same",
+    "text": "the first requirement of the VA's process. However, the "
+   },
+   {
+    "op": "removed",
+    "text": "hurdle arises with the "
+   },
+   {
+    "op": "same",
+    "text": "second and third "
+   },
+   {
+    "op": "removed",
+    "text": "prongs. "
+   },
+   {
+    "op": "added",
+    "text": "prongs are not met. "
+   },
+   {
+    "op": "same",
+    "text": "The Veteran's service treatment records "
+   },
+   {
+    "op": "removed",
+    "text": "contain no "
+   },
+   {
+    "op": "added",
+    "text": "do not contain "
+   },
+   {
+    "op": "same",
+    "text": "documentation of complaints, treatment, or "
+   },
+   {
+    "op": "removed",
+    "text": "any "
+   },
+   {
+    "op": "same",
+    "text": "diagnosis related to the claimed condition during active service. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, post-service "
+   },
+   {
+    "op": "added",
+    "text": "Post-service "
+   },
+   {
+    "op": "same",
+    "text": "medical records do not demonstrate a direct nexus between the present disability and military service. The absence of contemporaneous medical evidence from the Veteran's time in service fails to fulfill the second requirement, "
+   },
+   {
+    "op": "removed",
+    "text": "leading "
+   },
+   {
+    "op": "added",
+    "text": "which leads "
+   },
+   {
+    "op": "same",
+    "text": "to a disconnect with the third. The Veteran's lay statements, "
+   },
+   {
+    "op": "removed",
+    "text": "although "
+   },
+   {
+    "op": "added",
+    "text": "despite being "
+   },
+   {
+    "op": "same",
+    "text": "sincere and consistent, "
+   },
+   {
+    "op": "removed",
+    "text": "cannot alone establish the requisite service connection without "
+   },
+   {
+    "op": "added",
+    "text": "do not independently establish the required service connection in the absence of "
+   },
+   {
+    "op": "same",
+    "text": "supporting medical evidence or documentation. The VA is "
+   },
+   {
+    "op": "removed",
+    "text": "bound by regulatory provisions "
+   },
+   {
+    "op": "added",
+    "text": "required by regulation "
+   },
+   {
+    "op": "same",
+    "text": "to rely on medical evidence to substantiate claims that involve complex medical determinations. "
+   },
+   {
+    "op": "removed",
+    "text": "Therefore, despite the compelling nature of the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Veteran’s personal testimony and the "
+   },
+   {
+    "op": "added",
+    "text": "presence of a "
+   },
+   {
+    "op": "same",
+    "text": "professional diagnosis of the current "
+   },
+   {
+    "op": "removed",
+    "text": "condition, "
+   },
+   {
+    "op": "added",
+    "text": "condition are noted, but "
+   },
+   {
+    "op": "same",
+    "text": "the preponderance of "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "evidence does not support the establishment of service connection "
+   },
+   {
+    "op": "removed",
+    "text": "under the standards set by VA regulation. Hence, without fulfillment of "
+   },
+   {
+    "op": "added",
+    "text": "in accordance with VA regulation. As "
+   },
+   {
+    "op": "same",
+    "text": "all three elements necessary to substantiate the "
+   },
+   {
+    "op": "removed",
+    "text": "claim, "
+   },
+   {
+    "op": "added",
+    "text": "claim are not satisfied, "
+   },
+   {
+    "op": "same",
+    "text": "service connection cannot be granted at this time."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-031",
+  "level": "short",
+  "seconds": 14.1,
+  "numbers_ok": true,
+  "output": "Recent research has increasingly focused on the relationship between hidden hearing loss and its potential role in the development of tinnitus. Hidden hearing loss refers to auditory dysfunction that standard hearing tests do not detect but that can result in significant issues in auditory processing. This condition is thought to involve damage to the synapses connecting hair cells in the inner ear to the auditory nerve. Emerging evidence suggests that synaptic damage of this type may lead to neural disruptions that may contribute to the onset or worsening of tinnitus, which is a condition characterized by persistent ringing in the ears. Clarifying this connection is necessary for the development of targeted interventions.",
+  "score_before": 100,
+  "score_after": 92,
+  "iterations": 2,
+  "blocks_total": 2,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Recent research has increasingly focused on the "
+   },
+   {
+    "op": "removed",
+    "text": "intricate "
+   },
+   {
+    "op": "same",
+    "text": "relationship between hidden hearing loss and its potential role in the development of tinnitus. Hidden hearing loss refers to auditory dysfunction that "
+   },
+   {
+    "op": "removed",
+    "text": "is not detectable by "
+   },
+   {
+    "op": "same",
+    "text": "standard hearing tests "
+   },
+   {
+    "op": "removed",
+    "text": "but can lead to significant auditory processing issues. "
+   },
+   {
+    "op": "added",
+    "text": "do not detect but that can result in significant issues in auditory processing. "
+   },
+   {
+    "op": "same",
+    "text": "This condition is thought to involve damage to the synapses connecting hair cells in the inner ear to the auditory nerve. Emerging evidence suggests that "
+   },
+   {
+    "op": "removed",
+    "text": "such synaptic damage could exacerbate neural disruptions, potentially contributing "
+   },
+   {
+    "op": "added",
+    "text": "synaptic damage of this type may lead to neural disruptions that may contribute "
+   },
+   {
+    "op": "same",
+    "text": "to the onset or worsening of tinnitus, "
+   },
+   {
+    "op": "added",
+    "text": "which is "
+   },
+   {
+    "op": "same",
+    "text": "a condition characterized by persistent ringing in the ears. "
+   },
+   {
+    "op": "removed",
+    "text": "Understanding "
+   },
+   {
+    "op": "added",
+    "text": "Clarifying "
+   },
+   {
+    "op": "same",
+    "text": "this connection is "
+   },
+   {
+    "op": "removed",
+    "text": "crucial for developing "
+   },
+   {
+    "op": "added",
+    "text": "necessary for the development of "
+   },
+   {
+    "op": "same",
+    "text": "targeted interventions."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-034",
+  "level": "short",
+  "seconds": 17.7,
+  "numbers_ok": true,
+  "output": "Migraine disorder is a complex neurological condition that affects millions of individuals worldwide and results in significant impairment of physical and emotional well-being. Migraine disorder is characterized by recurrent and debilitating headaches that commonly follow a cyclical pattern, which may be unpredictable and incapacitating. This cyclical nature not only disrupts daily functioning but also perpetuates a pervasive sense of anxiety and anticipation among sufferers. The anticipation of future migraine attacks may increase stress levels, which establishes a cycle that may increase the frequency and severity of migraine episodes. A thorough understanding of the psychological impact of migraine disorder is necessary for the development of more effective treatment strategies and for the provision of holistic support that improves the quality of life in individuals affected by migraine disorder.",
+  "score_before": 100,
+  "score_after": 4,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Migraine "
+   },
+   {
+    "op": "removed",
+    "text": "disorder, "
+   },
+   {
+    "op": "added",
+    "text": "disorder is "
+   },
+   {
+    "op": "same",
+    "text": "a complex neurological "
+   },
+   {
+    "op": "removed",
+    "text": "condition, affects millions globally, significantly impairing both "
+   },
+   {
+    "op": "added",
+    "text": "condition that affects millions of individuals worldwide and results in significant impairment of "
+   },
+   {
+    "op": "same",
+    "text": "physical and emotional well-being. "
+   },
+   {
+    "op": "removed",
+    "text": "Characterized by recurrent, debilitating headaches, migraines often "
+   },
+   {
+    "op": "added",
+    "text": "Migraine disorder is characterized by recurrent and debilitating headaches that commonly "
+   },
+   {
+    "op": "same",
+    "text": "follow a cyclical "
+   },
+   {
+    "op": "removed",
+    "text": "pattern that can be as unpredictable as they are "
+   },
+   {
+    "op": "added",
+    "text": "pattern, which may be unpredictable and "
+   },
+   {
+    "op": "same",
+    "text": "incapacitating. This cyclical nature not only disrupts daily functioning but also perpetuates a pervasive sense of anxiety and anticipation among sufferers. The "
+   },
+   {
+    "op": "removed",
+    "text": "dread of impending attacks can exacerbate stress levels, creating a vicious cycle that potentially intensifies "
+   },
+   {
+    "op": "added",
+    "text": "anticipation of future migraine attacks may increase stress levels, which establishes a cycle that may increase "
+   },
+   {
+    "op": "same",
+    "text": "the frequency and severity of "
+   },
+   {
+    "op": "removed",
+    "text": "episodes. Understanding this psychological impact is crucial for developing "
+   },
+   {
+    "op": "added",
+    "text": "migraine episodes. A thorough understanding of the psychological impact of migraine disorder is necessary for the development of "
+   },
+   {
+    "op": "same",
+    "text": "more effective treatment strategies and "
+   },
+   {
+    "op": "removed",
+    "text": "offering holistic support to improve "
+   },
+   {
+    "op": "added",
+    "text": "for the provision of holistic support that improves "
+   },
+   {
+    "op": "same",
+    "text": "the quality of life "
+   },
+   {
+    "op": "removed",
+    "text": "for those affected. "
+   },
+   {
+    "op": "added",
+    "text": "in individuals affected by migraine disorder. "
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-037",
+  "level": "short",
+  "seconds": 12.4,
+  "numbers_ok": true,
+  "output": "Ultrasound imaging has developed as a cost-effective diagnostic tool for shoulder pain in primary care settings, with several advantages compared to traditional methods. Shoulder pain is a prevalent complaint that often leads patients to seek medical attention, and efficient and accurate diagnosis is important. Magnetic resonance imaging (MRI) and X-rays have traditionally been used, but these modalities can be expensive, time-consuming, and may expose patients to unnecessary radiation. Ultrasound is a radiation-free modality that permits dynamic assessment of shoulder structures, which provides immediate and interactive examination for patients and clinicians. Ultrasound is less costly compared to MRI and is widely accessible, which makes it a practical choice in primary care. The portability of ultrasound devices allows for diagnostic use in various clinical settings, which can promote timely intervention and improve patient outcomes.",
+  "score_before": 100,
+  "score_after": 40,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Ultrasound imaging has "
+   },
+   {
+    "op": "removed",
+    "text": "emerged "
+   },
+   {
+    "op": "added",
+    "text": "developed "
+   },
+   {
+    "op": "same",
+    "text": "as a cost-effective diagnostic tool for shoulder pain in primary care settings, "
+   },
+   {
+    "op": "removed",
+    "text": "offering several advantages over traditional methods. As shoulder "
+   },
+   {
+    "op": "added",
+    "text": "with several advantages compared to traditional methods. Shoulder "
+   },
+   {
+    "op": "same",
+    "text": "pain is a prevalent complaint that often leads patients to seek medical attention, "
+   },
+   {
+    "op": "added",
+    "text": "and "
+   },
+   {
+    "op": "same",
+    "text": "efficient and accurate diagnosis is "
+   },
+   {
+    "op": "removed",
+    "text": "crucial. Traditionally, magnetic "
+   },
+   {
+    "op": "added",
+    "text": "important. Magnetic "
+   },
+   {
+    "op": "same",
+    "text": "resonance imaging (MRI) and X-rays have "
+   },
+   {
+    "op": "added",
+    "text": "traditionally "
+   },
+   {
+    "op": "same",
+    "text": "been used, but these modalities can be expensive, time-consuming, and "
+   },
+   {
+    "op": "removed",
+    "text": "sometimes unnecessarily "
+   },
+   {
+    "op": "added",
+    "text": "may "
+   },
+   {
+    "op": "same",
+    "text": "expose patients to "
+   },
+   {
+    "op": "removed",
+    "text": "radiation. Ultrasound, however, provides a radiation-free alternative that enables "
+   },
+   {
+    "op": "added",
+    "text": "unnecessary radiation. Ultrasound is a radiation-free modality that permits "
+   },
+   {
+    "op": "same",
+    "text": "dynamic assessment of shoulder structures, "
+   },
+   {
+    "op": "removed",
+    "text": "facilitating a more "
+   },
+   {
+    "op": "added",
+    "text": "which provides "
+   },
+   {
+    "op": "same",
+    "text": "immediate and interactive examination for "
+   },
+   {
+    "op": "removed",
+    "text": "both "
+   },
+   {
+    "op": "same",
+    "text": "patients and clinicians. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "Ultrasound "
+   },
+   {
+    "op": "same",
+    "text": "is less costly compared to MRI and is widely accessible, "
+   },
+   {
+    "op": "removed",
+    "text": "making "
+   },
+   {
+    "op": "added",
+    "text": "which makes "
+   },
+   {
+    "op": "same",
+    "text": "it a practical choice in primary care. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "portability of ultrasound devices "
+   },
+   {
+    "op": "removed",
+    "text": "enhances diagnostic capabilities "
+   },
+   {
+    "op": "added",
+    "text": "allows for diagnostic use "
+   },
+   {
+    "op": "same",
+    "text": "in various clinical settings, "
+   },
+   {
+    "op": "removed",
+    "text": "promoting "
+   },
+   {
+    "op": "added",
+    "text": "which can promote "
+   },
+   {
+    "op": "same",
+    "text": "timely intervention and "
+   },
+   {
+    "op": "removed",
+    "text": "ultimately improving "
+   },
+   {
+    "op": "added",
+    "text": "improve "
+   },
+   {
+    "op": "same",
+    "text": "patient outcomes."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-040",
+  "level": "short",
+  "seconds": 14.1,
+  "numbers_ok": true,
+  "output": "Tinnitus is a common auditory condition characterized by the perception of sound in the absence of external stimuli, often leading to significant distress and impairment in quality of life. Despite the prevalence of tinnitus, therapeutic interventions frequently show variable outcomes in reducing the perceptual loudness of tinnitus and in alleviating the associated psychological distress. Recent studies suggest that these two aspects may represent distinct dimensions of the condition, potentially requiring separate therapeutic approaches. This article examines the independence of tinnitus loudness and tinnitus-related distress, with a review of empirical evidence and therapeutic implications that may support the development of more effective and tailored intervention strategies in the treatment of tinnitus.",
+  "score_before": 100,
+  "score_after": 43,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Tinnitus is a common auditory condition characterized by the perception of sound in the absence of external stimuli, often leading to significant distress and impairment in quality of life. Despite "
+   },
+   {
+    "op": "removed",
+    "text": "its prevalence, "
+   },
+   {
+    "op": "added",
+    "text": "the prevalence of tinnitus, "
+   },
+   {
+    "op": "same",
+    "text": "therapeutic interventions frequently "
+   },
+   {
+    "op": "removed",
+    "text": "yield variable outcomes, particularly in addressing both "
+   },
+   {
+    "op": "added",
+    "text": "show variable outcomes in reducing "
+   },
+   {
+    "op": "same",
+    "text": "the perceptual loudness of tinnitus and "
+   },
+   {
+    "op": "added",
+    "text": "in alleviating "
+   },
+   {
+    "op": "same",
+    "text": "the associated psychological distress. Recent studies suggest that these two aspects may represent distinct dimensions of the condition, potentially requiring separate therapeutic approaches. This article "
+   },
+   {
+    "op": "removed",
+    "text": "explores "
+   },
+   {
+    "op": "added",
+    "text": "examines "
+   },
+   {
+    "op": "same",
+    "text": "the independence of tinnitus loudness and tinnitus-related distress, "
+   },
+   {
+    "op": "removed",
+    "text": "examining "
+   },
+   {
+    "op": "added",
+    "text": "with a review of "
+   },
+   {
+    "op": "same",
+    "text": "empirical evidence and therapeutic implications that "
+   },
+   {
+    "op": "removed",
+    "text": "could inform more effective, "
+   },
+   {
+    "op": "added",
+    "text": "may support the development of more effective and "
+   },
+   {
+    "op": "same",
+    "text": "tailored intervention strategies "
+   },
+   {
+    "op": "removed",
+    "text": "for patients. "
+   },
+   {
+    "op": "added",
+    "text": "in the treatment of tinnitus. "
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-043",
+  "level": "short",
+  "seconds": 10.7,
+  "numbers_ok": true,
+  "output": "In recent years, there has been a noticeable rise in drug-related visits to emergency departments, particularly involving the nonmedical use of opiate and opioid analgesics. This trend is a significant public health concern, as these substances, which are often prescribed for legitimate pain management, are being misused with increasing frequency. The escalation in misuse is largely attributed to the potent euphoric effects of these drugs, which lead to dependence and an increase in emergency interventions for overdose or adverse reactions. The scope of this issue extends beyond individual health and affects healthcare systems and resources. Understanding the dynamics behind this trend is necessary for the development of prevention strategies and interventions that aim to reduce misuse and medical emergencies that result from misuse.",
+  "score_before": 100,
+  "score_after": 89,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In recent years, there has been a noticeable rise in drug-related visits to emergency departments, particularly "
+   },
+   {
+    "op": "removed",
+    "text": "concerning "
+   },
+   {
+    "op": "added",
+    "text": "involving "
+   },
+   {
+    "op": "same",
+    "text": "the nonmedical use of opiate and opioid analgesics. This trend "
+   },
+   {
+    "op": "removed",
+    "text": "has become "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "a significant public health concern, as these substances, "
+   },
+   {
+    "op": "added",
+    "text": "which are "
+   },
+   {
+    "op": "same",
+    "text": "often prescribed for legitimate pain management, are "
+   },
+   {
+    "op": "removed",
+    "text": "increasingly being misused. "
+   },
+   {
+    "op": "added",
+    "text": "being misused with increasing frequency. "
+   },
+   {
+    "op": "same",
+    "text": "The escalation in misuse is largely attributed to the "
+   },
+   {
+    "op": "removed",
+    "text": "drugs' potent euphoric effects, leading to dependence and, subsequently, increased emergency interventions due to "
+   },
+   {
+    "op": "added",
+    "text": "potent euphoric effects of these drugs, which lead to dependence and an increase in emergency interventions for "
+   },
+   {
+    "op": "same",
+    "text": "overdose or adverse reactions. The scope of this issue extends beyond individual "
+   },
+   {
+    "op": "removed",
+    "text": "health, impacting "
+   },
+   {
+    "op": "added",
+    "text": "health and affects "
+   },
+   {
+    "op": "same",
+    "text": "healthcare systems and resources. Understanding the dynamics behind this trend is "
+   },
+   {
+    "op": "removed",
+    "text": "crucial for developing effective "
+   },
+   {
+    "op": "added",
+    "text": "necessary for the development of "
+   },
+   {
+    "op": "same",
+    "text": "prevention strategies and "
+   },
+   {
+    "op": "removed",
+    "text": "interventions, aiming to curb the misuse and its resulting medical emergencies. "
+   },
+   {
+    "op": "added",
+    "text": "interventions that aim to reduce misuse and medical emergencies that result from misuse. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-046",
+  "level": "short",
+  "seconds": 7.5,
+  "numbers_ok": true,
+  "output": "Tinnitus is defined as the perception of sound without an external source, which affects individuals worldwide and which can significantly impair quality of life. Emerging research suggests there may be gender differences in the experience of tinnitus-related distress and in emotional regulation. Men and women may exhibit distinct patterns in processing the emotional burden of tinnitus, potentially influenced by biological, psychological, and sociocultural factors. Women often report higher levels of distress and comorbid anxiety or depression with tinnitus, while men may demonstrate less emotional expression. Understanding these differences is important for the development of gender-sensitive therapeutic interventions that improve treatment efficacy.",
+  "score_before": 77,
+  "score_after": 1,
+  "iterations": 1,
+  "blocks_total": 1,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "removed",
+    "text": "Tinnitus, a condition characterized by "
+   },
+   {
+    "op": "added",
+    "text": "Tinnitus is defined as "
+   },
+   {
+    "op": "same",
+    "text": "the perception of sound without an external source, "
+   },
+   {
+    "op": "added",
+    "text": "which "
+   },
+   {
+    "op": "same",
+    "text": "affects individuals worldwide and "
+   },
+   {
+    "op": "added",
+    "text": "which "
+   },
+   {
+    "op": "same",
+    "text": "can significantly impair quality of life. Emerging research "
+   },
+   {
+    "op": "removed",
+    "text": "indicates potential "
+   },
+   {
+    "op": "added",
+    "text": "suggests there may be "
+   },
+   {
+    "op": "same",
+    "text": "gender differences in the experience of tinnitus-related distress and "
+   },
+   {
+    "op": "added",
+    "text": "in "
+   },
+   {
+    "op": "same",
+    "text": "emotional regulation. Men and women may exhibit distinct patterns in processing the emotional burden of tinnitus, potentially influenced by biological, psychological, and sociocultural factors. Women often report higher levels of distress and comorbid anxiety or depression with tinnitus, while men may demonstrate less emotional expression. Understanding these differences is "
+   },
+   {
+    "op": "removed",
+    "text": "crucial for developing gender-sensitive therapeutic interventions, enhancing "
+   },
+   {
+    "op": "added",
+    "text": "important for the development of gender-sensitive therapeutic interventions that improve "
+   },
+   {
+    "op": "same",
+    "text": "treatment efficacy."
+   }
+  ],
+  "warnings": [
+   "1 of 1 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "ai-049",
+  "level": "short",
+  "seconds": 6.8,
+  "numbers_ok": true,
+  "output": "In evaluating the Veteran's appeal, the Board considered all relevant evidence, including medical records, service treatment documents, and lay statements. The Veteran's service records confirmed treatment for musculoskeletal issues during active duty. Post-service medical evaluations detailed a continuity of symptoms, substantiated by orthopedic assessments linking the Veteran's current condition to service-related incidents. Statements from fellow service members corroborated the Veteran’s accounts of in-service injuries. Although conflicting medical opinions were present, the preponderance of the evidence supported a nexus between the Veteran's current medical condition and military service. The benefit of the doubt was given to the Veteran, bolstering the case for service connection.",
+  "score_before": 96,
+  "score_after": 88,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In evaluating the Veteran's appeal, the Board considered all relevant evidence, including medical records, service treatment documents, and lay statements. The Veteran's service records confirmed treatment for musculoskeletal issues during active duty. Post-service medical evaluations detailed a continuity of symptoms, substantiated by orthopedic assessments linking the Veteran's current condition to service-related incidents. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, statements "
+   },
+   {
+    "op": "added",
+    "text": "Statements "
+   },
+   {
+    "op": "same",
+    "text": "from fellow service members corroborated the Veteran’s accounts of in-service injuries. Although conflicting medical opinions were present, the preponderance of the evidence supported a nexus between the Veteran's current medical condition and military service. "
+   },
+   {
+    "op": "removed",
+    "text": "Therefore, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "benefit of the doubt was given to the Veteran, bolstering the case for service connection."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-052",
+  "level": "short",
+  "seconds": 12.3,
+  "numbers_ok": true,
+  "output": "The Veteran's current disability ratings have been reviewed to assess their impact on employment and benefits eligibility. The medical evaluations and the supporting evidence demonstrate that the Veteran's service-connected conditions result in substantial impairment of the ability to secure and to maintain gainful employment. The combination of physical and mental health challenges, as evidenced by consistent medical documentation, affects daily functioning and job performance to a significant degree. These disabilities meet the threshold requirements for increased benefits in Department of Veterans Affairs regulations. The Veteran is eligible for adjustments in disability compensation to provide support appropriate to the severity of the condition and its effects on livelihood.",
+  "score_before": 100,
+  "score_after": 89,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran's current disability ratings have been "
+   },
+   {
+    "op": "removed",
+    "text": "meticulously "
+   },
+   {
+    "op": "same",
+    "text": "reviewed to assess their impact on employment and benefits eligibility. The medical evaluations and "
+   },
+   {
+    "op": "removed",
+    "text": "supporting evidence indicate "
+   },
+   {
+    "op": "added",
+    "text": "the supporting evidence demonstrate "
+   },
+   {
+    "op": "same",
+    "text": "that the Veteran's service-connected conditions "
+   },
+   {
+    "op": "removed",
+    "text": "substantially impair their "
+   },
+   {
+    "op": "added",
+    "text": "result in substantial impairment of the "
+   },
+   {
+    "op": "same",
+    "text": "ability to secure and "
+   },
+   {
+    "op": "added",
+    "text": "to "
+   },
+   {
+    "op": "same",
+    "text": "maintain gainful employment. "
+   },
+   {
+    "op": "removed",
+    "text": "Specifically, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "combination of physical and mental health challenges, as evidenced by consistent medical documentation, "
+   },
+   {
+    "op": "removed",
+    "text": "significantly "
+   },
+   {
+    "op": "same",
+    "text": "affects daily functioning and job "
+   },
+   {
+    "op": "removed",
+    "text": "performance. Moreover, these "
+   },
+   {
+    "op": "added",
+    "text": "performance to a significant degree. These "
+   },
+   {
+    "op": "same",
+    "text": "disabilities meet the threshold requirements for increased benefits "
+   },
+   {
+    "op": "removed",
+    "text": "under the "
+   },
+   {
+    "op": "added",
+    "text": "in "
+   },
+   {
+    "op": "same",
+    "text": "Department of Veterans Affairs regulations. "
+   },
+   {
+    "op": "removed",
+    "text": "Therefore, the Veteran is deemed "
+   },
+   {
+    "op": "added",
+    "text": "The Veteran is "
+   },
+   {
+    "op": "same",
+    "text": "eligible for adjustments in "
+   },
+   {
+    "op": "removed",
+    "text": "their disability compensation, ensuring they receive the necessary support for their condition's severity "
+   },
+   {
+    "op": "added",
+    "text": "disability compensation to provide support appropriate to the severity of the condition "
+   },
+   {
+    "op": "same",
+    "text": "and its effects on "
+   },
+   {
+    "op": "removed",
+    "text": "their "
+   },
+   {
+    "op": "same",
+    "text": "livelihood."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-055",
+  "level": "short",
+  "seconds": 6.3,
+  "numbers_ok": true,
+  "output": "In reviewing the appeal regarding the Veteran's nose injury, the evidence indicates that the injury did not occur during active military service. Medical records and service documents reveal no documentation of a nose injury or related complaints at any point during the Veteran's service. Testimonies provided by the Veteran and supporting witnesses suggest the injury might have been sustained post-service. No credible medical opinions have linked the injury to the Veteran's active duty. Contemporaneous service records and other plausible evidence do not show a direct connection between the nose injury and the Veteran's military service, which means that by a preponderance of the evidence the nose injury is unrelated to the Veteran's military service.",
+  "score_before": 99,
+  "score_after": 89,
+  "iterations": 2,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In reviewing the appeal regarding the Veteran's nose injury, the evidence indicates that the injury did not occur during active military service. Medical records and service documents reveal no documentation of a nose injury or related complaints at any point during the Veteran's service. Testimonies provided by the Veteran and supporting witnesses suggest the injury might have been sustained post-service. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, no "
+   },
+   {
+    "op": "added",
+    "text": "No "
+   },
+   {
+    "op": "same",
+    "text": "credible medical opinions have linked the injury to the Veteran's active duty. "
+   },
+   {
+    "op": "removed",
+    "text": "Given the lack of contemporaneous service records or plausible evidence establishing a direct connection, the "
+   },
+   {
+    "op": "added",
+    "text": "Contemporaneous service records and other plausible evidence do not show a direct connection between the nose injury and the Veteran's military service, which means that by a "
+   },
+   {
+    "op": "same",
+    "text": "preponderance of the evidence "
+   },
+   {
+    "op": "removed",
+    "text": "supports that "
+   },
+   {
+    "op": "same",
+    "text": "the nose injury is unrelated to the Veteran's military service."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "ai-058",
+  "level": "short",
+  "seconds": 3.1,
+  "numbers_ok": true,
+  "output": "The veteran's appeal for service connection for a left foot disability is denied due to insufficient evidence linking the condition to military service. Service treatment records do not document complaints, treatment, or diagnoses related to the left foot. During the separation examination, no abnormalities were noted concerning the foot. Post-service medical records indicate the onset of symptoms several years after discharge, without a clear nexus to service events. Although the veteran sincerely believes his disability is connected to military duties, the lack of medical evidence or expert opinion supporting this claim fails to satisfy the requirement for service connection.",
+  "score_before": 100,
+  "score_after": 100,
+  "iterations": 1,
+  "blocks_total": 1,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The veteran's appeal for service connection for a left foot disability is denied due to insufficient evidence linking the condition to military service. Service treatment records do not document complaints, treatment, or diagnoses related to the left foot. "
+   },
+   {
+    "op": "removed",
+    "text": "Moreover, during "
+   },
+   {
+    "op": "added",
+    "text": "During "
+   },
+   {
+    "op": "same",
+    "text": "the separation examination, no abnormalities were noted concerning the foot. Post-service medical records indicate the onset of symptoms several years after discharge, without a clear nexus to service events. Although the veteran sincerely believes his disability is connected to military duties, the lack of medical evidence or expert opinion supporting this claim fails to satisfy the requirement for service connection."
+   }
+  ],
+  "warnings": []
+ }
+]

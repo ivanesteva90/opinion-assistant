@@ -1,0 +1,5368 @@
+[
+ {
+  "id": "hoc-001",
+  "level": "long",
+  "seconds": 16.9,
+  "numbers_ok": true,
+  "output": "The Veteran contends that his service-connected posttraumatic stress disorder (PTSD) is more severe than the currently assigned 50 percent rating reflects. He reports frequent nightmares, difficulty sleeping, irritability, hypervigilance, and a tendency to isolate himself from family and former friends. After reviewing the evidence of record, the Board finds that a 70 percent rating, but no higher, is warranted for the entire period on appeal. The Veteran was afforded a VA examination in March 2021, in which the examiner noted depressed mood, anxiety, chronic sleep impairment, mild memory loss, and difficulty in establishing and maintaining effective work and social relationships. Subsequent VA treatment records document passive suicidal ideation, near-continuous depression that affects his ability to function independently, and impaired impulse control that includes verbal outbursts directed at coworkers. In a lay statement, the Veteran's spouse described episodes in which he neglected his hygiene for several days and checked the locks repeatedly throughout the night. The Board finds these accounts competent and credible, as they concern observable behavior and are consistent with the clinical findings. Resolving reasonable doubt in the Veteran's favor, the Board concludes that the disability picture more nearly approximates occupational and social impairment with deficiencies in most areas. In making this determination, the Board considered the frequency, severity, and duration of all psychiatric symptoms and did not limit its analysis to the symptoms listed in the rating schedule. A 100 percent rating is not warranted. The evidence does not show total occupational and social impairment. The Veteran has remained married, has maintained a relationship with his adult daughter, and worked part time during much of the appeal period. Treatment providers have consistently found the Veteran to be oriented, with logical thought processes and without persistent delusions or hallucinations. The Veteran has not been found to present a persistent danger of hurting himself or others.",
+  "score_before": 99,
+  "score_after": 93,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran contends that his service-connected posttraumatic stress disorder (PTSD) is more severe than the currently assigned 50 percent rating reflects. He reports frequent nightmares, difficulty sleeping, irritability, hypervigilance, and a tendency to isolate himself from family and former friends. After reviewing the evidence of record, the Board finds that a 70 percent rating, but no higher, is warranted for the entire period on appeal. The Veteran was afforded a VA examination in March "
+   },
+   {
+    "op": "removed",
+    "text": "2021. The "
+   },
+   {
+    "op": "added",
+    "text": "2021, in which the "
+   },
+   {
+    "op": "same",
+    "text": "examiner noted depressed mood, anxiety, chronic sleep impairment, mild memory loss, and difficulty in establishing and maintaining effective work and social relationships. Subsequent VA treatment "
+   },
+   {
+    "op": "removed",
+    "text": "records, however, "
+   },
+   {
+    "op": "added",
+    "text": "records "
+   },
+   {
+    "op": "same",
+    "text": "document passive suicidal ideation, near-continuous depression "
+   },
+   {
+    "op": "removed",
+    "text": "affecting "
+   },
+   {
+    "op": "added",
+    "text": "that affects "
+   },
+   {
+    "op": "same",
+    "text": "his ability to function independently, and impaired impulse "
+   },
+   {
+    "op": "removed",
+    "text": "control, including "
+   },
+   {
+    "op": "added",
+    "text": "control that includes "
+   },
+   {
+    "op": "same",
+    "text": "verbal outbursts directed at coworkers. In a lay statement, the Veteran's spouse described episodes in which he neglected his hygiene for several days and checked the locks repeatedly throughout the night. The Board finds these accounts competent and credible, as they concern observable behavior and are consistent with the clinical findings. Resolving reasonable doubt in the Veteran's favor, the Board concludes that the "
+   },
+   {
+    "op": "removed",
+    "text": "overall "
+   },
+   {
+    "op": "same",
+    "text": "disability picture more nearly approximates occupational and social impairment with deficiencies in most areas. In "
+   },
+   {
+    "op": "removed",
+    "text": "reaching "
+   },
+   {
+    "op": "added",
+    "text": "making "
+   },
+   {
+    "op": "same",
+    "text": "this determination, the Board "
+   },
+   {
+    "op": "removed",
+    "text": "has "
+   },
+   {
+    "op": "same",
+    "text": "considered the frequency, severity, and duration of all psychiatric "
+   },
+   {
+    "op": "removed",
+    "text": "symptoms, and has not limited "
+   },
+   {
+    "op": "added",
+    "text": "symptoms and did not limit "
+   },
+   {
+    "op": "same",
+    "text": "its analysis to "
+   },
+   {
+    "op": "removed",
+    "text": "those "
+   },
+   {
+    "op": "added",
+    "text": "the symptoms "
+   },
+   {
+    "op": "same",
+    "text": "listed in the rating schedule. A 100 percent rating is not warranted. The evidence does not show total occupational and social impairment. The Veteran has remained married, "
+   },
+   {
+    "op": "removed",
+    "text": "maintains "
+   },
+   {
+    "op": "added",
+    "text": "has maintained "
+   },
+   {
+    "op": "same",
+    "text": "a relationship with his adult daughter, and worked part time during much of the appeal period. Treatment providers have consistently found "
+   },
+   {
+    "op": "removed",
+    "text": "him "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran to be "
+   },
+   {
+    "op": "same",
+    "text": "oriented, with logical thought processes and "
+   },
+   {
+    "op": "removed",
+    "text": "no "
+   },
+   {
+    "op": "added",
+    "text": "without "
+   },
+   {
+    "op": "same",
+    "text": "persistent delusions or hallucinations. "
+   },
+   {
+    "op": "removed",
+    "text": "He "
+   },
+   {
+    "op": "added",
+    "text": "The Veteran "
+   },
+   {
+    "op": "same",
+    "text": "has not been found to present a persistent danger of hurting himself or others."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-002",
+  "level": "long",
+  "seconds": 16.8,
+  "numbers_ok": true,
+  "output": "The Board has reviewed the Veteran's statements and the evidence of record, which includes his service treatment records, post-service private and VA medical records, and the statements submitted in support of his claim. The Veteran contends that he developed Harada's disease during active duty service and that his current vision loss, which has been diagnosed as blindness in the left eye, is a residual of Harada's disease. He asserts that symptoms such as headaches, photophobia, and blurred vision first appeared during his period of service and have persisted since discharge. Harada's disease is a bilateral granulomatous panuveitis associated with inflammation of the meninges, and the medical evidence of record establishes a current diagnosis of Harada's disease. The service treatment records do not document any complaint, finding, or diagnosis referable to uveitis, meningitis, or any related ocular or neurological condition. The separation examination was negative for abnormal eye findings, and the Veteran denied eye trouble on his report of medical history at separation. The first documented evidence of the condition appears in private treatment records dated several years after discharge. Neither the treating physicians nor the VA examiner who reviewed the claims file were able to link the disease to service. The VA examiner opined that the disorder is an autoimmune process of unknown etiology and that it is less likely than not that it was incurred in or caused by service, stating that there was no documented onset in service and no continuity of symptomatology. The Board finds the VA opinion probative because the VA opinion was based on a review of the complete claims file, an accurate summary of the medical history, and a clear rationale. The Veteran's lay statements regarding in-service headaches and vision changes are competent and credible in describing what the Veteran observed, but the Veteran has not shown possession of the medical training necessary to attribute an autoimmune disease to service, and the Veteran's statements on that question are outweighed by the medical evidence. The preponderance of the evidence is against the claim, and service connection for Harada's disease and the resulting blindness is denied.",
+  "score_before": 25,
+  "score_after": 10,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "carefully "
+   },
+   {
+    "op": "same",
+    "text": "reviewed the Veteran's "
+   },
+   {
+    "op": "removed",
+    "text": "contentions "
+   },
+   {
+    "op": "added",
+    "text": "statements "
+   },
+   {
+    "op": "same",
+    "text": "and the evidence of record, "
+   },
+   {
+    "op": "removed",
+    "text": "including "
+   },
+   {
+    "op": "added",
+    "text": "which includes "
+   },
+   {
+    "op": "same",
+    "text": "his service treatment records, post-service private and VA medical records, and the statements submitted in support of his claim. The Veteran contends that he developed Harada's disease "
+   },
+   {
+    "op": "removed",
+    "text": "while serving on active duty "
+   },
+   {
+    "op": "added",
+    "text": "during active duty service "
+   },
+   {
+    "op": "same",
+    "text": "and that his current vision loss, which has been diagnosed as blindness in the left eye, is a residual of "
+   },
+   {
+    "op": "removed",
+    "text": "that "
+   },
+   {
+    "op": "added",
+    "text": "Harada's "
+   },
+   {
+    "op": "same",
+    "text": "disease. He asserts that symptoms "
+   },
+   {
+    "op": "removed",
+    "text": "including "
+   },
+   {
+    "op": "added",
+    "text": "such as "
+   },
+   {
+    "op": "same",
+    "text": "headaches, photophobia, and blurred vision first appeared during his period of service and have persisted since discharge. Harada's disease is a bilateral granulomatous panuveitis associated with inflammation of the meninges, and the medical evidence of record establishes a current "
+   },
+   {
+    "op": "removed",
+    "text": "diagnosis. However, the "
+   },
+   {
+    "op": "added",
+    "text": "diagnosis of Harada's disease. The "
+   },
+   {
+    "op": "same",
+    "text": "service treatment records do not document any complaint, finding, or diagnosis referable to uveitis, meningitis, or any related ocular or neurological condition. The separation examination was negative for abnormal eye findings, and the Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "himself "
+   },
+   {
+    "op": "same",
+    "text": "denied eye trouble on his report of medical history at separation. The first documented evidence of the condition appears in private treatment records dated several years after discharge. Neither the treating physicians nor the VA examiner who reviewed the claims file were able to link the disease to service. The VA examiner opined that the disorder is an autoimmune process of unknown etiology and that it is less likely than not that it was incurred in or caused by service, "
+   },
+   {
+    "op": "removed",
+    "text": "reasoning "
+   },
+   {
+    "op": "added",
+    "text": "stating "
+   },
+   {
+    "op": "same",
+    "text": "that there was no documented onset in service and no continuity of symptomatology. The Board finds the VA opinion probative because "
+   },
+   {
+    "op": "removed",
+    "text": "it "
+   },
+   {
+    "op": "added",
+    "text": "the VA opinion "
+   },
+   {
+    "op": "same",
+    "text": "was based on a review of the complete claims file, an accurate summary of the medical history, and a clear rationale. The Veteran's lay statements regarding in-service headaches and vision changes are competent and credible "
+   },
+   {
+    "op": "removed",
+    "text": "as to what he observed, but he "
+   },
+   {
+    "op": "added",
+    "text": "in describing what the Veteran observed, but the Veteran "
+   },
+   {
+    "op": "same",
+    "text": "has not shown "
+   },
+   {
+    "op": "removed",
+    "text": "that he possesses "
+   },
+   {
+    "op": "added",
+    "text": "possession of "
+   },
+   {
+    "op": "same",
+    "text": "the medical training "
+   },
+   {
+    "op": "removed",
+    "text": "needed "
+   },
+   {
+    "op": "added",
+    "text": "necessary "
+   },
+   {
+    "op": "same",
+    "text": "to attribute an autoimmune disease to service, and "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's "
+   },
+   {
+    "op": "same",
+    "text": "statements on that question are outweighed by the medical evidence. The preponderance of the evidence is against the claim, and service connection for Harada's disease and the resulting blindness is denied."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-003",
+  "level": "long",
+  "seconds": 15.5,
+  "numbers_ok": true,
+  "output": "The Veteran served on active duty in the Army from June 1988 to September 1992 with a military occupational specialty of motor transport operator. The Veteran reports that his current low back disability began during this period with repeated lifting of heavy equipment and riding in vehicles over rough terrain. Service treatment records document that in April 1990 the Veteran sought care for low back pain after unloading cargo, at which time the assessment was lumbar strain and a limited duty profile was assigned for two weeks. Another complaint of back pain is recorded in January 1991. The separation examination documented a normal clinical evaluation of the spine, but the Veteran reported a history of recurrent back pain on the medical history form completed at that time. After separation from service, the record contains minimal evidence of back treatment until 2001, at which time private medical records document complaints of pain radiating into the left leg. Imaging studies performed in 2006 identified degenerative disc disease at the L4-L5 and L5-S1 levels. Subsequent VA treatment records document persistent pain, use of physical therapy, administration of epidural injections, and progressive limitation of spinal motion. In August 2019, the Veteran was examined by VA. The examiner concluded that the current disability was less likely than not related to service, and explained that the lumbar strain experienced during service was acute in nature and resolved without residual impairment. The Board finds this opinion inadequate because it did not address the Veteran's reports of continuing symptoms after separation or the history the Veteran provided at discharge. A private orthopedist, in February 2021, concluded that the disability was at least as likely as not the result of cumulative in-service trauma, which was based on a review of the claims file and supported by a clear rationale. The Board finds that the evidence is at least in approximate balance, and service connection for degenerative disc disease of the lumbar spine is warranted.",
+  "score_before": 4,
+  "score_after": 5,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran served on active duty in the Army from June 1988 to September "
+   },
+   {
+    "op": "removed",
+    "text": "1992, "
+   },
+   {
+    "op": "added",
+    "text": "1992 "
+   },
+   {
+    "op": "same",
+    "text": "with a military occupational specialty of motor transport operator. "
+   },
+   {
+    "op": "removed",
+    "text": "He asserts "
+   },
+   {
+    "op": "added",
+    "text": "The Veteran reports "
+   },
+   {
+    "op": "same",
+    "text": "that his current low back disability began during this period "
+   },
+   {
+    "op": "removed",
+    "text": "as a result of repeatedly lifting "
+   },
+   {
+    "op": "added",
+    "text": "with repeated lifting of "
+   },
+   {
+    "op": "same",
+    "text": "heavy equipment and riding in vehicles over rough terrain. "
+   },
+   {
+    "op": "removed",
+    "text": "His service treatment records show that he sought care "
+   },
+   {
+    "op": "added",
+    "text": "Service treatment records document that "
+   },
+   {
+    "op": "same",
+    "text": "in April 1990 "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran sought care "
+   },
+   {
+    "op": "same",
+    "text": "for low back pain after unloading "
+   },
+   {
+    "op": "removed",
+    "text": "cargo. The assessment was a lumbar strain, and he was placed on "
+   },
+   {
+    "op": "added",
+    "text": "cargo, at which time the assessment was lumbar strain and "
+   },
+   {
+    "op": "same",
+    "text": "a limited duty profile "
+   },
+   {
+    "op": "added",
+    "text": "was assigned "
+   },
+   {
+    "op": "same",
+    "text": "for two weeks. "
+   },
+   {
+    "op": "removed",
+    "text": "A further "
+   },
+   {
+    "op": "added",
+    "text": "Another "
+   },
+   {
+    "op": "same",
+    "text": "complaint of back pain "
+   },
+   {
+    "op": "removed",
+    "text": "was "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "recorded in January 1991. "
+   },
+   {
+    "op": "removed",
+    "text": "His separation examination reflected "
+   },
+   {
+    "op": "added",
+    "text": "The separation examination documented "
+   },
+   {
+    "op": "same",
+    "text": "a normal clinical evaluation of the spine, "
+   },
+   {
+    "op": "removed",
+    "text": "although he "
+   },
+   {
+    "op": "added",
+    "text": "but the Veteran "
+   },
+   {
+    "op": "same",
+    "text": "reported a history of recurrent back pain on the "
+   },
+   {
+    "op": "removed",
+    "text": "accompanying medical history form. Following "
+   },
+   {
+    "op": "added",
+    "text": "medical history form completed at that time. After separation from "
+   },
+   {
+    "op": "same",
+    "text": "service, the record contains "
+   },
+   {
+    "op": "removed",
+    "text": "little evidence of "
+   },
+   {
+    "op": "added",
+    "text": "minimal evidence of back "
+   },
+   {
+    "op": "same",
+    "text": "treatment until 2001, "
+   },
+   {
+    "op": "removed",
+    "text": "when private records show "
+   },
+   {
+    "op": "added",
+    "text": "at which time private medical records document "
+   },
+   {
+    "op": "same",
+    "text": "complaints of pain radiating into the left leg. Imaging "
+   },
+   {
+    "op": "removed",
+    "text": "in 2006 revealed "
+   },
+   {
+    "op": "added",
+    "text": "studies performed in 2006 identified "
+   },
+   {
+    "op": "same",
+    "text": "degenerative disc disease at "
+   },
+   {
+    "op": "removed",
+    "text": "L4-L5 and L5-S1. "
+   },
+   {
+    "op": "added",
+    "text": "the L4-L5 and L5-S1 levels. Subsequent "
+   },
+   {
+    "op": "same",
+    "text": "VA treatment records "
+   },
+   {
+    "op": "removed",
+    "text": "thereafter reflect ongoing pain, physical therapy, and epidural injections, with "
+   },
+   {
+    "op": "added",
+    "text": "document persistent pain, use of physical therapy, administration of epidural injections, and "
+   },
+   {
+    "op": "same",
+    "text": "progressive limitation of "
+   },
+   {
+    "op": "removed",
+    "text": "motion. The Veteran underwent a VA examination in August 2019. The examiner opined "
+   },
+   {
+    "op": "added",
+    "text": "spinal motion. In August 2019, the Veteran was examined by VA. The examiner concluded "
+   },
+   {
+    "op": "same",
+    "text": "that the current disability was less likely than not related to service, "
+   },
+   {
+    "op": "removed",
+    "text": "reasoning that the in-service strain was acute "
+   },
+   {
+    "op": "added",
+    "text": "and explained that the lumbar strain experienced during service was acute in nature "
+   },
+   {
+    "op": "same",
+    "text": "and resolved without "
+   },
+   {
+    "op": "removed",
+    "text": "residuals. "
+   },
+   {
+    "op": "added",
+    "text": "residual impairment. "
+   },
+   {
+    "op": "same",
+    "text": "The Board finds this opinion inadequate because it did not address the Veteran's reports of continuing symptoms after separation or the history "
+   },
+   {
+    "op": "removed",
+    "text": "he "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran "
+   },
+   {
+    "op": "same",
+    "text": "provided at discharge. "
+   },
+   {
+    "op": "removed",
+    "text": "By contrast, a private orthopedist concluded in February 2021 "
+   },
+   {
+    "op": "added",
+    "text": "A private orthopedist, in February 2021, concluded "
+   },
+   {
+    "op": "same",
+    "text": "that the disability was at least as likely as not the result of cumulative in-service "
+   },
+   {
+    "op": "removed",
+    "text": "trauma. That opinion "
+   },
+   {
+    "op": "added",
+    "text": "trauma, which "
+   },
+   {
+    "op": "same",
+    "text": "was based on a review of the claims file and "
+   },
+   {
+    "op": "removed",
+    "text": "was "
+   },
+   {
+    "op": "same",
+    "text": "supported by a clear rationale. "
+   },
+   {
+    "op": "removed",
+    "text": "Accordingly, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Board finds that the evidence is at least in approximate balance, and service connection for degenerative disc disease of the lumbar spine is warranted."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-004",
+  "level": "long",
+  "seconds": 20.7,
+  "numbers_ok": true,
+  "output": "The Board has reviewed the Veteran's claims for service connection for depression and anxiety with attention to the evidence regarding a relationship between those conditions and military service. The service treatment records document one evaluation for insomnia in the second year of service, while the separation examination does not indicate any psychiatric abnormality. The Veteran reports that symptoms of low mood and difficulty sleeping began following a deployment, and he is competent to describe those symptoms. VA treatment records after service document diagnoses of major depressive disorder and generalized anxiety disorder with onset approximately eight years after discharge. The treating psychiatrist documented the Veteran's reports of stressful events during service; however, the clinician did not indicate that the diagnoses were related to those events. A VA examination was subsequently performed in which the examiner reviewed the claims file, interviewed the Veteran, and completed a standard mental status assessment. The examiner diagnosed unspecified anxiety disorder and stated that the symptoms are less likely than not related to service, citing that there were no documented psychiatric complaints in service and that there was an interval after service with no psychiatric treatment. The Board finds the examination report adequate for adjudication purposes. The examiner's opinion is supported by a rationale that addresses the Veteran's reported history and the clinical documentation that is relevant. A separate private opinion from the Veteran's counselor connects the anxiety to service, but this opinion is based mainly on the Veteran's own account and does not address the treatment gap or the findings from the separation examination, so the Board assigns it little probative weight. The Board notes that the Veteran sincerely believes his conditions are related to service, but as the issue of medical causation requires specialized expertise, the Board finds that the competent medical evidence does not establish a nexus. On this basis, the preponderance of the evidence is against the claims, so the claims are denied.",
+  "score_before": 99,
+  "score_after": 77,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "considered "
+   },
+   {
+    "op": "added",
+    "text": "reviewed "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's claims for service connection for depression and anxiety "
+   },
+   {
+    "op": "removed",
+    "text": "and the evidence bearing on whether those conditions are related to "
+   },
+   {
+    "op": "added",
+    "text": "with attention to the evidence regarding a relationship between those conditions and "
+   },
+   {
+    "op": "same",
+    "text": "military service. The service treatment records "
+   },
+   {
+    "op": "removed",
+    "text": "reflect a single "
+   },
+   {
+    "op": "added",
+    "text": "document one "
+   },
+   {
+    "op": "same",
+    "text": "evaluation for insomnia "
+   },
+   {
+    "op": "removed",
+    "text": "during "
+   },
+   {
+    "op": "added",
+    "text": "in "
+   },
+   {
+    "op": "same",
+    "text": "the second year of service, "
+   },
+   {
+    "op": "removed",
+    "text": "and "
+   },
+   {
+    "op": "added",
+    "text": "while "
+   },
+   {
+    "op": "same",
+    "text": "the separation examination does not "
+   },
+   {
+    "op": "removed",
+    "text": "note "
+   },
+   {
+    "op": "added",
+    "text": "indicate "
+   },
+   {
+    "op": "same",
+    "text": "any psychiatric abnormality. The Veteran reports that "
+   },
+   {
+    "op": "removed",
+    "text": "he began to experience "
+   },
+   {
+    "op": "added",
+    "text": "symptoms of "
+   },
+   {
+    "op": "same",
+    "text": "low mood and difficulty sleeping "
+   },
+   {
+    "op": "removed",
+    "text": "after "
+   },
+   {
+    "op": "added",
+    "text": "began following "
+   },
+   {
+    "op": "same",
+    "text": "a deployment, and he is competent to describe those symptoms. "
+   },
+   {
+    "op": "removed",
+    "text": "Post-service "
+   },
+   {
+    "op": "same",
+    "text": "VA treatment records "
+   },
+   {
+    "op": "removed",
+    "text": "show "
+   },
+   {
+    "op": "added",
+    "text": "after service document "
+   },
+   {
+    "op": "same",
+    "text": "diagnoses of major depressive disorder and generalized anxiety disorder "
+   },
+   {
+    "op": "removed",
+    "text": "beginning "
+   },
+   {
+    "op": "added",
+    "text": "with onset "
+   },
+   {
+    "op": "same",
+    "text": "approximately eight years after discharge. The treating psychiatrist "
+   },
+   {
+    "op": "removed",
+    "text": "noted "
+   },
+   {
+    "op": "added",
+    "text": "documented "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's reports of stressful events during "
+   },
+   {
+    "op": "removed",
+    "text": "service, but "
+   },
+   {
+    "op": "added",
+    "text": "service; however, "
+   },
+   {
+    "op": "same",
+    "text": "the clinician did not "
+   },
+   {
+    "op": "removed",
+    "text": "state "
+   },
+   {
+    "op": "added",
+    "text": "indicate "
+   },
+   {
+    "op": "same",
+    "text": "that the diagnoses were related to those events. A VA examination was "
+   },
+   {
+    "op": "removed",
+    "text": "then conducted. The "
+   },
+   {
+    "op": "added",
+    "text": "subsequently performed in which the "
+   },
+   {
+    "op": "same",
+    "text": "examiner reviewed the claims file, interviewed the Veteran, and "
+   },
+   {
+    "op": "removed",
+    "text": "administered "
+   },
+   {
+    "op": "added",
+    "text": "completed "
+   },
+   {
+    "op": "same",
+    "text": "a standard mental status assessment. The examiner diagnosed unspecified anxiety disorder and "
+   },
+   {
+    "op": "removed",
+    "text": "concluded "
+   },
+   {
+    "op": "added",
+    "text": "stated "
+   },
+   {
+    "op": "same",
+    "text": "that the symptoms are less likely than not related to service, citing "
+   },
+   {
+    "op": "removed",
+    "text": "the absence of "
+   },
+   {
+    "op": "added",
+    "text": "that there were no "
+   },
+   {
+    "op": "same",
+    "text": "documented psychiatric complaints in service and "
+   },
+   {
+    "op": "removed",
+    "text": "the intervening period without "
+   },
+   {
+    "op": "added",
+    "text": "that there was an interval after service with no psychiatric "
+   },
+   {
+    "op": "same",
+    "text": "treatment. The Board finds the examination report adequate for "
+   },
+   {
+    "op": "removed",
+    "text": "adjudication. "
+   },
+   {
+    "op": "added",
+    "text": "adjudication purposes. "
+   },
+   {
+    "op": "same",
+    "text": "The examiner's opinion is supported by a "
+   },
+   {
+    "op": "removed",
+    "text": "clear "
+   },
+   {
+    "op": "same",
+    "text": "rationale that addresses the Veteran's reported history and the "
+   },
+   {
+    "op": "removed",
+    "text": "relevant clinical record. "
+   },
+   {
+    "op": "added",
+    "text": "clinical documentation that is relevant. "
+   },
+   {
+    "op": "same",
+    "text": "A separate private opinion "
+   },
+   {
+    "op": "removed",
+    "text": "submitted by "
+   },
+   {
+    "op": "added",
+    "text": "from "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's counselor "
+   },
+   {
+    "op": "removed",
+    "text": "relates "
+   },
+   {
+    "op": "added",
+    "text": "connects "
+   },
+   {
+    "op": "same",
+    "text": "the anxiety to service, but "
+   },
+   {
+    "op": "removed",
+    "text": "that opinion rests principally "
+   },
+   {
+    "op": "added",
+    "text": "this opinion is based mainly "
+   },
+   {
+    "op": "same",
+    "text": "on the Veteran's "
+   },
+   {
+    "op": "removed",
+    "text": "self-report "
+   },
+   {
+    "op": "added",
+    "text": "own account "
+   },
+   {
+    "op": "same",
+    "text": "and does not "
+   },
+   {
+    "op": "removed",
+    "text": "discuss "
+   },
+   {
+    "op": "added",
+    "text": "address "
+   },
+   {
+    "op": "same",
+    "text": "the treatment gap or the "
+   },
+   {
+    "op": "removed",
+    "text": "separation examination. The Board therefore "
+   },
+   {
+    "op": "added",
+    "text": "findings from the separation examination, so the Board "
+   },
+   {
+    "op": "same",
+    "text": "assigns it little probative weight. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "acknowledges "
+   },
+   {
+    "op": "added",
+    "text": "notes "
+   },
+   {
+    "op": "same",
+    "text": "that the Veteran sincerely believes his conditions are "
+   },
+   {
+    "op": "removed",
+    "text": "connected to service. However, the question "
+   },
+   {
+    "op": "added",
+    "text": "related to service, but as the issue "
+   },
+   {
+    "op": "same",
+    "text": "of medical causation requires specialized "
+   },
+   {
+    "op": "removed",
+    "text": "knowledge, and the weight of "
+   },
+   {
+    "op": "added",
+    "text": "expertise, the Board finds that "
+   },
+   {
+    "op": "same",
+    "text": "the competent medical evidence does not establish a nexus. "
+   },
+   {
+    "op": "removed",
+    "text": "Accordingly, "
+   },
+   {
+    "op": "added",
+    "text": "On this basis, "
+   },
+   {
+    "op": "same",
+    "text": "the preponderance of the evidence is against the claims, "
+   },
+   {
+    "op": "removed",
+    "text": "and they "
+   },
+   {
+    "op": "added",
+    "text": "so the claims "
+   },
+   {
+    "op": "same",
+    "text": "are denied."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-005",
+  "level": "long",
+  "seconds": 15.5,
+  "numbers_ok": true,
+  "output": "The Veteran is requesting increased ratings for residuals of injuries sustained in a vehicle accident during active service, specifically for a right knee disability currently rated as 10 percent disabling and a right shoulder disability currently rated as 10 percent disabling. Disability ratings are determined by applying the criteria in the VA Schedule for Rating Disabilities, which is based on average impairment of earning capacity. When there is a question as to which of two evaluations should be assigned, the higher rating is assigned if the disability picture more nearly approximates the criteria required for that rating. In the May 2020 VA examination regarding the right knee, the Veteran demonstrated flexion to 110 degrees and full extension, with pain present on motion. The Veteran reported experiencing flare-ups two to three times per month in which he had difficulty climbing stairs. The examiner did not identify instability, subluxation, or meniscal impairment, and joint stability testing was normal. When considering functional loss due to pain, weakness, and fatigability, the evidence does not demonstrate limitation of flexion to 30 degrees or limitation of extension to 15 degrees. A rating greater than 10 percent is not warranted. With respect to the right shoulder, which is the Veteran's dominant extremity, the evidence supports a higher evaluation. At the May 2020 examination, abduction of the right shoulder was limited to 120 degrees. VA treatment records from late 2021 reflect that he could raise his arm only to shoulder level, and he testified that he can no longer reach overhead or lift objects from a high shelf. His testimony is consistent with the clinical findings and is found to be credible. The Board concludes that a 20 percent rating is warranted from the date on which the worsening was factually ascertainable. A rating higher than 20 percent is not appropriate, as motion has not been limited to midway between the side and shoulder level or less, and there is no evidence of ankylosis or impairment of the humerus.",
+  "score_before": 1,
+  "score_after": 1,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "seeks "
+   },
+   {
+    "op": "added",
+    "text": "is requesting "
+   },
+   {
+    "op": "same",
+    "text": "increased ratings for residuals of injuries "
+   },
+   {
+    "op": "removed",
+    "text": "he "
+   },
+   {
+    "op": "same",
+    "text": "sustained in a vehicle accident during active service, specifically "
+   },
+   {
+    "op": "added",
+    "text": "for "
+   },
+   {
+    "op": "same",
+    "text": "a right knee disability currently rated as 10 percent disabling and a right shoulder disability "
+   },
+   {
+    "op": "removed",
+    "text": "also "
+   },
+   {
+    "op": "added",
+    "text": "currently "
+   },
+   {
+    "op": "same",
+    "text": "rated as 10 percent disabling. Disability ratings are determined by applying the criteria "
+   },
+   {
+    "op": "removed",
+    "text": "set forth "
+   },
+   {
+    "op": "same",
+    "text": "in the VA Schedule for Rating Disabilities, which is based on "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "average impairment of earning capacity. "
+   },
+   {
+    "op": "removed",
+    "text": "Where "
+   },
+   {
+    "op": "added",
+    "text": "When "
+   },
+   {
+    "op": "same",
+    "text": "there is a question as to which of two evaluations should "
+   },
+   {
+    "op": "removed",
+    "text": "apply, "
+   },
+   {
+    "op": "added",
+    "text": "be assigned, "
+   },
+   {
+    "op": "same",
+    "text": "the higher rating "
+   },
+   {
+    "op": "removed",
+    "text": "will be "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "assigned if the disability picture more nearly approximates the criteria "
+   },
+   {
+    "op": "added",
+    "text": "required "
+   },
+   {
+    "op": "same",
+    "text": "for that rating. "
+   },
+   {
+    "op": "removed",
+    "text": "With respect to the right knee, "
+   },
+   {
+    "op": "added",
+    "text": "In "
+   },
+   {
+    "op": "same",
+    "text": "the May 2020 VA examination "
+   },
+   {
+    "op": "removed",
+    "text": "showed "
+   },
+   {
+    "op": "added",
+    "text": "regarding the right knee, the Veteran demonstrated "
+   },
+   {
+    "op": "same",
+    "text": "flexion to 110 degrees and full extension, with pain "
+   },
+   {
+    "op": "added",
+    "text": "present "
+   },
+   {
+    "op": "same",
+    "text": "on motion. The Veteran reported "
+   },
+   {
+    "op": "added",
+    "text": "experiencing "
+   },
+   {
+    "op": "same",
+    "text": "flare-ups two to three times per "
+   },
+   {
+    "op": "removed",
+    "text": "month, during "
+   },
+   {
+    "op": "added",
+    "text": "month in "
+   },
+   {
+    "op": "same",
+    "text": "which he had difficulty climbing stairs. The examiner did not "
+   },
+   {
+    "op": "removed",
+    "text": "find "
+   },
+   {
+    "op": "added",
+    "text": "identify "
+   },
+   {
+    "op": "same",
+    "text": "instability, subluxation, or meniscal impairment, and joint stability testing was normal. "
+   },
+   {
+    "op": "removed",
+    "text": "Even "
+   },
+   {
+    "op": "added",
+    "text": "When "
+   },
+   {
+    "op": "same",
+    "text": "considering functional loss due to pain, weakness, and fatigability, the evidence does not "
+   },
+   {
+    "op": "removed",
+    "text": "show "
+   },
+   {
+    "op": "added",
+    "text": "demonstrate "
+   },
+   {
+    "op": "same",
+    "text": "limitation of flexion to 30 degrees or limitation of extension to 15 degrees. A rating "
+   },
+   {
+    "op": "removed",
+    "text": "in excess of "
+   },
+   {
+    "op": "added",
+    "text": "greater than "
+   },
+   {
+    "op": "same",
+    "text": "10 percent is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore not warranted. Regarding "
+   },
+   {
+    "op": "added",
+    "text": "not warranted. With respect to "
+   },
+   {
+    "op": "same",
+    "text": "the right shoulder, which is the Veteran's dominant extremity, the evidence supports a higher evaluation. At the May 2020 examination, abduction "
+   },
+   {
+    "op": "added",
+    "text": "of the right shoulder "
+   },
+   {
+    "op": "same",
+    "text": "was limited to 120 degrees. "
+   },
+   {
+    "op": "removed",
+    "text": "However, "
+   },
+   {
+    "op": "same",
+    "text": "VA treatment records from late 2021 reflect that he could raise his arm only to shoulder level, and he testified that he can no longer reach overhead or lift objects from a high shelf. His testimony is consistent with the clinical findings and is found to be credible. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "concludes that a 20 percent rating is warranted from the date on which the worsening was factually ascertainable. A rating higher than 20 percent is not appropriate, as motion has not been limited to midway between the side and shoulder level or less, and there is no evidence of ankylosis or impairment of the humerus."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-006",
+  "level": "long",
+  "seconds": 9.3,
+  "numbers_ok": true,
+  "output": "The Veteran seeks service connection for a right foot condition and a back condition, which the Veteran attributes to injuries sustained during active duty, including repeated marching and a fall from a truck in basic training. The Board has reviewed the service treatment records, post-service VA treatment records, private treatment records, and lay statements of record, including the Veteran's detailed descriptions of the in-service events and symptoms since discharge. The service treatment records document one visit for treatment of an ankle sprain and one complaint of low back pain, which was treated with muscle relaxants and rest. The separation examination documents a normal musculoskeletal evaluation of the feet and spine, and the Veteran did not report foot or back problems on the report of medical history at separation. The Board accepts that the Veteran was exposed to the in-service events he reports, and finds that his account of the fall is consistent with the contemporaneous treatment record. Post-service medical records first document complaints of right foot pain and lumbar pain approximately ten years after separation from service. Imaging studies subsequently confirmed degenerative changes in the lumbar spine and the presence of a right midfoot deformity. A VA examiner reviewed the claims file and performed an examination of the Veteran. The examiner opined that the right foot condition is less likely than not related to service, citing the normal separation examination and the lengthy period without treatment. Regarding the lumbar spine, the examiner concluded that the degenerative changes are most consistent with age and occupational demands, and that it is less likely than not that these changes are related to the single in-service episode of back pain. The Board finds that the VA opinions are adequate and probative as they are based on a complete review of the record and contain a reasoned explanation. The Veteran's lay statements regarding pain are competent; however, the question of whether a degenerative or structural condition developed because of a remote injury is a medical determination that requires medical expertise that the Veteran does not possess. The preponderance of the evidence is against the claims, and service connection for a right foot condition and a back condition is denied.",
+  "score_before": 73,
+  "score_after": 54,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran seeks service connection for a right foot condition and a back condition, "
+   },
+   {
+    "op": "removed",
+    "text": "both of which he "
+   },
+   {
+    "op": "added",
+    "text": "which the Veteran "
+   },
+   {
+    "op": "same",
+    "text": "attributes to injuries sustained during active duty, including repeated marching and a fall from a truck "
+   },
+   {
+    "op": "removed",
+    "text": "during "
+   },
+   {
+    "op": "added",
+    "text": "in "
+   },
+   {
+    "op": "same",
+    "text": "basic training. The Board has reviewed the service treatment records, "
+   },
+   {
+    "op": "removed",
+    "text": "the post-service VA and "
+   },
+   {
+    "op": "added",
+    "text": "post-service VA treatment records, "
+   },
+   {
+    "op": "same",
+    "text": "private treatment records, and "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "lay statements of record, including the Veteran's "
+   },
+   {
+    "op": "removed",
+    "text": "own detailed description "
+   },
+   {
+    "op": "added",
+    "text": "detailed descriptions "
+   },
+   {
+    "op": "same",
+    "text": "of the in-service events and "
+   },
+   {
+    "op": "removed",
+    "text": "of his "
+   },
+   {
+    "op": "same",
+    "text": "symptoms since discharge. The service treatment records document one "
+   },
+   {
+    "op": "removed",
+    "text": "treatment visit for "
+   },
+   {
+    "op": "added",
+    "text": "visit for treatment of "
+   },
+   {
+    "op": "same",
+    "text": "an ankle sprain and "
+   },
+   {
+    "op": "removed",
+    "text": "a single "
+   },
+   {
+    "op": "added",
+    "text": "one "
+   },
+   {
+    "op": "same",
+    "text": "complaint of low back "
+   },
+   {
+    "op": "removed",
+    "text": "pain "
+   },
+   {
+    "op": "added",
+    "text": "pain, which was "
+   },
+   {
+    "op": "same",
+    "text": "treated with muscle relaxants and rest. The separation examination "
+   },
+   {
+    "op": "removed",
+    "text": "notes "
+   },
+   {
+    "op": "added",
+    "text": "documents "
+   },
+   {
+    "op": "same",
+    "text": "a normal musculoskeletal evaluation of the feet and spine, and the Veteran did not report "
+   },
+   {
+    "op": "removed",
+    "text": "any "
+   },
+   {
+    "op": "same",
+    "text": "foot or back problems on "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "report of medical history at separation. The Board accepts that the Veteran was exposed to the in-service events he "
+   },
+   {
+    "op": "removed",
+    "text": "describes, and it finds "
+   },
+   {
+    "op": "added",
+    "text": "reports, and finds that "
+   },
+   {
+    "op": "same",
+    "text": "his account of the fall "
+   },
+   {
+    "op": "removed",
+    "text": "to be "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "consistent with the "
+   },
+   {
+    "op": "added",
+    "text": "contemporaneous "
+   },
+   {
+    "op": "same",
+    "text": "treatment record. Post-service "
+   },
+   {
+    "op": "added",
+    "text": "medical "
+   },
+   {
+    "op": "same",
+    "text": "records first document complaints of right foot pain and lumbar pain approximately "
+   },
+   {
+    "op": "removed",
+    "text": "a decade after discharge. Imaging later "
+   },
+   {
+    "op": "added",
+    "text": "ten years after separation from service. Imaging studies subsequently "
+   },
+   {
+    "op": "same",
+    "text": "confirmed degenerative changes in the lumbar spine and "
+   },
+   {
+    "op": "added",
+    "text": "the presence of "
+   },
+   {
+    "op": "same",
+    "text": "a right midfoot deformity. A VA examiner reviewed the claims file and "
+   },
+   {
+    "op": "removed",
+    "text": "examined "
+   },
+   {
+    "op": "added",
+    "text": "performed an examination of "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran. The examiner opined that the right foot condition is less likely than not related to service, "
+   },
+   {
+    "op": "removed",
+    "text": "noting "
+   },
+   {
+    "op": "added",
+    "text": "citing "
+   },
+   {
+    "op": "same",
+    "text": "the normal separation examination and the lengthy "
+   },
+   {
+    "op": "removed",
+    "text": "interval without treatment. As to the back, the examiner found "
+   },
+   {
+    "op": "added",
+    "text": "period without treatment. Regarding the lumbar spine, the examiner concluded "
+   },
+   {
+    "op": "same",
+    "text": "that the degenerative changes are most consistent with age and occupational demands, and that it is less likely than not that "
+   },
+   {
+    "op": "removed",
+    "text": "they "
+   },
+   {
+    "op": "added",
+    "text": "these changes "
+   },
+   {
+    "op": "same",
+    "text": "are related to the single in-service episode of back pain. The Board finds "
+   },
+   {
+    "op": "added",
+    "text": "that "
+   },
+   {
+    "op": "same",
+    "text": "the VA opinions "
+   },
+   {
+    "op": "removed",
+    "text": "adequate and probative. They "
+   },
+   {
+    "op": "added",
+    "text": "are adequate and probative as they "
+   },
+   {
+    "op": "same",
+    "text": "are based on a complete review of the record and "
+   },
+   {
+    "op": "removed",
+    "text": "include "
+   },
+   {
+    "op": "added",
+    "text": "contain "
+   },
+   {
+    "op": "same",
+    "text": "a reasoned explanation. The Veteran's lay statements "
+   },
+   {
+    "op": "removed",
+    "text": "about pain are competent, but "
+   },
+   {
+    "op": "added",
+    "text": "regarding pain are competent; however, "
+   },
+   {
+    "op": "same",
+    "text": "the question of whether a degenerative or structural condition developed "
+   },
+   {
+    "op": "removed",
+    "text": "from "
+   },
+   {
+    "op": "added",
+    "text": "because of "
+   },
+   {
+    "op": "same",
+    "text": "a remote injury "
+   },
+   {
+    "op": "added",
+    "text": "is a medical determination that "
+   },
+   {
+    "op": "same",
+    "text": "requires medical expertise that the Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "has not shown. "
+   },
+   {
+    "op": "added",
+    "text": "does not possess. "
+   },
+   {
+    "op": "same",
+    "text": "The preponderance of the evidence is against the claims, and service connection for a right foot condition and a back condition is denied."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-007",
+  "level": "long",
+  "seconds": 6.5,
+  "numbers_ok": true,
+  "output": "The Veteran asserts that his thyroid cancer, bilateral cataracts, and skin lesions resulted from exposure to ionizing radiation during active service. He states that he was stationed at Enewetak Atoll from 1977 to 1978 and participated in the cleanup of debris and soil that had been contaminated by earlier nuclear weapons testing. His service personnel records confirm this assignment. Service connection for a disability that is claimed to be due to radiation exposure may be established in several ways. Certain diseases are considered to be presumptively service connected if they manifest in a radiation-exposed veteran. Second, service connection may be established under the procedures for radiogenic diseases, which require a dose assessment and review by the Under Secretary for Benefits. Third, a veteran may prove that the disability was directly caused by exposure during service. The Board notes that the statutory list of radiation-risk activities now includes participation in the cleanup of Enewetak Atoll during the period in which the Veteran served there. Thyroid cancer is included among the diseases subject to the presumption. The record contains a pathology report confirming papillary carcinoma of the thyroid, diagnosed in 2009. The Veteran is a radiation-exposed veteran diagnosed with a listed disease, so service connection for thyroid cancer is warranted on a presumptive basis and further evidence of a nexus is not required. Cataracts and the claimed skin lesions are not among the presumptive diseases. Posterior subcapsular cataracts are considered radiogenic, as is skin cancer, but the medical evidence shows that the Veteran has age-related nuclear cataracts and benign seborrheic keratoses. Neither age-related nuclear cataracts nor benign seborrheic keratoses is a radiogenic disease, and the Veteran has not submitted competent scientific or medical evidence indicating that either condition was caused by radiation. A VA examiner in 2022 attributed the cataracts to aging and attributed the lesions to ordinary skin changes, and the VA examiner provided a reasoned explanation for both conclusions. The Veteran is competent to describe symptoms such as blurred vision and visible growths, but determining the cause of cataracts or the cause of lesions requires medical expertise that the Veteran has not been shown to possess. The preponderance of the evidence is against service connection for cataracts and against service connection for lesions, and the benefit of the doubt doctrine does not apply.",
+  "score_before": 20,
+  "score_after": 2,
+  "iterations": 0,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "contends "
+   },
+   {
+    "op": "added",
+    "text": "asserts "
+   },
+   {
+    "op": "same",
+    "text": "that his thyroid cancer, bilateral cataracts, and skin lesions "
+   },
+   {
+    "op": "removed",
+    "text": "are the result of "
+   },
+   {
+    "op": "added",
+    "text": "resulted from "
+   },
+   {
+    "op": "same",
+    "text": "exposure to ionizing radiation during active service. He "
+   },
+   {
+    "op": "removed",
+    "text": "reports "
+   },
+   {
+    "op": "added",
+    "text": "states "
+   },
+   {
+    "op": "same",
+    "text": "that he was stationed at Enewetak Atoll from 1977 to "
+   },
+   {
+    "op": "removed",
+    "text": "1978, where he "
+   },
+   {
+    "op": "added",
+    "text": "1978 and "
+   },
+   {
+    "op": "same",
+    "text": "participated in the cleanup of debris and soil "
+   },
+   {
+    "op": "removed",
+    "text": "contaminated by prior "
+   },
+   {
+    "op": "added",
+    "text": "that had been contaminated by earlier "
+   },
+   {
+    "op": "same",
+    "text": "nuclear weapons testing. His service personnel records confirm this assignment. Service connection for a disability "
+   },
+   {
+    "op": "added",
+    "text": "that is "
+   },
+   {
+    "op": "same",
+    "text": "claimed to be due to radiation exposure may be established in several ways. "
+   },
+   {
+    "op": "removed",
+    "text": "First, certain diseases are presumed to be service connected when "
+   },
+   {
+    "op": "added",
+    "text": "Certain diseases are considered to be presumptively service connected if "
+   },
+   {
+    "op": "same",
+    "text": "they manifest in a radiation-exposed veteran. Second, service connection may be established under the procedures for radiogenic diseases, which require a dose assessment and review by the Under Secretary for Benefits. Third, a veteran may prove that the disability was directly caused by exposure during service. The Board notes that the statutory list of radiation-risk activities now includes participation in the cleanup of Enewetak Atoll during the period in which the Veteran served there. Thyroid cancer is "
+   },
+   {
+    "op": "added",
+    "text": "included "
+   },
+   {
+    "op": "same",
+    "text": "among the diseases subject to the presumption. The record contains a pathology report confirming papillary carcinoma of the thyroid, diagnosed in 2009. "
+   },
+   {
+    "op": "removed",
+    "text": "As the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Veteran is a radiation-exposed veteran "
+   },
+   {
+    "op": "removed",
+    "text": "and has "
+   },
+   {
+    "op": "added",
+    "text": "diagnosed with "
+   },
+   {
+    "op": "same",
+    "text": "a listed disease, "
+   },
+   {
+    "op": "added",
+    "text": "so "
+   },
+   {
+    "op": "same",
+    "text": "service connection for thyroid cancer is warranted on a presumptive "
+   },
+   {
+    "op": "removed",
+    "text": "basis, and no "
+   },
+   {
+    "op": "added",
+    "text": "basis and "
+   },
+   {
+    "op": "same",
+    "text": "further evidence of a nexus is "
+   },
+   {
+    "op": "added",
+    "text": "not "
+   },
+   {
+    "op": "same",
+    "text": "required. Cataracts and the claimed skin lesions are not among the presumptive diseases. Posterior subcapsular cataracts are "
+   },
+   {
+    "op": "removed",
+    "text": "recognized as "
+   },
+   {
+    "op": "added",
+    "text": "considered "
+   },
+   {
+    "op": "same",
+    "text": "radiogenic, as is skin cancer, but the medical evidence shows that the Veteran has age-related nuclear cataracts and benign seborrheic keratoses. Neither "
+   },
+   {
+    "op": "removed",
+    "text": "condition "
+   },
+   {
+    "op": "added",
+    "text": "age-related nuclear cataracts nor benign seborrheic keratoses "
+   },
+   {
+    "op": "same",
+    "text": "is a radiogenic disease, and the Veteran has not submitted competent scientific or medical evidence "
+   },
+   {
+    "op": "removed",
+    "text": "showing that either "
+   },
+   {
+    "op": "added",
+    "text": "indicating that either condition "
+   },
+   {
+    "op": "same",
+    "text": "was caused by radiation. A VA examiner in 2022 attributed the cataracts to aging and "
+   },
+   {
+    "op": "added",
+    "text": "attributed "
+   },
+   {
+    "op": "same",
+    "text": "the lesions to ordinary skin changes, and "
+   },
+   {
+    "op": "added",
+    "text": "the VA examiner "
+   },
+   {
+    "op": "same",
+    "text": "provided a reasoned explanation for both conclusions. "
+   },
+   {
+    "op": "removed",
+    "text": "Although the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Veteran is competent to describe symptoms such as blurred vision and visible growths, "
+   },
+   {
+    "op": "removed",
+    "text": "determining their cause "
+   },
+   {
+    "op": "added",
+    "text": "but determining the cause of cataracts or the cause of lesions "
+   },
+   {
+    "op": "same",
+    "text": "requires medical expertise that "
+   },
+   {
+    "op": "removed",
+    "text": "he "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran "
+   },
+   {
+    "op": "same",
+    "text": "has not been shown to possess. The preponderance of the evidence is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "against service connection for "
+   },
+   {
+    "op": "removed",
+    "text": "these two conditions, "
+   },
+   {
+    "op": "added",
+    "text": "cataracts and against service connection for lesions, "
+   },
+   {
+    "op": "same",
+    "text": "and the benefit of the doubt doctrine does not apply."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-008",
+  "level": "long",
+  "seconds": 6.8,
+  "numbers_ok": true,
+  "output": "The Veteran's service-connected posttraumatic stress disorder is evaluated as 30 percent disabling under the General Rating Formula for Mental Disorders. The Veteran asserts that the severity of posttraumatic stress disorder symptoms warrants a higher evaluation. The Board has reviewed the entire record, which includes VA treatment notes, the report from the most recent VA psychiatric examination, and the Veteran's written statements regarding symptoms experienced at home and at work. Under the applicable criteria, a 30 percent rating is assigned for occupational and social impairment with occasional decrease in work efficiency and intermittent periods of inability to perform occupational tasks, while a 50 percent rating requires occupational and social impairment with reduced reliability and productivity. A 70 percent rating contemplates occupational and social impairment with deficiencies in most areas, and a 100 percent rating requires total occupational and social impairment. The Board must evaluate the symptoms that are actually shown, not merely the diagnosis, and the listed symptoms are examples of the type and degree of impairment that may warrant each level. The VA examiner documented nightmares several times per week, hypervigilance, exaggerated startle response, and a restricted affect. The examiner also noted that the Veteran has remained employed full time for the past several years and maintains a close relationship with his spouse and adult children. The examiner did not find suicidal ideation, obsessional rituals, or impaired speech, and found that the Veteran's judgment, thought processes, and orientation were intact. The treatment records are consistent with the findings of that examination and do not document persistent delusions, hallucinations, or an inability to maintain personal hygiene. The Board acknowledges the Veteran's report of difficulty concentrating and occasional conflicts with coworkers, which indicate some impairment in social functioning and work efficiency and are considered in assigning the current rating. However, the evidence does not demonstrate reduced reliability and productivity to the level required for a 50 percent evaluation or deficiencies in most areas. The Board finds that the disability picture more nearly approximates the 30 percent criteria throughout the appeal period, and denies the claim for a higher rating. The benefit of the doubt has been considered; however, the preponderance of the evidence is against an evaluation in excess of 30 percent.",
+  "score_before": 59,
+  "score_after": 73,
+  "iterations": 1,
+  "blocks_total": 4,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran's service-connected posttraumatic stress disorder is "
+   },
+   {
+    "op": "removed",
+    "text": "currently "
+   },
+   {
+    "op": "same",
+    "text": "evaluated as 30 percent disabling under the General Rating Formula for Mental Disorders. "
+   },
+   {
+    "op": "removed",
+    "text": "He contends "
+   },
+   {
+    "op": "added",
+    "text": "The Veteran asserts "
+   },
+   {
+    "op": "same",
+    "text": "that the severity of "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "added",
+    "text": "posttraumatic stress disorder "
+   },
+   {
+    "op": "same",
+    "text": "symptoms warrants a higher evaluation. The Board has reviewed the entire record, "
+   },
+   {
+    "op": "removed",
+    "text": "including the "
+   },
+   {
+    "op": "added",
+    "text": "which includes "
+   },
+   {
+    "op": "same",
+    "text": "VA treatment notes, the report "
+   },
+   {
+    "op": "removed",
+    "text": "of "
+   },
+   {
+    "op": "added",
+    "text": "from "
+   },
+   {
+    "op": "same",
+    "text": "the most recent VA psychiatric examination, and the Veteran's written statements "
+   },
+   {
+    "op": "removed",
+    "text": "describing his symptoms "
+   },
+   {
+    "op": "added",
+    "text": "regarding symptoms experienced "
+   },
+   {
+    "op": "same",
+    "text": "at home and at work. Under the applicable criteria, a 30 percent rating is assigned for occupational and social impairment with occasional decrease in work efficiency and intermittent periods of inability to perform occupational tasks, "
+   },
+   {
+    "op": "removed",
+    "text": "and "
+   },
+   {
+    "op": "added",
+    "text": "while "
+   },
+   {
+    "op": "same",
+    "text": "a 50 percent rating requires occupational and social impairment with reduced reliability and productivity. A 70 percent rating contemplates occupational and social impairment with deficiencies in most areas, and a 100 percent rating requires total occupational and social impairment. The Board must evaluate the symptoms that are actually shown, not merely the diagnosis, and the listed symptoms are examples of the type and degree of impairment that may warrant each level. The VA examiner documented nightmares several times per week, hypervigilance, exaggerated startle response, and a restricted affect. The examiner also noted that the Veteran has remained employed full time for the past several years and maintains a close relationship with his spouse and adult children. The examiner did not "
+   },
+   {
+    "op": "removed",
+    "text": "identify "
+   },
+   {
+    "op": "added",
+    "text": "find "
+   },
+   {
+    "op": "same",
+    "text": "suicidal ideation, obsessional rituals, or impaired speech, and "
+   },
+   {
+    "op": "added",
+    "text": "found that "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's judgment, thought processes, and orientation were intact. The treatment records are consistent with "
+   },
+   {
+    "op": "added",
+    "text": "the findings of "
+   },
+   {
+    "op": "same",
+    "text": "that examination and do not "
+   },
+   {
+    "op": "removed",
+    "text": "show "
+   },
+   {
+    "op": "added",
+    "text": "document "
+   },
+   {
+    "op": "same",
+    "text": "persistent delusions, hallucinations, or an inability to maintain personal hygiene. The Board acknowledges the Veteran's report "
+   },
+   {
+    "op": "removed",
+    "text": "that he has "
+   },
+   {
+    "op": "added",
+    "text": "of "
+   },
+   {
+    "op": "same",
+    "text": "difficulty concentrating and "
+   },
+   {
+    "op": "removed",
+    "text": "has "
+   },
+   {
+    "op": "same",
+    "text": "occasional conflicts with "
+   },
+   {
+    "op": "removed",
+    "text": "coworkers. Those symptoms reflect "
+   },
+   {
+    "op": "added",
+    "text": "coworkers, which indicate "
+   },
+   {
+    "op": "same",
+    "text": "some impairment in social functioning and work "
+   },
+   {
+    "op": "removed",
+    "text": "efficiency, and they "
+   },
+   {
+    "op": "added",
+    "text": "efficiency and "
+   },
+   {
+    "op": "same",
+    "text": "are considered in assigning the current rating. However, the evidence does not "
+   },
+   {
+    "op": "removed",
+    "text": "show "
+   },
+   {
+    "op": "added",
+    "text": "demonstrate "
+   },
+   {
+    "op": "same",
+    "text": "reduced reliability and productivity to the "
+   },
+   {
+    "op": "removed",
+    "text": "degree contemplated by "
+   },
+   {
+    "op": "added",
+    "text": "level required for "
+   },
+   {
+    "op": "same",
+    "text": "a 50 percent "
+   },
+   {
+    "op": "removed",
+    "text": "evaluation, much less "
+   },
+   {
+    "op": "added",
+    "text": "evaluation or "
+   },
+   {
+    "op": "same",
+    "text": "deficiencies in most areas. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "finds that the disability picture more nearly approximates the 30 percent criteria "
+   },
+   {
+    "op": "removed",
+    "text": "at all times during "
+   },
+   {
+    "op": "added",
+    "text": "throughout "
+   },
+   {
+    "op": "same",
+    "text": "the appeal period, and "
+   },
+   {
+    "op": "added",
+    "text": "denies "
+   },
+   {
+    "op": "same",
+    "text": "the claim for a higher "
+   },
+   {
+    "op": "removed",
+    "text": "rating is denied. "
+   },
+   {
+    "op": "added",
+    "text": "rating. "
+   },
+   {
+    "op": "same",
+    "text": "The benefit of the doubt has been "
+   },
+   {
+    "op": "removed",
+    "text": "considered, but "
+   },
+   {
+    "op": "added",
+    "text": "considered; however, "
+   },
+   {
+    "op": "same",
+    "text": "the preponderance of the evidence is against an evaluation in excess of 30 percent."
+   }
+  ],
+  "warnings": [
+   "1 of 4 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "hoc-009",
+  "level": "long",
+  "seconds": 7.9,
+  "numbers_ok": true,
+  "output": "The Veteran’s June 1984 entrance examination included audiometric testing that showed elevated puretone thresholds in the left ear at 3000 and 4000 Hertz, with the examiner noting high frequency hearing loss on the examination report. Because a left ear hearing loss disability was recorded at entry, the presumption of soundness does not apply to the left ear. The issue before the Board is whether the pre-existing left ear hearing loss disability was aggravated, defined as permanently worsened beyond the natural progression, during active service. A pre-existing injury or disease is considered to have been aggravated by service when there is an increase in disability during service, unless there is a specific finding that the increase is due to the natural progress of the disease. The Veteran served as an artillery crewman, and the Board accepts exposure to hazardous noise. The April 1988 separation examination documents an increase in left ear thresholds by 15 to 20 decibels at several frequencies compared with the entrance examination. This reflects an increase in severity during service which establishes the presumption of aggravation. To rebut this presumption, there must be clear and unmistakable evidence that the worsening was due to natural progression. The October 2019 VA examiner stated that the threshold shift was within normal test-retest variability and that the current hearing loss was more likely related to age and occupational noise exposure after service. The examiner did not provide an explanation for how a shift of this magnitude at multiple frequencies could be explained by variability and did not use the correct evidentiary standard. A private audiologist found that the change was consistent with acoustic trauma from weapons fire. Based on the current record, the Board cannot find that the presumption of aggravation has been rebutted. Service connection for left ear hearing loss on the basis of aggravation is granted.",
+  "score_before": 5,
+  "score_after": 2,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The "
+   },
+   {
+    "op": "removed",
+    "text": "Veteran's "
+   },
+   {
+    "op": "added",
+    "text": "Veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "June 1984 entrance examination included audiometric testing that "
+   },
+   {
+    "op": "removed",
+    "text": "revealed "
+   },
+   {
+    "op": "added",
+    "text": "showed "
+   },
+   {
+    "op": "same",
+    "text": "elevated puretone thresholds in the left ear at 3000 and 4000 Hertz, "
+   },
+   {
+    "op": "removed",
+    "text": "and the examiner noted a "
+   },
+   {
+    "op": "added",
+    "text": "with the examiner noting "
+   },
+   {
+    "op": "same",
+    "text": "high frequency hearing loss on the examination report. Because a left ear hearing loss disability was recorded at entry, the presumption of soundness does not apply to "
+   },
+   {
+    "op": "removed",
+    "text": "that ear. The question "
+   },
+   {
+    "op": "added",
+    "text": "the left ear. The issue "
+   },
+   {
+    "op": "same",
+    "text": "before the Board is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "whether the pre-existing "
+   },
+   {
+    "op": "added",
+    "text": "left ear hearing loss "
+   },
+   {
+    "op": "same",
+    "text": "disability was aggravated, "
+   },
+   {
+    "op": "removed",
+    "text": "that is, "
+   },
+   {
+    "op": "added",
+    "text": "defined as "
+   },
+   {
+    "op": "same",
+    "text": "permanently worsened beyond "
+   },
+   {
+    "op": "removed",
+    "text": "its "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "natural progression, during active service. A pre-existing injury or disease is considered to have been aggravated by service "
+   },
+   {
+    "op": "removed",
+    "text": "where "
+   },
+   {
+    "op": "added",
+    "text": "when "
+   },
+   {
+    "op": "same",
+    "text": "there is an increase in disability during service, unless there is a specific finding that the increase is due to the natural progress of the disease. The Veteran served as an artillery crewman, and the Board accepts "
+   },
+   {
+    "op": "removed",
+    "text": "that he was exposed "
+   },
+   {
+    "op": "added",
+    "text": "exposure "
+   },
+   {
+    "op": "same",
+    "text": "to hazardous noise. "
+   },
+   {
+    "op": "removed",
+    "text": "His "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "April 1988 separation examination "
+   },
+   {
+    "op": "removed",
+    "text": "shows that "
+   },
+   {
+    "op": "added",
+    "text": "documents an increase in "
+   },
+   {
+    "op": "same",
+    "text": "left ear thresholds "
+   },
+   {
+    "op": "removed",
+    "text": "had increased "
+   },
+   {
+    "op": "same",
+    "text": "by 15 to 20 decibels at several frequencies "
+   },
+   {
+    "op": "removed",
+    "text": "when "
+   },
+   {
+    "op": "same",
+    "text": "compared with the entrance "
+   },
+   {
+    "op": "removed",
+    "text": "findings. This constitutes "
+   },
+   {
+    "op": "added",
+    "text": "examination. This reflects "
+   },
+   {
+    "op": "same",
+    "text": "an increase in severity during service "
+   },
+   {
+    "op": "removed",
+    "text": "and gives rise to "
+   },
+   {
+    "op": "added",
+    "text": "which establishes "
+   },
+   {
+    "op": "same",
+    "text": "the presumption of aggravation. To rebut "
+   },
+   {
+    "op": "removed",
+    "text": "that "
+   },
+   {
+    "op": "added",
+    "text": "this "
+   },
+   {
+    "op": "same",
+    "text": "presumption, there must be clear and unmistakable evidence that the worsening was due to natural progression. The October 2019 VA examiner stated that the threshold shift was within normal test-retest variability and that the current hearing loss was more likely related to age and occupational noise "
+   },
+   {
+    "op": "added",
+    "text": "exposure "
+   },
+   {
+    "op": "same",
+    "text": "after service. The examiner did not "
+   },
+   {
+    "op": "removed",
+    "text": "explain "
+   },
+   {
+    "op": "added",
+    "text": "provide an explanation for "
+   },
+   {
+    "op": "same",
+    "text": "how a shift of this "
+   },
+   {
+    "op": "removed",
+    "text": "size "
+   },
+   {
+    "op": "added",
+    "text": "magnitude "
+   },
+   {
+    "op": "same",
+    "text": "at multiple frequencies could be "
+   },
+   {
+    "op": "removed",
+    "text": "attributed to variability, "
+   },
+   {
+    "op": "added",
+    "text": "explained by variability "
+   },
+   {
+    "op": "same",
+    "text": "and did not "
+   },
+   {
+    "op": "removed",
+    "text": "apply the appropriate "
+   },
+   {
+    "op": "added",
+    "text": "use the correct "
+   },
+   {
+    "op": "same",
+    "text": "evidentiary standard. A private "
+   },
+   {
+    "op": "removed",
+    "text": "audiologist, in contrast, concluded "
+   },
+   {
+    "op": "added",
+    "text": "audiologist found "
+   },
+   {
+    "op": "same",
+    "text": "that the change was consistent with acoustic trauma from weapons fire. "
+   },
+   {
+    "op": "removed",
+    "text": "On this "
+   },
+   {
+    "op": "added",
+    "text": "Based on the current "
+   },
+   {
+    "op": "same",
+    "text": "record, the Board cannot find that the presumption of aggravation has been rebutted. Service connection for left ear hearing "
+   },
+   {
+    "op": "removed",
+    "text": "loss, "
+   },
+   {
+    "op": "added",
+    "text": "loss "
+   },
+   {
+    "op": "same",
+    "text": "on the basis of "
+   },
+   {
+    "op": "removed",
+    "text": "aggravation, is therefore "
+   },
+   {
+    "op": "added",
+    "text": "aggravation is "
+   },
+   {
+    "op": "same",
+    "text": "granted."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-010",
+  "level": "long",
+  "seconds": 9.2,
+  "numbers_ok": true,
+  "output": "The Veteran served in the Republic of Vietnam during the period of the conflict, which is confirmed by his service personnel records. He has a diagnosis of posttraumatic stress disorder, depressive disorder, and alcohol use disorder in remission, and he attributes these conditions to events experienced during his tour, which included the loss of members of his unit and exposure to incoming fire. The Board has reviewed the complete record, which includes the service treatment records, post-service treatment notes, and the Veteran's written and oral statements. The Veteran's service in Vietnam is established, and his statements describing the stressors he experienced are accepted as consistent with the circumstances of that service. The Board has considered whether the claimed stressors are corroborated by the record and finds that the unit records and contemporaneous statements of the Veteran's service comrades support the occurrence of the events described by the Veteran. The VA psychologist who evaluated the Veteran reviewed the claims file and diagnosed posttraumatic stress disorder that is linked to the in-service stressors. The examiner explained that the Veteran's nightmares, avoidance of crowds, and hypervigilance are consistent with posttraumatic stress disorder and stated that these symptoms were first documented in the years following discharge. The examiner also identified a depressive disorder that the examiner related to the same stressors. A separate private opinion reached a similar conclusion, which was based largely on the Veteran's self-report and does not address the alcohol use history in detail. The Board finds that the VA examination report is the most probative evidence regarding the question of diagnosis and nexus because it is based on a review of the complete claims file, a thorough interview, and a reasoned explanation tied to the Veteran's reported history. The Board finds that the Veteran's alcohol use is a symptom of the psychiatric condition rather than an independent cause of disability, and the alcohol use does not preclude service connection for the underlying disorders. Resolving reasonable doubt in the Veteran's favor, the Board finds that service connection for posttraumatic stress disorder and depressive disorder is warranted.",
+  "score_before": 48,
+  "score_after": 8,
+  "iterations": 0,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran served in the Republic of Vietnam during the period of the conflict, "
+   },
+   {
+    "op": "removed",
+    "text": "and "
+   },
+   {
+    "op": "added",
+    "text": "which is confirmed by "
+   },
+   {
+    "op": "same",
+    "text": "his service personnel "
+   },
+   {
+    "op": "removed",
+    "text": "records confirm that assignment. He has been diagnosed with "
+   },
+   {
+    "op": "added",
+    "text": "records. He has a diagnosis of "
+   },
+   {
+    "op": "same",
+    "text": "posttraumatic stress disorder, depressive disorder, and alcohol use disorder in remission, and he attributes these conditions to events "
+   },
+   {
+    "op": "removed",
+    "text": "he "
+   },
+   {
+    "op": "same",
+    "text": "experienced during his tour, "
+   },
+   {
+    "op": "removed",
+    "text": "including "
+   },
+   {
+    "op": "added",
+    "text": "which included "
+   },
+   {
+    "op": "same",
+    "text": "the loss of members of his unit and exposure to incoming fire. The Board has reviewed the complete record, "
+   },
+   {
+    "op": "removed",
+    "text": "including "
+   },
+   {
+    "op": "added",
+    "text": "which includes "
+   },
+   {
+    "op": "same",
+    "text": "the service treatment records, "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "post-service treatment notes, and the Veteran's written and oral statements. "
+   },
+   {
+    "op": "removed",
+    "text": "Because the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Veteran's service in Vietnam is established, "
+   },
+   {
+    "op": "added",
+    "text": "and "
+   },
+   {
+    "op": "same",
+    "text": "his statements describing the stressors he experienced are accepted as consistent with the circumstances of that service. The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "nonetheless "
+   },
+   {
+    "op": "same",
+    "text": "considered whether the claimed stressors are corroborated by the "
+   },
+   {
+    "op": "removed",
+    "text": "record, and it "
+   },
+   {
+    "op": "added",
+    "text": "record and "
+   },
+   {
+    "op": "same",
+    "text": "finds that the unit records and "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "contemporaneous statements of "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's "
+   },
+   {
+    "op": "same",
+    "text": "service comrades support the occurrence of the events "
+   },
+   {
+    "op": "removed",
+    "text": "he describes. "
+   },
+   {
+    "op": "added",
+    "text": "described by the Veteran. "
+   },
+   {
+    "op": "same",
+    "text": "The VA psychologist who evaluated the Veteran reviewed the claims file and diagnosed posttraumatic stress disorder "
+   },
+   {
+    "op": "added",
+    "text": "that is "
+   },
+   {
+    "op": "same",
+    "text": "linked to the in-service stressors. The examiner explained that the Veteran's nightmares, avoidance of crowds, and hypervigilance are consistent with "
+   },
+   {
+    "op": "removed",
+    "text": "the diagnosis and that the "
+   },
+   {
+    "op": "added",
+    "text": "posttraumatic stress disorder and stated that these "
+   },
+   {
+    "op": "same",
+    "text": "symptoms were first documented in the years following discharge. The examiner also "
+   },
+   {
+    "op": "removed",
+    "text": "noted the presence of a depressive disorder, which "
+   },
+   {
+    "op": "added",
+    "text": "identified a depressive disorder that "
+   },
+   {
+    "op": "same",
+    "text": "the examiner related to the same stressors. A separate private opinion reached a similar conclusion, "
+   },
+   {
+    "op": "removed",
+    "text": "but it "
+   },
+   {
+    "op": "added",
+    "text": "which "
+   },
+   {
+    "op": "same",
+    "text": "was based largely on the Veteran's self-report and does not address the alcohol use history in detail. The Board finds "
+   },
+   {
+    "op": "added",
+    "text": "that "
+   },
+   {
+    "op": "same",
+    "text": "the VA examination report "
+   },
+   {
+    "op": "removed",
+    "text": "to be "
+   },
+   {
+    "op": "added",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "the most probative evidence "
+   },
+   {
+    "op": "removed",
+    "text": "on "
+   },
+   {
+    "op": "added",
+    "text": "regarding "
+   },
+   {
+    "op": "same",
+    "text": "the question of diagnosis and "
+   },
+   {
+    "op": "removed",
+    "text": "nexus. It "
+   },
+   {
+    "op": "added",
+    "text": "nexus because it "
+   },
+   {
+    "op": "same",
+    "text": "is based on a review of the complete claims file, a thorough interview, and a reasoned explanation tied to the Veteran's reported history. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "also "
+   },
+   {
+    "op": "same",
+    "text": "finds that the Veteran's alcohol use is a symptom of "
+   },
+   {
+    "op": "removed",
+    "text": "his psychiatric condition, not "
+   },
+   {
+    "op": "added",
+    "text": "the psychiatric condition rather than "
+   },
+   {
+    "op": "same",
+    "text": "an independent cause of disability, and "
+   },
+   {
+    "op": "removed",
+    "text": "that it "
+   },
+   {
+    "op": "added",
+    "text": "the alcohol use "
+   },
+   {
+    "op": "same",
+    "text": "does not preclude service connection for the underlying disorders. Resolving reasonable doubt in the Veteran's favor, the Board "
+   },
+   {
+    "op": "removed",
+    "text": "concludes "
+   },
+   {
+    "op": "added",
+    "text": "finds "
+   },
+   {
+    "op": "same",
+    "text": "that service connection for posttraumatic stress disorder and depressive disorder is warranted."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-015",
+  "level": "long",
+  "seconds": 9.9,
+  "numbers_ok": true,
+  "output": "Rheumatoid arthritis is a chronic systemic autoimmune disease defined by ongoing synovial inflammation that results in progressive destruction of cartilage and bone. Rheumatoid arthritis affects approximately 0.5 to 1 percent of adults worldwide, with a higher prevalence in women. The etiology of rheumatoid arthritis is not fully understood, although evidence from twin studies and family studies shows that heritability accounts for about 50 to 60 percent of the variation in susceptibility, especially in rheumatoid arthritis that is positive for rheumatoid factor or anti-citrullinated protein antibodies. The strongest and most consistently replicated genetic association in rheumatoid arthritis is located within the major histocompatibility complex, in which alleles of HLA-DRB1 that encode a conserved amino acid sequence known as the shared epitope confer substantially increased risk for rheumatoid arthritis. Refined analyses have shown that variation at amino acid positions 11, 71, and 74 of the HLA-DR beta chain explains much of this signal. Outside this region, candidate gene studies identified variants in PTPN22, PADI4, STAT4, and CTLA4, although many other early reports could not be reproduced, which was largely attributed to small sample sizes and population stratification. Genome-wide association studies and large international meta-analyses have since identified more than 100 susceptibility loci, many of which involve pathways that govern T cell activation, cytokine signaling, and B cell function. Most of these variants have modest individual effects and are located in noncoding regions, which complicates the identification of causal genes. Their frequencies and effect sizes also differ among ancestral groups, and populations of non-European and non-East Asian descent remain underrepresented. Several analytical strategies have been developed to address these challenges. Imputation against dense reference panels increases genomic coverage, while conditional analysis helps to distinguish independent signals within a locus. Statistical fine mapping, integration with expression quantitative trait loci and chromatin accessibility data, and Mendelian randomization can further prioritize functional variants and infer causal relationships. Gene-based and pathway-based methods may detect the combined influence of variants that individually fail to reach genome-wide significance, and polygenic risk scores are being evaluated for risk stratification. Interactions between genetic factors and environmental exposures, such as the interaction between cigarette smoking and the shared epitope, further indicate that susceptibility cannot be explained by genotype alone.",
+  "score_before": 82,
+  "score_after": 31,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Rheumatoid arthritis is a chronic systemic autoimmune disease "
+   },
+   {
+    "op": "removed",
+    "text": "characterized by persistent "
+   },
+   {
+    "op": "added",
+    "text": "defined by ongoing "
+   },
+   {
+    "op": "same",
+    "text": "synovial inflammation that "
+   },
+   {
+    "op": "removed",
+    "text": "leads to "
+   },
+   {
+    "op": "added",
+    "text": "results in "
+   },
+   {
+    "op": "same",
+    "text": "progressive destruction of cartilage and bone. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "Rheumatoid arthritis "
+   },
+   {
+    "op": "same",
+    "text": "affects approximately 0.5 to 1 percent of adults worldwide, with a higher "
+   },
+   {
+    "op": "removed",
+    "text": "frequency in women. Although its etiology remains incompletely understood, twin "
+   },
+   {
+    "op": "added",
+    "text": "prevalence in women. The etiology of rheumatoid arthritis is not fully understood, although evidence from twin studies "
+   },
+   {
+    "op": "same",
+    "text": "and family studies "
+   },
+   {
+    "op": "removed",
+    "text": "estimate "
+   },
+   {
+    "op": "added",
+    "text": "shows "
+   },
+   {
+    "op": "same",
+    "text": "that heritability accounts for "
+   },
+   {
+    "op": "removed",
+    "text": "roughly "
+   },
+   {
+    "op": "added",
+    "text": "about "
+   },
+   {
+    "op": "same",
+    "text": "50 to 60 percent of the variation in susceptibility, "
+   },
+   {
+    "op": "removed",
+    "text": "particularly for disease "
+   },
+   {
+    "op": "added",
+    "text": "especially in rheumatoid arthritis "
+   },
+   {
+    "op": "same",
+    "text": "that is positive for rheumatoid factor or anti-citrullinated protein antibodies. The strongest and most consistently replicated genetic association "
+   },
+   {
+    "op": "removed",
+    "text": "lies "
+   },
+   {
+    "op": "added",
+    "text": "in rheumatoid arthritis is located "
+   },
+   {
+    "op": "same",
+    "text": "within the major histocompatibility complex, "
+   },
+   {
+    "op": "removed",
+    "text": "where "
+   },
+   {
+    "op": "added",
+    "text": "in which "
+   },
+   {
+    "op": "same",
+    "text": "alleles of HLA-DRB1 "
+   },
+   {
+    "op": "removed",
+    "text": "encoding "
+   },
+   {
+    "op": "added",
+    "text": "that encode "
+   },
+   {
+    "op": "same",
+    "text": "a conserved amino acid sequence known as the shared epitope confer substantially increased "
+   },
+   {
+    "op": "removed",
+    "text": "risk. "
+   },
+   {
+    "op": "added",
+    "text": "risk for rheumatoid arthritis. "
+   },
+   {
+    "op": "same",
+    "text": "Refined analyses have shown that variation at amino acid positions 11, 71, and 74 of the HLA-DR beta chain explains much of this signal. Outside this region, candidate gene studies identified variants in PTPN22, PADI4, STAT4, and CTLA4, although many other early reports could not be reproduced, "
+   },
+   {
+    "op": "removed",
+    "text": "largely because of "
+   },
+   {
+    "op": "added",
+    "text": "which was largely attributed to "
+   },
+   {
+    "op": "same",
+    "text": "small sample sizes and population stratification. Genome-wide association studies and large international meta-analyses have since identified more than 100 susceptibility loci, many of which involve pathways "
+   },
+   {
+    "op": "removed",
+    "text": "governing "
+   },
+   {
+    "op": "added",
+    "text": "that govern "
+   },
+   {
+    "op": "same",
+    "text": "T cell activation, cytokine signaling, and B cell function. Most of these variants have modest individual effects and are located in noncoding regions, which complicates the identification of causal genes. Their frequencies and effect sizes also differ among ancestral groups, and populations of non-European and non-East Asian descent remain underrepresented. Several analytical strategies have been developed to address these challenges. Imputation against dense reference panels increases genomic coverage, while conditional analysis helps to distinguish independent signals within a locus. Statistical fine mapping, integration with expression quantitative trait loci and chromatin accessibility data, and Mendelian randomization can further prioritize functional variants and infer causal relationships. Gene-based and pathway-based methods may detect the combined influence of variants that individually fail to reach genome-wide significance, and polygenic risk scores are being evaluated for risk stratification. Interactions between genetic factors and environmental exposures, "
+   },
+   {
+    "op": "removed",
+    "text": "notably "
+   },
+   {
+    "op": "added",
+    "text": "such as "
+   },
+   {
+    "op": "same",
+    "text": "the interaction between cigarette smoking and the shared epitope, further indicate that susceptibility cannot be explained by genotype alone."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-016",
+  "level": "long",
+  "seconds": 7.8,
+  "numbers_ok": true,
+  "output": "Epilepsy is one of the most common chronic neurological disorders in childhood. The effects of epilepsy are not limited to seizure frequency. School-aged children with epilepsy frequently experience difficulties with attention, processing speed, and learning that may persist despite adequate seizure control. Memory functioning is a particularly important domain in school-aged children with epilepsy because memory underpins reading comprehension, mathematics, and the acquisition of new academic material throughout the school years. Although the cognitive consequences of pediatric epilepsy have been studied extensively, the specific contribution of memory impairment to academic outcomes remains incompletely characterized. Several mechanisms have been described to account for memory deficits in affected children. Interictal epileptiform activity in the temporal lobes may interfere with the consolidation of new information, and the underlying etiology of the epilepsy, including structural lesions or genetic syndromes, may independently affect the development of memory networks. Antiseizure medications, especially older agents, have been associated with slowed cognitive processing and decreased recall. Disentangling the effects of these factors is difficult because seizure type, age at onset, and treatment history are often closely linked in individual cases. Previous studies that have compared children with epilepsy to healthy controls have generally found lower scores on verbal and visual memory tasks in the epilepsy group; however, the magnitude of these differences has varied considerably across different samples. Many investigations have relied on small clinical cohorts or cross-sectional designs, which limits conclusions about developmental trajectories. Fewer studies have examined the relationship between memory deficits and school performance in daily settings as measured by teachers or standardized achievement measures. The present study addresses these gaps by evaluating memory functioning in a population of school-aged children with epilepsy and by examining the association between memory functioning and academic achievement. The hypothesis was that children with epilepsy would demonstrate poorer performance on measures of verbal memory and visual memory than matched controls, and that these deficits would be associated with lower academic scores after accounting for seizure characteristics.",
+  "score_before": 90,
+  "score_after": 25,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Epilepsy is one of the most common chronic neurological disorders in "
+   },
+   {
+    "op": "removed",
+    "text": "childhood, and its effects extend beyond the frequency of seizures. "
+   },
+   {
+    "op": "added",
+    "text": "childhood. The effects of epilepsy are not limited to seizure frequency. "
+   },
+   {
+    "op": "same",
+    "text": "School-aged children with epilepsy frequently "
+   },
+   {
+    "op": "removed",
+    "text": "report "
+   },
+   {
+    "op": "added",
+    "text": "experience "
+   },
+   {
+    "op": "same",
+    "text": "difficulties with attention, processing speed, and "
+   },
+   {
+    "op": "removed",
+    "text": "learning, and these difficulties may persist even when seizures are well controlled. "
+   },
+   {
+    "op": "added",
+    "text": "learning that may persist despite adequate seizure control. "
+   },
+   {
+    "op": "same",
+    "text": "Memory functioning is a particularly important "
+   },
+   {
+    "op": "removed",
+    "text": "domain, because it "
+   },
+   {
+    "op": "added",
+    "text": "domain in school-aged children with epilepsy because memory "
+   },
+   {
+    "op": "same",
+    "text": "underpins reading comprehension, mathematics, and the acquisition of new academic material throughout the school years. Although the cognitive consequences of pediatric epilepsy have been studied extensively, the specific contribution of memory impairment to academic outcomes remains incompletely characterized. Several mechanisms have been "
+   },
+   {
+    "op": "removed",
+    "text": "proposed to explain "
+   },
+   {
+    "op": "added",
+    "text": "described to account for "
+   },
+   {
+    "op": "same",
+    "text": "memory deficits in affected children. Interictal epileptiform activity in the temporal lobes may "
+   },
+   {
+    "op": "removed",
+    "text": "disrupt "
+   },
+   {
+    "op": "added",
+    "text": "interfere with "
+   },
+   {
+    "op": "same",
+    "text": "the consolidation of new information, "
+   },
+   {
+    "op": "removed",
+    "text": "while "
+   },
+   {
+    "op": "added",
+    "text": "and "
+   },
+   {
+    "op": "same",
+    "text": "the underlying etiology of the epilepsy, "
+   },
+   {
+    "op": "removed",
+    "text": "such as "
+   },
+   {
+    "op": "added",
+    "text": "including "
+   },
+   {
+    "op": "same",
+    "text": "structural lesions or genetic syndromes, may independently "
+   },
+   {
+    "op": "removed",
+    "text": "alter "
+   },
+   {
+    "op": "added",
+    "text": "affect "
+   },
+   {
+    "op": "same",
+    "text": "the development of memory networks. Antiseizure medications, "
+   },
+   {
+    "op": "removed",
+    "text": "particularly "
+   },
+   {
+    "op": "added",
+    "text": "especially "
+   },
+   {
+    "op": "same",
+    "text": "older agents, have "
+   },
+   {
+    "op": "removed",
+    "text": "also "
+   },
+   {
+    "op": "same",
+    "text": "been associated with slowed cognitive processing and "
+   },
+   {
+    "op": "removed",
+    "text": "reduced recall. Disentangling these influences is difficult, "
+   },
+   {
+    "op": "added",
+    "text": "decreased recall. Disentangling the effects of these factors is difficult "
+   },
+   {
+    "op": "same",
+    "text": "because seizure type, age at onset, and treatment history are often closely "
+   },
+   {
+    "op": "removed",
+    "text": "linked. Previous studies comparing "
+   },
+   {
+    "op": "added",
+    "text": "linked in individual cases. Previous studies that have compared "
+   },
+   {
+    "op": "same",
+    "text": "children with epilepsy to healthy controls have generally "
+   },
+   {
+    "op": "removed",
+    "text": "reported "
+   },
+   {
+    "op": "added",
+    "text": "found "
+   },
+   {
+    "op": "same",
+    "text": "lower scores on verbal and visual memory "
+   },
+   {
+    "op": "removed",
+    "text": "tasks, but "
+   },
+   {
+    "op": "added",
+    "text": "tasks in the epilepsy group; however, "
+   },
+   {
+    "op": "same",
+    "text": "the magnitude of these differences "
+   },
+   {
+    "op": "removed",
+    "text": "varies considerably across "
+   },
+   {
+    "op": "added",
+    "text": "has varied considerably across different "
+   },
+   {
+    "op": "same",
+    "text": "samples. Many investigations have relied on small clinical cohorts or cross-sectional designs, which limits conclusions about developmental trajectories. Fewer studies have examined "
+   },
+   {
+    "op": "removed",
+    "text": "how memory deficits relate to everyday school performance as assessed "
+   },
+   {
+    "op": "added",
+    "text": "the relationship between memory deficits and school performance in daily settings as measured "
+   },
+   {
+    "op": "same",
+    "text": "by teachers or standardized achievement measures. The present study addresses these gaps by evaluating memory functioning in a population of school-aged children with epilepsy and by examining "
+   },
+   {
+    "op": "removed",
+    "text": "its association with academic achievement. We hypothesized "
+   },
+   {
+    "op": "added",
+    "text": "the association between memory functioning and academic achievement. The hypothesis was "
+   },
+   {
+    "op": "same",
+    "text": "that children with epilepsy would demonstrate poorer performance on measures of verbal "
+   },
+   {
+    "op": "added",
+    "text": "memory "
+   },
+   {
+    "op": "same",
+    "text": "and visual memory than matched controls, and that these deficits would be associated with lower academic scores after accounting for seizure characteristics."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-017",
+  "level": "long",
+  "seconds": 12.7,
+  "numbers_ok": true,
+  "output": "Rheumatoid arthritis is a chronic inflammatory disease that results in joint pain, joint stiffness, joint swelling, and progressive disability. The management of rheumatoid arthritis has advanced with the use of treat-to-target strategies and the introduction of biologic and targeted synthetic drugs, which has allowed many patients to achieve low disease activity or remission. Despite these advances, a substantial proportion of patients still have symptoms that interfere with daily life. Joint counts and acute phase reactants do not adequately capture these ongoing symptoms, which has led to the use of patient-reported outcomes as an essential part of clinical assessment in both research settings and routine care. Fatigue is among the most frequent and burdensome patient-reported outcomes in rheumatoid arthritis. Between 40 and 80 percent of individuals with rheumatoid arthritis report clinically relevant fatigue, which many describe as overwhelming, unpredictable, and distinct from ordinary tiredness. The causes are multifactorial, with contributions from inflammation, pain, poor sleep, low mood, physical inactivity, and personal circumstances. After advocacy by patient research partners, an international consensus recommended that fatigue be measured in clinical trials together with the established core set of outcomes. Several instruments are available, which include single-item numerical rating scales, the Functional Assessment of Chronic Illness Therapy Fatigue scale, and the Bristol Rheumatoid Arthritis Fatigue Multi-Dimensional Questionnaire, which distinguishes physical fatigue, living with fatigue, cognition, and emotion. The usefulness of any instrument depends on its measurement properties. Reliability, content validity, construct validity, responsiveness, and interpretability should be demonstrated in the population in which the instrument will be used. Most questionnaires were developed in English, and direct translation does not ensure that each item retains its intended meaning in a different language or culture. Cross-cultural adaptation generally includes forward translation, synthesis, back translation, review by an expert committee, and cognitive interviewing with patients, with psychometric testing of the adapted version following these steps. Differences in idiom, daily activities, and attitudes toward reporting symptoms may affect how items are understood and how responses are given. Without careful adaptation, comparisons across countries and pooling of data in multinational trials can be misleading. The aim of the present study was to translate and culturally adapt a multidimensional fatigue questionnaire and to evaluate the measurement properties of this questionnaire in patients with rheumatoid arthritis.",
+  "score_before": 87,
+  "score_after": 32,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Rheumatoid arthritis is a chronic inflammatory disease that "
+   },
+   {
+    "op": "removed",
+    "text": "causes joint pain, stiffness, "
+   },
+   {
+    "op": "added",
+    "text": "results in joint pain, joint stiffness, joint "
+   },
+   {
+    "op": "same",
+    "text": "swelling, and progressive disability. "
+   },
+   {
+    "op": "removed",
+    "text": "Treatment has advanced considerably with the introduction "
+   },
+   {
+    "op": "added",
+    "text": "The management of rheumatoid arthritis has advanced with the use "
+   },
+   {
+    "op": "same",
+    "text": "of treat-to-target strategies and "
+   },
+   {
+    "op": "added",
+    "text": "the introduction of "
+   },
+   {
+    "op": "same",
+    "text": "biologic and targeted synthetic drugs, "
+   },
+   {
+    "op": "removed",
+    "text": "and many patients now "
+   },
+   {
+    "op": "added",
+    "text": "which has allowed many patients to "
+   },
+   {
+    "op": "same",
+    "text": "achieve low disease activity or remission. "
+   },
+   {
+    "op": "removed",
+    "text": "Nevertheless, "
+   },
+   {
+    "op": "added",
+    "text": "Despite these advances, "
+   },
+   {
+    "op": "same",
+    "text": "a substantial proportion "
+   },
+   {
+    "op": "removed",
+    "text": "continue to report "
+   },
+   {
+    "op": "added",
+    "text": "of patients still have "
+   },
+   {
+    "op": "same",
+    "text": "symptoms that interfere with daily life. "
+   },
+   {
+    "op": "removed",
+    "text": "Traditional measures such as joint "
+   },
+   {
+    "op": "added",
+    "text": "Joint "
+   },
+   {
+    "op": "same",
+    "text": "counts and acute phase reactants do not "
+   },
+   {
+    "op": "removed",
+    "text": "capture these experiences adequately, and patient-reported outcomes have therefore become an essential complement to "
+   },
+   {
+    "op": "added",
+    "text": "adequately capture these ongoing symptoms, which has led to the use of patient-reported outcomes as an essential part of "
+   },
+   {
+    "op": "same",
+    "text": "clinical assessment in both research "
+   },
+   {
+    "op": "added",
+    "text": "settings "
+   },
+   {
+    "op": "same",
+    "text": "and routine care. "
+   },
+   {
+    "op": "removed",
+    "text": "Among these outcomes, fatigue is one of "
+   },
+   {
+    "op": "added",
+    "text": "Fatigue is among "
+   },
+   {
+    "op": "same",
+    "text": "the most frequent and "
+   },
+   {
+    "op": "removed",
+    "text": "burdensome. "
+   },
+   {
+    "op": "added",
+    "text": "burdensome patient-reported outcomes in rheumatoid arthritis. "
+   },
+   {
+    "op": "same",
+    "text": "Between 40 and 80 percent of "
+   },
+   {
+    "op": "removed",
+    "text": "people "
+   },
+   {
+    "op": "added",
+    "text": "individuals "
+   },
+   {
+    "op": "same",
+    "text": "with rheumatoid arthritis report clinically relevant fatigue, "
+   },
+   {
+    "op": "removed",
+    "text": "and many describe it "
+   },
+   {
+    "op": "added",
+    "text": "which many describe "
+   },
+   {
+    "op": "same",
+    "text": "as overwhelming, unpredictable, and "
+   },
+   {
+    "op": "removed",
+    "text": "different "
+   },
+   {
+    "op": "added",
+    "text": "distinct "
+   },
+   {
+    "op": "same",
+    "text": "from ordinary tiredness. "
+   },
+   {
+    "op": "removed",
+    "text": "Its "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "causes are multifactorial, "
+   },
+   {
+    "op": "removed",
+    "text": "involving "
+   },
+   {
+    "op": "added",
+    "text": "with contributions from "
+   },
+   {
+    "op": "same",
+    "text": "inflammation, pain, poor sleep, low mood, physical inactivity, and personal circumstances. "
+   },
+   {
+    "op": "removed",
+    "text": "Following "
+   },
+   {
+    "op": "added",
+    "text": "After "
+   },
+   {
+    "op": "same",
+    "text": "advocacy by patient research partners, "
+   },
+   {
+    "op": "added",
+    "text": "an "
+   },
+   {
+    "op": "same",
+    "text": "international consensus recommended that fatigue be measured in clinical trials "
+   },
+   {
+    "op": "removed",
+    "text": "alongside "
+   },
+   {
+    "op": "added",
+    "text": "together with "
+   },
+   {
+    "op": "same",
+    "text": "the established core set of outcomes. "
+   },
+   {
+    "op": "removed",
+    "text": "A variety of "
+   },
+   {
+    "op": "added",
+    "text": "Several "
+   },
+   {
+    "op": "same",
+    "text": "instruments are available, "
+   },
+   {
+    "op": "removed",
+    "text": "including "
+   },
+   {
+    "op": "added",
+    "text": "which include "
+   },
+   {
+    "op": "same",
+    "text": "single-item numerical rating scales, the Functional Assessment of Chronic Illness Therapy Fatigue scale, and the Bristol Rheumatoid Arthritis Fatigue Multi-Dimensional Questionnaire, which distinguishes physical fatigue, living with fatigue, cognition, and emotion. The usefulness of any instrument depends on its measurement properties. Reliability, content validity, construct validity, responsiveness, and interpretability should be demonstrated in the population in which the "
+   },
+   {
+    "op": "removed",
+    "text": "tool "
+   },
+   {
+    "op": "added",
+    "text": "instrument "
+   },
+   {
+    "op": "same",
+    "text": "will be used. Most questionnaires were developed in English, and direct translation "
+   },
+   {
+    "op": "removed",
+    "text": "alone cannot ensure that items retain their meaning in another "
+   },
+   {
+    "op": "added",
+    "text": "does not ensure that each item retains its intended meaning in a different "
+   },
+   {
+    "op": "same",
+    "text": "language or culture. Cross-cultural adaptation generally "
+   },
+   {
+    "op": "removed",
+    "text": "involves "
+   },
+   {
+    "op": "added",
+    "text": "includes "
+   },
+   {
+    "op": "same",
+    "text": "forward translation, synthesis, back translation, "
+   },
+   {
+    "op": "removed",
+    "text": "expert committee review, "
+   },
+   {
+    "op": "added",
+    "text": "review by an expert committee, "
+   },
+   {
+    "op": "same",
+    "text": "and cognitive interviewing with patients, "
+   },
+   {
+    "op": "removed",
+    "text": "followed by "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "psychometric testing of the adapted "
+   },
+   {
+    "op": "removed",
+    "text": "version. "
+   },
+   {
+    "op": "added",
+    "text": "version following these steps. "
+   },
+   {
+    "op": "same",
+    "text": "Differences in idiom, daily activities, and attitudes toward reporting symptoms may affect how items are understood and "
+   },
+   {
+    "op": "removed",
+    "text": "answered. "
+   },
+   {
+    "op": "added",
+    "text": "how responses are given. "
+   },
+   {
+    "op": "same",
+    "text": "Without careful adaptation, comparisons across countries and pooling of data in multinational trials "
+   },
+   {
+    "op": "removed",
+    "text": "may "
+   },
+   {
+    "op": "added",
+    "text": "can "
+   },
+   {
+    "op": "same",
+    "text": "be misleading. The aim of the present study was to translate and culturally adapt a multidimensional fatigue questionnaire and to evaluate "
+   },
+   {
+    "op": "removed",
+    "text": "its measurement properties "
+   },
+   {
+    "op": "added",
+    "text": "the measurement properties of this questionnaire "
+   },
+   {
+    "op": "same",
+    "text": "in patients with rheumatoid arthritis."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-018",
+  "level": "long",
+  "seconds": 5.4,
+  "numbers_ok": true,
+  "output": "Benign paroxysmal positional vertigo (BPPV) is the most common cause of episodic vertigo in adults and accounts for a substantial share of referrals to vestibular clinics. Benign paroxysmal positional vertigo is characterized by brief episodes of rotational vertigo that are triggered by changes in head position such as rolling over in bed or looking upward. Benign paroxysmal positional vertigo is thought to result from displaced otoconia, which are calcium carbonate crystals that normally reside in the utricle, which migrate into the semicircular canals and generate aberrant endolymph movement during head motion. The posterior semicircular canal is involved in the great majority of cases. Repositioning maneuvers are the mainstay of treatment and are intended to move displaced debris out of the affected canal by using a sequence of controlled head and body movements. The Epley maneuver and the Semont liberatory maneuver are the most widely studied repositioning maneuvers, and both have been shown in randomized trials to resolve symptoms in a majority of patients after one or two treatment sessions. Some clinicians have advocated home-based variants of repositioning maneuvers, which may be practical for patients who cannot attend repeated clinic visits. Despite the strength of the available evidence, reported success rates for repositioning maneuvers vary across studies. Variability arises from differences in diagnostic criteria, the timing of outcome assessment, and whether patients with lateral canal involvement or recurrent disease are included. The optimal number of repetitions for canalith repositioning procedures and the role of postmaneuver restrictions remain debated. Some investigators have questioned whether the apparent benefit of maneuvers exceeds that of sham procedures in every subgroup. This review summarizes evidence on the effectiveness of canalith repositioning procedures for posterior canal BPPV, with attention to outcomes reported in controlled studies and to factors that may influence treatment response. The purpose is to clarify the conditions in which repositioning procedures are most likely to succeed and to identify areas where further investigation is needed.",
+  "score_before": 62,
+  "score_after": 28,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Benign paroxysmal positional vertigo (BPPV) is the most common cause of episodic vertigo in adults and accounts for a substantial share of referrals to vestibular clinics. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "Benign paroxysmal positional vertigo "
+   },
+   {
+    "op": "same",
+    "text": "is characterized by brief episodes of rotational vertigo "
+   },
+   {
+    "op": "added",
+    "text": "that are "
+   },
+   {
+    "op": "same",
+    "text": "triggered by changes in head "
+   },
+   {
+    "op": "removed",
+    "text": "position, "
+   },
+   {
+    "op": "added",
+    "text": "position "
+   },
+   {
+    "op": "same",
+    "text": "such as rolling over in bed or looking upward. "
+   },
+   {
+    "op": "removed",
+    "text": "The condition "
+   },
+   {
+    "op": "added",
+    "text": "Benign paroxysmal positional vertigo "
+   },
+   {
+    "op": "same",
+    "text": "is thought to result from displaced otoconia, "
+   },
+   {
+    "op": "added",
+    "text": "which are "
+   },
+   {
+    "op": "same",
+    "text": "calcium carbonate crystals that normally reside in the utricle, which migrate into the semicircular canals and generate aberrant endolymph movement during head motion. The posterior semicircular canal is involved in the great majority of cases. Repositioning maneuvers are the mainstay of treatment and are "
+   },
+   {
+    "op": "removed",
+    "text": "designed to move the "
+   },
+   {
+    "op": "added",
+    "text": "intended to move "
+   },
+   {
+    "op": "same",
+    "text": "displaced debris out of the affected "
+   },
+   {
+    "op": "removed",
+    "text": "canal, typically through "
+   },
+   {
+    "op": "added",
+    "text": "canal by using "
+   },
+   {
+    "op": "same",
+    "text": "a sequence of controlled head and body movements. The Epley maneuver and the Semont liberatory maneuver are the most widely "
+   },
+   {
+    "op": "removed",
+    "text": "studied, "
+   },
+   {
+    "op": "added",
+    "text": "studied repositioning maneuvers, "
+   },
+   {
+    "op": "same",
+    "text": "and both have been shown in randomized trials to resolve symptoms in a majority of patients after one or two treatment sessions. Some clinicians have "
+   },
+   {
+    "op": "removed",
+    "text": "also advocated home-based variants, "
+   },
+   {
+    "op": "added",
+    "text": "advocated home-based variants of repositioning maneuvers, "
+   },
+   {
+    "op": "same",
+    "text": "which may be practical for patients who cannot attend repeated clinic visits. Despite the strength of the available evidence, reported success rates "
+   },
+   {
+    "op": "added",
+    "text": "for repositioning maneuvers "
+   },
+   {
+    "op": "same",
+    "text": "vary across studies. "
+   },
+   {
+    "op": "removed",
+    "text": "Differences "
+   },
+   {
+    "op": "added",
+    "text": "Variability arises from differences "
+   },
+   {
+    "op": "same",
+    "text": "in diagnostic criteria, the timing of outcome assessment, and "
+   },
+   {
+    "op": "removed",
+    "text": "the inclusion of "
+   },
+   {
+    "op": "added",
+    "text": "whether "
+   },
+   {
+    "op": "same",
+    "text": "patients with lateral canal involvement or recurrent disease "
+   },
+   {
+    "op": "removed",
+    "text": "all contribute to this variability. In addition, the "
+   },
+   {
+    "op": "added",
+    "text": "are included. The "
+   },
+   {
+    "op": "same",
+    "text": "optimal number of repetitions "
+   },
+   {
+    "op": "added",
+    "text": "for canalith repositioning procedures "
+   },
+   {
+    "op": "same",
+    "text": "and the role of postmaneuver restrictions remain debated. Some investigators have questioned whether the apparent benefit of maneuvers exceeds that of sham procedures in every subgroup. "
+   },
+   {
+    "op": "removed",
+    "text": "The present review summarizes the "
+   },
+   {
+    "op": "added",
+    "text": "This review summarizes "
+   },
+   {
+    "op": "same",
+    "text": "evidence on the effectiveness of canalith repositioning procedures for posterior canal BPPV, with attention to "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "outcomes reported in controlled studies and to factors that may influence treatment response. "
+   },
+   {
+    "op": "removed",
+    "text": "By consolidating these findings, we aim "
+   },
+   {
+    "op": "added",
+    "text": "The purpose is "
+   },
+   {
+    "op": "same",
+    "text": "to clarify the conditions "
+   },
+   {
+    "op": "removed",
+    "text": "under which repositioning is "
+   },
+   {
+    "op": "added",
+    "text": "in which repositioning procedures are "
+   },
+   {
+    "op": "same",
+    "text": "most likely to succeed and to identify areas where further investigation is needed."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-019",
+  "level": "long",
+  "seconds": 14.7,
+  "numbers_ok": true,
+  "output": "Multiple sclerosis is an immune-mediated disease of the central nervous system that is a leading cause of nontraumatic neurological disability in young adults. The course of multiple sclerosis is highly variable. A subset of patients experience an aggressive form of multiple sclerosis, which is marked by frequent relapses with incomplete recovery, numerous gadolinium-enhancing lesions, and rapid accumulation of disability within a few years of onset. Therapeutic options for multiple sclerosis have expanded considerably, but some patients with multiple sclerosis continue to have inflammatory activity despite receiving high-efficacy disease-modifying therapies. Autologous hematopoietic stem cell transplantation has emerged as a treatment option for this group of patients. The procedure consists of mobilization and collection of the patient’s own stem cells, administration of immunoablative conditioning chemotherapy, and reinfusion of the graft. The rationale for the procedure is to remove autoreactive lymphocytes and allow for the development of a newly reconstituted immune system with increased tolerance. Observational studies and randomized trials, including the MIST trial, have reported marked suppression of relapses and magnetic resonance imaging activity, with many patients maintaining no evidence of disease activity for several years. Some studies have shown sustained improvement in disability. The greatest benefit appears in younger patients who have short disease duration, active inflammation, and preserved ambulation, while outcomes in progressive disease without inflammatory activity are considerably less favorable. Safety remains a central concern. Transplant-related mortality has become substantially lower as a consequence of better patient selection and more experience in transplantation centers, with infections, infertility, and secondary autoimmunity continuing as important risks. Questions remain regarding the optimal conditioning regimen, the timing of transplantation, and its effectiveness relative to the most potent monoclonal antibodies. This article reviews the current evidence and addresses the role of transplantation in the management of aggressive multiple sclerosis.",
+  "score_before": 93,
+  "score_after": 53,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Multiple sclerosis is an immune-mediated disease of the central nervous system "
+   },
+   {
+    "op": "removed",
+    "text": "and "
+   },
+   {
+    "op": "added",
+    "text": "that is "
+   },
+   {
+    "op": "same",
+    "text": "a leading cause of nontraumatic neurological disability in young adults. "
+   },
+   {
+    "op": "removed",
+    "text": "Its course "
+   },
+   {
+    "op": "added",
+    "text": "The course of multiple sclerosis "
+   },
+   {
+    "op": "same",
+    "text": "is highly variable. A subset of patients experience an aggressive "
+   },
+   {
+    "op": "removed",
+    "text": "form, "
+   },
+   {
+    "op": "added",
+    "text": "form of multiple sclerosis, which is "
+   },
+   {
+    "op": "same",
+    "text": "marked by frequent relapses with incomplete recovery, numerous gadolinium-enhancing lesions, and rapid accumulation of disability within a few years of onset. "
+   },
+   {
+    "op": "removed",
+    "text": "Although the therapeutic options "
+   },
+   {
+    "op": "added",
+    "text": "Therapeutic options for multiple sclerosis "
+   },
+   {
+    "op": "same",
+    "text": "have expanded considerably, "
+   },
+   {
+    "op": "removed",
+    "text": "some of these patients "
+   },
+   {
+    "op": "added",
+    "text": "but some patients with multiple sclerosis "
+   },
+   {
+    "op": "same",
+    "text": "continue to have inflammatory activity despite "
+   },
+   {
+    "op": "added",
+    "text": "receiving "
+   },
+   {
+    "op": "same",
+    "text": "high-efficacy disease-modifying therapies. Autologous hematopoietic stem cell transplantation has emerged as a treatment option for this "
+   },
+   {
+    "op": "removed",
+    "text": "group. The procedure involves "
+   },
+   {
+    "op": "added",
+    "text": "group of patients. The procedure consists of "
+   },
+   {
+    "op": "same",
+    "text": "mobilization and collection of the "
+   },
+   {
+    "op": "removed",
+    "text": "patient's "
+   },
+   {
+    "op": "added",
+    "text": "patient’s "
+   },
+   {
+    "op": "same",
+    "text": "own stem cells, administration of immunoablative conditioning chemotherapy, and reinfusion of the graft. "
+   },
+   {
+    "op": "removed",
+    "text": "Its rationale is to eliminate "
+   },
+   {
+    "op": "added",
+    "text": "The rationale for the procedure is to remove "
+   },
+   {
+    "op": "same",
+    "text": "autoreactive lymphocytes and allow "
+   },
+   {
+    "op": "removed",
+    "text": "the reconstitution of a new and more tolerant immune repertoire. "
+   },
+   {
+    "op": "added",
+    "text": "for the development of a newly reconstituted immune system with increased tolerance. "
+   },
+   {
+    "op": "same",
+    "text": "Observational studies and randomized trials, including the MIST trial, have reported marked suppression of relapses and magnetic resonance imaging activity, with many patients maintaining no evidence of disease activity for several years. Some "
+   },
+   {
+    "op": "removed",
+    "text": "have also "
+   },
+   {
+    "op": "added",
+    "text": "studies have "
+   },
+   {
+    "op": "same",
+    "text": "shown sustained improvement in disability. The greatest benefit appears "
+   },
+   {
+    "op": "removed",
+    "text": "to occur "
+   },
+   {
+    "op": "same",
+    "text": "in younger patients "
+   },
+   {
+    "op": "removed",
+    "text": "with "
+   },
+   {
+    "op": "added",
+    "text": "who have "
+   },
+   {
+    "op": "same",
+    "text": "short disease duration, active inflammation, and preserved ambulation, "
+   },
+   {
+    "op": "removed",
+    "text": "whereas results "
+   },
+   {
+    "op": "added",
+    "text": "while outcomes "
+   },
+   {
+    "op": "same",
+    "text": "in progressive disease without inflammatory activity are considerably less favorable. Safety remains a central concern. Transplant-related mortality has "
+   },
+   {
+    "op": "removed",
+    "text": "declined substantially with "
+   },
+   {
+    "op": "added",
+    "text": "become substantially lower as a consequence of "
+   },
+   {
+    "op": "same",
+    "text": "better patient selection and "
+   },
+   {
+    "op": "removed",
+    "text": "center experience, but "
+   },
+   {
+    "op": "added",
+    "text": "more experience in transplantation centers, with "
+   },
+   {
+    "op": "same",
+    "text": "infections, infertility, and secondary autoimmunity "
+   },
+   {
+    "op": "removed",
+    "text": "remain "
+   },
+   {
+    "op": "added",
+    "text": "continuing as "
+   },
+   {
+    "op": "same",
+    "text": "important risks. Questions "
+   },
+   {
+    "op": "removed",
+    "text": "also persist "
+   },
+   {
+    "op": "added",
+    "text": "remain "
+   },
+   {
+    "op": "same",
+    "text": "regarding the optimal conditioning regimen, the timing of transplantation, and its effectiveness relative to the most potent monoclonal antibodies. This article reviews the current evidence and "
+   },
+   {
+    "op": "removed",
+    "text": "considers the place "
+   },
+   {
+    "op": "added",
+    "text": "addresses the role "
+   },
+   {
+    "op": "same",
+    "text": "of transplantation in the management of aggressive multiple sclerosis."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-020",
+  "level": "long",
+  "seconds": 7.6,
+  "numbers_ok": true,
+  "output": "Multiple sclerosis (MS) is traditionally classified into clinical subtypes that include relapsing-remitting multiple sclerosis (RRMS), secondary progressive multiple sclerosis (SPMS), and primary progressive multiple sclerosis (PPMS), which were developed to describe the observed course of the disease and have guided both prognosis and the selection of disease-modifying therapies. Evidence suggests that the boundaries between relapsing-remitting multiple sclerosis, secondary progressive multiple sclerosis, and primary progressive multiple sclerosis are less distinct than indicated by the classification, as patients frequently transition between categories over time and the pathological processes responsible for inflammation, demyelination, and neurodegeneration appear to be present across the entire spectrum. Histopathological studies and imaging studies have demonstrated that inflammatory lesions, cortical pathology, and diffuse axonal injury are present in patients with each subtype, although the relative contribution of each differs between subtypes. Progressive forms are characterized by a greater burden of chronic activity and slowly expanding lesions, but patients with relapsing forms may also accumulate disability through mechanisms that are independent of relapses. The overlap in pathological findings raises the question of whether the subtypes are distinct diseases or represent points along a continuum that is shaped by shared biological processes. This overlap also complicates the assessment of treatment efficacy. Disease-modifying therapies that reduce relapse rates and new lesions in relapsing patients with MS have shown inconsistent effects in progressive cohorts, and trials in progressive disease have often failed to demonstrate clinically meaningful slowing of disability. Differences in trial populations, outcome measures, and disease duration make direct comparisons difficult, and subgroup analyses sometimes yield conflicting results. In this review, the evidence for shared pathological mechanisms across MS subtypes is examined, with consideration of how these shared features influence the interpretation of treatment outcomes. The implications of this overlap for trial design and for the use of biomarkers to guide therapeutic decisions in individual patients with MS are also discussed.",
+  "score_before": 97,
+  "score_after": 20,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Multiple sclerosis (MS) is traditionally classified into clinical "
+   },
+   {
+    "op": "removed",
+    "text": "subtypes, including relapsing-remitting MS "
+   },
+   {
+    "op": "added",
+    "text": "subtypes that include relapsing-remitting multiple sclerosis "
+   },
+   {
+    "op": "same",
+    "text": "(RRMS), secondary progressive "
+   },
+   {
+    "op": "removed",
+    "text": "MS "
+   },
+   {
+    "op": "added",
+    "text": "multiple sclerosis "
+   },
+   {
+    "op": "same",
+    "text": "(SPMS), and primary progressive "
+   },
+   {
+    "op": "removed",
+    "text": "MS (PPMS). These categories "
+   },
+   {
+    "op": "added",
+    "text": "multiple sclerosis (PPMS), which "
+   },
+   {
+    "op": "same",
+    "text": "were developed to describe the observed course of the "
+   },
+   {
+    "op": "removed",
+    "text": "disease, and they "
+   },
+   {
+    "op": "added",
+    "text": "disease and "
+   },
+   {
+    "op": "same",
+    "text": "have guided both prognosis and the selection of disease-modifying therapies. "
+   },
+   {
+    "op": "removed",
+    "text": "However, growing evidence "
+   },
+   {
+    "op": "added",
+    "text": "Evidence "
+   },
+   {
+    "op": "same",
+    "text": "suggests that the boundaries between "
+   },
+   {
+    "op": "removed",
+    "text": "subtypes "
+   },
+   {
+    "op": "added",
+    "text": "relapsing-remitting multiple sclerosis, secondary progressive multiple sclerosis, and primary progressive multiple sclerosis "
+   },
+   {
+    "op": "same",
+    "text": "are less distinct than "
+   },
+   {
+    "op": "removed",
+    "text": "the classification implies. Patients often move "
+   },
+   {
+    "op": "added",
+    "text": "indicated by the classification, as patients frequently transition "
+   },
+   {
+    "op": "same",
+    "text": "between categories over "
+   },
+   {
+    "op": "removed",
+    "text": "time, "
+   },
+   {
+    "op": "added",
+    "text": "time "
+   },
+   {
+    "op": "same",
+    "text": "and the pathological processes "
+   },
+   {
+    "op": "removed",
+    "text": "that drive "
+   },
+   {
+    "op": "added",
+    "text": "responsible for "
+   },
+   {
+    "op": "same",
+    "text": "inflammation, demyelination, and neurodegeneration appear to "
+   },
+   {
+    "op": "removed",
+    "text": "coexist across the spectrum. Histopathological "
+   },
+   {
+    "op": "added",
+    "text": "be present across the entire spectrum. Histopathological studies "
+   },
+   {
+    "op": "same",
+    "text": "and imaging studies have "
+   },
+   {
+    "op": "removed",
+    "text": "shown "
+   },
+   {
+    "op": "added",
+    "text": "demonstrated "
+   },
+   {
+    "op": "same",
+    "text": "that inflammatory lesions, cortical pathology, and diffuse axonal injury are present in patients with each subtype, although "
+   },
+   {
+    "op": "removed",
+    "text": "their relative contribution differs. "
+   },
+   {
+    "op": "added",
+    "text": "the relative contribution of each differs between subtypes. "
+   },
+   {
+    "op": "same",
+    "text": "Progressive forms are "
+   },
+   {
+    "op": "removed",
+    "text": "associated with "
+   },
+   {
+    "op": "added",
+    "text": "characterized by "
+   },
+   {
+    "op": "same",
+    "text": "a greater burden of chronic activity and slowly expanding lesions, "
+   },
+   {
+    "op": "removed",
+    "text": "yet even relapsing patients may "
+   },
+   {
+    "op": "added",
+    "text": "but patients with relapsing forms may also "
+   },
+   {
+    "op": "same",
+    "text": "accumulate disability through mechanisms that are independent of relapses. "
+   },
+   {
+    "op": "removed",
+    "text": "This overlap raises questions about "
+   },
+   {
+    "op": "added",
+    "text": "The overlap in pathological findings raises the question of "
+   },
+   {
+    "op": "same",
+    "text": "whether the subtypes "
+   },
+   {
+    "op": "removed",
+    "text": "represent "
+   },
+   {
+    "op": "added",
+    "text": "are "
+   },
+   {
+    "op": "same",
+    "text": "distinct diseases or "
+   },
+   {
+    "op": "added",
+    "text": "represent "
+   },
+   {
+    "op": "same",
+    "text": "points along a continuum "
+   },
+   {
+    "op": "added",
+    "text": "that is "
+   },
+   {
+    "op": "same",
+    "text": "shaped by shared biological processes. "
+   },
+   {
+    "op": "removed",
+    "text": "The same overlap "
+   },
+   {
+    "op": "added",
+    "text": "This overlap also "
+   },
+   {
+    "op": "same",
+    "text": "complicates the assessment of treatment efficacy. Disease-modifying therapies that reduce relapse rates and new lesions in relapsing patients "
+   },
+   {
+    "op": "added",
+    "text": "with MS "
+   },
+   {
+    "op": "same",
+    "text": "have shown inconsistent effects in progressive cohorts, and trials in progressive disease have often failed to demonstrate clinically meaningful slowing of disability. Differences in trial populations, outcome measures, and disease duration make direct comparisons difficult, and subgroup analyses sometimes yield conflicting results. In this review, "
+   },
+   {
+    "op": "removed",
+    "text": "we examine "
+   },
+   {
+    "op": "same",
+    "text": "the evidence for shared pathological mechanisms across MS subtypes "
+   },
+   {
+    "op": "removed",
+    "text": "and consider "
+   },
+   {
+    "op": "added",
+    "text": "is examined, with consideration of "
+   },
+   {
+    "op": "same",
+    "text": "how these shared features influence the interpretation of treatment outcomes. "
+   },
+   {
+    "op": "removed",
+    "text": "We also discuss the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "implications of this overlap for trial design and for the use of biomarkers to guide therapeutic decisions in individual "
+   },
+   {
+    "op": "removed",
+    "text": "patients. "
+   },
+   {
+    "op": "added",
+    "text": "patients with MS are also discussed. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-021",
+  "level": "long",
+  "seconds": 15.9,
+  "numbers_ok": true,
+  "output": "Plantar fasciitis is one of the most common causes of heel pain in adults and accounts for a large number of visits to primary care physicians, podiatrists, and orthopedic surgeons each year. Approximately one in ten people are estimated to experience plantar fasciitis during their lifetime, with peak incidence reported between 40 and 60 years of age. The plantar fascia is a thick band of connective tissue that originates at the medial tubercle of the calcaneus and extends to the toes, serving to support the longitudinal arch and assist in absorbing load during walking and running. Although the name suggests an inflammatory process, histological studies have demonstrated collagen disorganization, fibroblast proliferation, and degenerative change with a small number of inflammatory cells. For this reason, many authors use the term plantar fasciopathy. The condition is generally attributed to repetitive mechanical overload that causes microtears near the calcaneal insertion. Obesity, prolonged standing, running, limited ankle dorsiflexion, tight calf muscles, flat feet, high-arched feet, and unsupportive footwear are recognized risk factors. Heel spurs are frequently observed on radiographs, but heel spurs are also common in individuals without symptoms and are not considered the primary source of pain. The typical presentation is sharp pain at the inferomedial heel that is worst with the first steps in the morning or after a period of rest, which often eases with activity and then returns after prolonged weight bearing. Examination usually reveals tenderness over the medial calcaneal tubercle, and pain may be reproduced by passive dorsiflexion of the toes. The diagnosis is primarily clinical, with imaging reserved for atypical or persistent cases. Most patients improve within a year with conservative management. First-line treatment consists of activity modification, stretching exercises for the plantar fascia and calf, strengthening exercises, use of supportive footwear or orthoses, application of ice, and short-term use of nonsteroidal anti-inflammatory drugs. Night splints and physical therapy may be added. For refractory symptoms, corticosteroid injection offers short-term relief but carries a risk of fascial rupture and fat pad atrophy, and other options include extracorporeal shock wave therapy and platelet-rich plasma injection. Surgical release is reserved for the small minority whose symptoms persist despite at least six to twelve months of treatment. The comparative effectiveness of these interventions is unsettled in the literature, which supports the need for additional study.",
+  "score_before": 77,
+  "score_after": 58,
+  "iterations": 2,
+  "blocks_total": 5,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Plantar fasciitis is one of the most common causes of heel pain in adults and accounts for a large number of visits to primary care physicians, podiatrists, and orthopedic surgeons each year. "
+   },
+   {
+    "op": "removed",
+    "text": "It is estimated that about "
+   },
+   {
+    "op": "added",
+    "text": "Approximately "
+   },
+   {
+    "op": "same",
+    "text": "one in ten people "
+   },
+   {
+    "op": "removed",
+    "text": "will experience it "
+   },
+   {
+    "op": "added",
+    "text": "are estimated to experience plantar fasciitis "
+   },
+   {
+    "op": "same",
+    "text": "during their lifetime, with "
+   },
+   {
+    "op": "removed",
+    "text": "a peak incidence "
+   },
+   {
+    "op": "added",
+    "text": "peak incidence reported "
+   },
+   {
+    "op": "same",
+    "text": "between 40 and 60 years of age. The plantar fascia is a thick band of connective tissue that originates at the medial tubercle of the calcaneus and extends to the toes, "
+   },
+   {
+    "op": "removed",
+    "text": "where it supports "
+   },
+   {
+    "op": "added",
+    "text": "serving to support "
+   },
+   {
+    "op": "same",
+    "text": "the longitudinal arch and "
+   },
+   {
+    "op": "removed",
+    "text": "helps absorb "
+   },
+   {
+    "op": "added",
+    "text": "assist in absorbing "
+   },
+   {
+    "op": "same",
+    "text": "load during walking and running. Although the name "
+   },
+   {
+    "op": "removed",
+    "text": "implies "
+   },
+   {
+    "op": "added",
+    "text": "suggests "
+   },
+   {
+    "op": "same",
+    "text": "an inflammatory process, histological studies have "
+   },
+   {
+    "op": "removed",
+    "text": "shown "
+   },
+   {
+    "op": "added",
+    "text": "demonstrated "
+   },
+   {
+    "op": "same",
+    "text": "collagen disorganization, fibroblast proliferation, and degenerative change with "
+   },
+   {
+    "op": "removed",
+    "text": "few "
+   },
+   {
+    "op": "added",
+    "text": "a small number of "
+   },
+   {
+    "op": "same",
+    "text": "inflammatory cells. For this reason, many authors "
+   },
+   {
+    "op": "removed",
+    "text": "prefer "
+   },
+   {
+    "op": "added",
+    "text": "use "
+   },
+   {
+    "op": "same",
+    "text": "the term plantar fasciopathy. The condition is generally attributed to repetitive mechanical overload that "
+   },
+   {
+    "op": "removed",
+    "text": "produces "
+   },
+   {
+    "op": "added",
+    "text": "causes "
+   },
+   {
+    "op": "same",
+    "text": "microtears near the calcaneal insertion. "
+   },
+   {
+    "op": "removed",
+    "text": "Recognized risk factors include obesity, "
+   },
+   {
+    "op": "added",
+    "text": "Obesity, "
+   },
+   {
+    "op": "same",
+    "text": "prolonged standing, running, limited ankle dorsiflexion, tight calf muscles, flat "
+   },
+   {
+    "op": "removed",
+    "text": "or "
+   },
+   {
+    "op": "added",
+    "text": "feet, "
+   },
+   {
+    "op": "same",
+    "text": "high-arched feet, and unsupportive "
+   },
+   {
+    "op": "removed",
+    "text": "footwear. "
+   },
+   {
+    "op": "added",
+    "text": "footwear are recognized risk factors. "
+   },
+   {
+    "op": "same",
+    "text": "Heel spurs are frequently "
+   },
+   {
+    "op": "removed",
+    "text": "seen on radiographs but "
+   },
+   {
+    "op": "added",
+    "text": "observed on radiographs, but heel spurs "
+   },
+   {
+    "op": "same",
+    "text": "are also common in "
+   },
+   {
+    "op": "removed",
+    "text": "people "
+   },
+   {
+    "op": "added",
+    "text": "individuals "
+   },
+   {
+    "op": "same",
+    "text": "without symptoms and are not considered the primary source of pain. The typical presentation is "
+   },
+   {
+    "op": "removed",
+    "text": "a "
+   },
+   {
+    "op": "same",
+    "text": "sharp pain at the inferomedial heel that is worst with the first steps in the morning or after a period of "
+   },
+   {
+    "op": "removed",
+    "text": "rest. It "
+   },
+   {
+    "op": "added",
+    "text": "rest, which "
+   },
+   {
+    "op": "same",
+    "text": "often eases with "
+   },
+   {
+    "op": "removed",
+    "text": "activity, only to return "
+   },
+   {
+    "op": "added",
+    "text": "activity and then returns "
+   },
+   {
+    "op": "same",
+    "text": "after prolonged weight bearing. Examination usually reveals tenderness over the medial calcaneal tubercle, and pain may be reproduced by passive dorsiflexion of the toes. The diagnosis is primarily clinical, "
+   },
+   {
+    "op": "removed",
+    "text": "and imaging is "
+   },
+   {
+    "op": "added",
+    "text": "with imaging "
+   },
+   {
+    "op": "same",
+    "text": "reserved for atypical or persistent cases. Most patients improve within a year with conservative management. First-line "
+   },
+   {
+    "op": "removed",
+    "text": "measures include "
+   },
+   {
+    "op": "added",
+    "text": "treatment consists of "
+   },
+   {
+    "op": "same",
+    "text": "activity modification, stretching "
+   },
+   {
+    "op": "removed",
+    "text": "of "
+   },
+   {
+    "op": "added",
+    "text": "exercises for "
+   },
+   {
+    "op": "same",
+    "text": "the plantar fascia and calf, strengthening exercises, "
+   },
+   {
+    "op": "removed",
+    "text": "supportive shoes or orthoses, ice, and short courses "
+   },
+   {
+    "op": "added",
+    "text": "use of supportive footwear or orthoses, application of ice, and short-term use "
+   },
+   {
+    "op": "same",
+    "text": "of nonsteroidal anti-inflammatory drugs. Night splints and physical therapy may be added. For refractory symptoms, "
+   },
+   {
+    "op": "removed",
+    "text": "options include corticosteroid injection, which "
+   },
+   {
+    "op": "added",
+    "text": "corticosteroid injection "
+   },
+   {
+    "op": "same",
+    "text": "offers short-term relief but carries a risk of fascial rupture and fat pad atrophy, "
+   },
+   {
+    "op": "added",
+    "text": "and other options include "
+   },
+   {
+    "op": "same",
+    "text": "extracorporeal shock wave "
+   },
+   {
+    "op": "removed",
+    "text": "therapy, "
+   },
+   {
+    "op": "added",
+    "text": "therapy "
+   },
+   {
+    "op": "same",
+    "text": "and platelet-rich plasma injection. Surgical release is reserved for the small minority whose symptoms persist despite at least six to twelve months of treatment. The comparative effectiveness of these interventions "
+   },
+   {
+    "op": "removed",
+    "text": "remains debated, which justifies further investigation. "
+   },
+   {
+    "op": "added",
+    "text": "is unsettled in the literature, which supports the need for additional study. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-022",
+  "level": "long",
+  "seconds": 12.0,
+  "numbers_ok": true,
+  "output": "Hypertension is highly prevalent among patients with chronic kidney disease (CKD), and hypertension is both a cause and a consequence of declining renal function in patients with CKD. Elevated arterial pressure accelerates glomerular injury and nephron loss, while reduced renal clearance in CKD promotes sodium retention and activation of the renin-angiotensin-aldosterone system. Achieving adequate blood pressure control is central to slowing CKD progression and reducing cardiovascular morbidity, which is the leading cause of death in patients with CKD. A large proportion of patients with CKD do not reach recommended blood pressure targets, and blood pressure control rates decline as kidney function worsens. Several factors contribute to the difficulty of managing blood pressure in this group. Volume overload, which is common in advanced disease, can be refractory to standard antihypertensive agents, and the pharmacokinetics of many drugs change as glomerular filtration declines. Patients often take multiple medications, which increases the risk of adverse effects, hyperkalemia, and nonadherence. Clinicians may be reluctant to intensify therapy because of concern about acute kidney injury or hypotension, particularly in older patients with frailty. Guidelines have recommended renin-angiotensin system blockade as first-line therapy in proteinuric CKD, but the evidence for lower systolic targets has been mixed. Large trials have reported benefit from intensive control in some subgroups and little advantage or increased harm in others. Differences in measurement technique, including office readings and ambulatory readings, complicate the interpretation of published results and the application of targets in routine care. This article reviews the current evidence on the management of hypertension in patients with CKD. The article discusses barriers to effective control, the role of pharmacologic strategies and nonpharmacologic strategies, and the challenges that clinicians encounter when balancing the benefits of tighter control with the risks of renal complications and electrolyte complications.",
+  "score_before": 53,
+  "score_after": 11,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Hypertension is highly prevalent among patients with chronic kidney disease (CKD), and "
+   },
+   {
+    "op": "removed",
+    "text": "it "
+   },
+   {
+    "op": "added",
+    "text": "hypertension "
+   },
+   {
+    "op": "same",
+    "text": "is both a cause and a consequence of declining renal "
+   },
+   {
+    "op": "removed",
+    "text": "function. "
+   },
+   {
+    "op": "added",
+    "text": "function in patients with CKD. "
+   },
+   {
+    "op": "same",
+    "text": "Elevated arterial pressure accelerates glomerular injury and nephron loss, while reduced renal clearance "
+   },
+   {
+    "op": "added",
+    "text": "in CKD "
+   },
+   {
+    "op": "same",
+    "text": "promotes sodium retention and activation of the renin-angiotensin-aldosterone system. Achieving adequate blood pressure control is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore "
+   },
+   {
+    "op": "same",
+    "text": "central to slowing CKD progression and reducing cardiovascular morbidity, which is the leading cause of death in "
+   },
+   {
+    "op": "removed",
+    "text": "this population. Despite this, a "
+   },
+   {
+    "op": "added",
+    "text": "patients with CKD. A "
+   },
+   {
+    "op": "same",
+    "text": "large proportion of patients with CKD do not reach recommended "
+   },
+   {
+    "op": "removed",
+    "text": "targets, and "
+   },
+   {
+    "op": "added",
+    "text": "blood pressure targets, and blood pressure "
+   },
+   {
+    "op": "same",
+    "text": "control rates decline as kidney function worsens. Several factors contribute to the difficulty of managing blood pressure in this group. Volume overload, which is common in advanced disease, can be refractory to standard antihypertensive agents, and the pharmacokinetics of many drugs change as glomerular filtration declines. Patients often take multiple medications, which increases the risk of adverse effects, hyperkalemia, and nonadherence. Clinicians may "
+   },
+   {
+    "op": "removed",
+    "text": "also "
+   },
+   {
+    "op": "same",
+    "text": "be reluctant to intensify therapy because of concern about acute kidney injury or hypotension, particularly in older patients with frailty. Guidelines have recommended renin-angiotensin system blockade as first-line therapy in proteinuric CKD, but the evidence for lower systolic targets has been mixed. Large trials have reported benefit from intensive control in some subgroups and little advantage or increased harm in others. Differences in measurement technique, including office "
+   },
+   {
+    "op": "removed",
+    "text": "versus ambulatory readings, further "
+   },
+   {
+    "op": "added",
+    "text": "readings and ambulatory readings, "
+   },
+   {
+    "op": "same",
+    "text": "complicate the interpretation of published results and the application of targets in routine care. This article reviews the current evidence on the management of hypertension in patients with CKD. "
+   },
+   {
+    "op": "removed",
+    "text": "We focus on the "
+   },
+   {
+    "op": "added",
+    "text": "The article discusses "
+   },
+   {
+    "op": "same",
+    "text": "barriers to effective control, the role of pharmacologic "
+   },
+   {
+    "op": "added",
+    "text": "strategies "
+   },
+   {
+    "op": "same",
+    "text": "and nonpharmacologic strategies, and the challenges that clinicians "
+   },
+   {
+    "op": "removed",
+    "text": "face "
+   },
+   {
+    "op": "added",
+    "text": "encounter "
+   },
+   {
+    "op": "same",
+    "text": "when balancing the benefits of tighter control "
+   },
+   {
+    "op": "removed",
+    "text": "against "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "the risks of renal "
+   },
+   {
+    "op": "added",
+    "text": "complications "
+   },
+   {
+    "op": "same",
+    "text": "and electrolyte complications."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-023",
+  "level": "long",
+  "seconds": 4.7,
+  "numbers_ok": true,
+  "output": "The lumbar intervertebral discs are fibrocartilaginous structures that are located between adjacent vertebral bodies and contribute a considerable proportion of the height of the lower spine. Each lumbar intervertebral disc has three closely integrated components. The central nucleus pulposus is a gelatinous tissue that contains a high concentration of proteoglycans and water. The nucleus pulposus is surrounded by the annulus fibrosus, which is composed of a series of concentric lamellae in which collagen fibers are oriented obliquely and alternate in direction in each successive lamella. Thin cartilaginous endplates are present above and below each lumbar intervertebral disc and separate the disc from the adjacent vertebral bone. The structural arrangement of the nucleus pulposus, annulus fibrosus, and cartilaginous endplates allows each lumbar intervertebral disc to transmit and distribute compressive loads while allowing flexion, extension, lateral bending, and a limited degree of rotation in the lumbar spine. When the nucleus is hydrated and subjected to load, it generates hydrostatic pressure that is contained by tension in the annular fibers. The adult disc is the largest avascular structure in the body, and the cells of the disc rely on diffusion, primarily through the endplates, for the supply of oxygen and glucose and the removal of lactate. Innervation is usually limited to the outer annulus. These anatomical and physiological characteristics account for the limited reparative capacity of the disc tissue. With aging and degeneration, the proteoglycan content of the nucleus decreases, water content in the nucleus falls, disc height is reduced, and fissures form in the annulus. Damage to the endplate, genetic predisposition, mechanical loading, obesity, and smoking may all accelerate the degenerative process. The clinical consequences of disc degeneration are substantial. Disc degeneration is associated with low back pain, which is a leading cause of disability worldwide, and displacement of disc material may compress nerve roots and produce radiculopathy, most often at L4-L5 and L5-S1. Ingrowth of nerves and blood vessels into damaged tissue, together with inflammatory mediators, is thought to contribute to discogenic pain. Degenerative findings on imaging are common in people without symptoms, which means the relationship between structural changes and pain is not straightforward. A thorough understanding of disc anatomy and biomechanics is necessary for accurate diagnosis and for the development of effective conservative, surgical, and regenerative treatments.",
+  "score_before": 61,
+  "score_after": 6,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The lumbar intervertebral discs are fibrocartilaginous structures that "
+   },
+   {
+    "op": "removed",
+    "text": "lie "
+   },
+   {
+    "op": "added",
+    "text": "are located "
+   },
+   {
+    "op": "same",
+    "text": "between adjacent vertebral bodies and "
+   },
+   {
+    "op": "removed",
+    "text": "make up a considerable part "
+   },
+   {
+    "op": "added",
+    "text": "contribute a considerable proportion "
+   },
+   {
+    "op": "same",
+    "text": "of the height of the lower spine. Each "
+   },
+   {
+    "op": "removed",
+    "text": "disc consists of "
+   },
+   {
+    "op": "added",
+    "text": "lumbar intervertebral disc has "
+   },
+   {
+    "op": "same",
+    "text": "three closely integrated components. The central nucleus pulposus is a gelatinous tissue "
+   },
+   {
+    "op": "removed",
+    "text": "rich in "
+   },
+   {
+    "op": "added",
+    "text": "that contains a high concentration of "
+   },
+   {
+    "op": "same",
+    "text": "proteoglycans and water. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "The nucleus pulposus "
+   },
+   {
+    "op": "same",
+    "text": "is surrounded by the annulus fibrosus, "
+   },
+   {
+    "op": "added",
+    "text": "which is composed of "
+   },
+   {
+    "op": "same",
+    "text": "a series of concentric lamellae in which collagen fibers "
+   },
+   {
+    "op": "removed",
+    "text": "run obliquely in alternating directions. Above and below, thin cartilaginous endplates "
+   },
+   {
+    "op": "added",
+    "text": "are oriented obliquely and alternate in direction in each successive lamella. Thin cartilaginous endplates are present above and below each lumbar intervertebral disc and "
+   },
+   {
+    "op": "same",
+    "text": "separate the disc from the "
+   },
+   {
+    "op": "removed",
+    "text": "vertebral bone. This arrangement allows the "
+   },
+   {
+    "op": "added",
+    "text": "adjacent vertebral bone. The structural arrangement of the nucleus pulposus, annulus fibrosus, and cartilaginous endplates allows each lumbar intervertebral "
+   },
+   {
+    "op": "same",
+    "text": "disc to transmit and distribute compressive loads while "
+   },
+   {
+    "op": "removed",
+    "text": "permitting "
+   },
+   {
+    "op": "added",
+    "text": "allowing "
+   },
+   {
+    "op": "same",
+    "text": "flexion, extension, lateral bending, and a limited degree of "
+   },
+   {
+    "op": "removed",
+    "text": "rotation. Under load, the hydrated nucleus "
+   },
+   {
+    "op": "added",
+    "text": "rotation in the lumbar spine. When the nucleus is hydrated and subjected to load, it "
+   },
+   {
+    "op": "same",
+    "text": "generates hydrostatic pressure that is contained by tension in the annular fibers. The adult disc is the largest avascular structure in the "
+   },
+   {
+    "op": "removed",
+    "text": "body. Its cells depend on diffusion, mainly "
+   },
+   {
+    "op": "added",
+    "text": "body, and the cells of the disc rely on diffusion, primarily "
+   },
+   {
+    "op": "same",
+    "text": "through the endplates, for the supply of oxygen and glucose and the removal of lactate. Innervation is "
+   },
+   {
+    "op": "removed",
+    "text": "normally confined "
+   },
+   {
+    "op": "added",
+    "text": "usually limited "
+   },
+   {
+    "op": "same",
+    "text": "to the outer annulus. These "
+   },
+   {
+    "op": "removed",
+    "text": "features help to explain the limited "
+   },
+   {
+    "op": "added",
+    "text": "anatomical and physiological characteristics account for the limited reparative "
+   },
+   {
+    "op": "same",
+    "text": "capacity of the "
+   },
+   {
+    "op": "removed",
+    "text": "tissue to repair itself. "
+   },
+   {
+    "op": "added",
+    "text": "disc tissue. "
+   },
+   {
+    "op": "same",
+    "text": "With aging and degeneration, "
+   },
+   {
+    "op": "removed",
+    "text": "proteoglycan content falls, the nucleus loses water, disc height decreases, and fissures develop "
+   },
+   {
+    "op": "added",
+    "text": "the proteoglycan content of the nucleus decreases, water content in the nucleus falls, disc height is reduced, and fissures form "
+   },
+   {
+    "op": "same",
+    "text": "in the annulus. "
+   },
+   {
+    "op": "removed",
+    "text": "Endplate damage, "
+   },
+   {
+    "op": "added",
+    "text": "Damage to the endplate, "
+   },
+   {
+    "op": "same",
+    "text": "genetic predisposition, mechanical loading, obesity, and smoking may all accelerate "
+   },
+   {
+    "op": "removed",
+    "text": "this "
+   },
+   {
+    "op": "added",
+    "text": "the degenerative "
+   },
+   {
+    "op": "same",
+    "text": "process. The clinical consequences "
+   },
+   {
+    "op": "added",
+    "text": "of disc degeneration "
+   },
+   {
+    "op": "same",
+    "text": "are substantial. Disc degeneration is associated with low back pain, "
+   },
+   {
+    "op": "added",
+    "text": "which is "
+   },
+   {
+    "op": "same",
+    "text": "a leading cause of disability worldwide, and displacement of disc material may compress nerve roots and produce radiculopathy, most often at L4-L5 and L5-S1. Ingrowth of nerves and blood vessels into damaged tissue, together with inflammatory mediators, is thought to contribute to discogenic pain. "
+   },
+   {
+    "op": "removed",
+    "text": "However, degenerative findings are common on imaging "
+   },
+   {
+    "op": "added",
+    "text": "Degenerative findings on imaging are common "
+   },
+   {
+    "op": "same",
+    "text": "in people without symptoms, "
+   },
+   {
+    "op": "removed",
+    "text": "so "
+   },
+   {
+    "op": "added",
+    "text": "which means "
+   },
+   {
+    "op": "same",
+    "text": "the relationship between "
+   },
+   {
+    "op": "removed",
+    "text": "structure "
+   },
+   {
+    "op": "added",
+    "text": "structural changes "
+   },
+   {
+    "op": "same",
+    "text": "and pain is not straightforward. A thorough understanding of disc anatomy and biomechanics is "
+   },
+   {
+    "op": "removed",
+    "text": "therefore essential "
+   },
+   {
+    "op": "added",
+    "text": "necessary "
+   },
+   {
+    "op": "same",
+    "text": "for accurate diagnosis and for the development of effective conservative, surgical, and regenerative treatments."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hoc-024",
+  "level": "long",
+  "seconds": 9.4,
+  "numbers_ok": true,
+  "output": "Rheumatoid arthritis (RA) is a chronic systemic autoimmune disease characterized by persistent synovial inflammation, progressive erosion of cartilage and bone, and frequent extra-articular manifestations. The pathogenesis of rheumatoid arthritis involves innate immune responses and adaptive immune responses. Antigen-presenting cells present in the synovium activate CD4 T helper cells, with a predominance of Th1 and Th17 subsets, which subsequently promote B cells to generate autoantibodies such as rheumatoid factor and anti-citrullinated protein antibodies (ACPA). Proinflammatory cytokines that include tumor necrosis factor alpha, interleukin-6, and interleukin-1 maintain the inflammatory state and induce the activation of fibroblast-like synoviocytes and osteoclasts. Genetic factors contribute substantially to disease susceptibility, as evidenced by heritability estimates from twin studies that are considerable. The most pronounced genetic association found to date is located in the major histocompatibility complex at the HLA-DRB1 locus. Alleles that encode the shared epitope, which is a conserved amino acid sequence in the third hypervariable region of the DRB1 molecule, are associated with an increased risk of seropositive disease as well as with more severe radiographic progression. The shared epitope is thought to influence peptide binding and the presentation of citrullinated self-antigens to autoreactive T cells. Beyond HLA-DRB1, genome-wide association studies have identified several non-HLA loci that are involved in T cell signaling, B cell function, and regulation of innate immunity. Many of these genetic variants are also present in other autoimmune diseases, which suggests that there are common mechanisms of immune dysregulation. Interactions between genes and environmental exposures, particularly cigarette smoking, further alter risk, and the combination of genetic susceptibility with specific environmental exposures appears to be important for the development of ACPA-positive disease. This article reviews the immunological mechanisms involved in rheumatoid arthritis and addresses the genetic susceptibility conferred by particular HLA alleles along with the implications of these findings for understanding disease heterogeneity and pathogenesis.",
+  "score_before": 74,
+  "score_after": 21,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Rheumatoid arthritis (RA) is a chronic systemic autoimmune disease characterized by persistent synovial inflammation, progressive erosion of cartilage and bone, and frequent extra-articular manifestations. "
+   },
+   {
+    "op": "removed",
+    "text": "Its pathogenesis involves a complex interplay between innate "
+   },
+   {
+    "op": "added",
+    "text": "The pathogenesis of rheumatoid arthritis involves innate immune responses "
+   },
+   {
+    "op": "same",
+    "text": "and adaptive immune responses. Antigen-presenting cells "
+   },
+   {
+    "op": "added",
+    "text": "present "
+   },
+   {
+    "op": "same",
+    "text": "in the synovium activate CD4 T helper cells, "
+   },
+   {
+    "op": "removed",
+    "text": "particularly "
+   },
+   {
+    "op": "added",
+    "text": "with a predominance of "
+   },
+   {
+    "op": "same",
+    "text": "Th1 and Th17 subsets, which "
+   },
+   {
+    "op": "removed",
+    "text": "in turn stimulate "
+   },
+   {
+    "op": "added",
+    "text": "subsequently promote "
+   },
+   {
+    "op": "same",
+    "text": "B cells to "
+   },
+   {
+    "op": "removed",
+    "text": "produce autoantibodies, including "
+   },
+   {
+    "op": "added",
+    "text": "generate autoantibodies such as "
+   },
+   {
+    "op": "same",
+    "text": "rheumatoid factor and anti-citrullinated protein antibodies (ACPA). Proinflammatory cytokines "
+   },
+   {
+    "op": "removed",
+    "text": "such as "
+   },
+   {
+    "op": "added",
+    "text": "that include "
+   },
+   {
+    "op": "same",
+    "text": "tumor necrosis factor alpha, interleukin-6, and interleukin-1 "
+   },
+   {
+    "op": "removed",
+    "text": "then sustain the inflammatory milieu and drive "
+   },
+   {
+    "op": "added",
+    "text": "maintain the inflammatory state and induce the "
+   },
+   {
+    "op": "same",
+    "text": "activation of fibroblast-like synoviocytes and osteoclasts. Genetic factors contribute substantially to disease susceptibility, "
+   },
+   {
+    "op": "removed",
+    "text": "and "
+   },
+   {
+    "op": "added",
+    "text": "as evidenced by "
+   },
+   {
+    "op": "same",
+    "text": "heritability estimates from twin studies "
+   },
+   {
+    "op": "added",
+    "text": "that "
+   },
+   {
+    "op": "same",
+    "text": "are considerable. The "
+   },
+   {
+    "op": "removed",
+    "text": "strongest genetic association identified to date lies within "
+   },
+   {
+    "op": "added",
+    "text": "most pronounced genetic association found to date is located in "
+   },
+   {
+    "op": "same",
+    "text": "the major histocompatibility "
+   },
+   {
+    "op": "removed",
+    "text": "complex, specifically "
+   },
+   {
+    "op": "added",
+    "text": "complex at "
+   },
+   {
+    "op": "same",
+    "text": "the HLA-DRB1 locus. Alleles "
+   },
+   {
+    "op": "removed",
+    "text": "encoding the so-called shared epitope, "
+   },
+   {
+    "op": "added",
+    "text": "that encode the shared epitope, which is "
+   },
+   {
+    "op": "same",
+    "text": "a conserved amino acid sequence in the third hypervariable region of the DRB1 molecule, are associated with an increased risk of seropositive disease "
+   },
+   {
+    "op": "removed",
+    "text": "and "
+   },
+   {
+    "op": "added",
+    "text": "as well as "
+   },
+   {
+    "op": "same",
+    "text": "with more severe radiographic progression. The shared epitope is thought to influence peptide binding and the presentation of citrullinated self-antigens to autoreactive T cells. Beyond HLA-DRB1, genome-wide association studies have identified "
+   },
+   {
+    "op": "removed",
+    "text": "numerous non-HLA loci "
+   },
+   {
+    "op": "added",
+    "text": "several non-HLA loci that are "
+   },
+   {
+    "op": "same",
+    "text": "involved in T cell signaling, B cell function, and "
+   },
+   {
+    "op": "removed",
+    "text": "innate immune regulation. "
+   },
+   {
+    "op": "added",
+    "text": "regulation of innate immunity. "
+   },
+   {
+    "op": "same",
+    "text": "Many of these "
+   },
+   {
+    "op": "removed",
+    "text": "variants are shared with "
+   },
+   {
+    "op": "added",
+    "text": "genetic variants are also present in "
+   },
+   {
+    "op": "same",
+    "text": "other autoimmune diseases, "
+   },
+   {
+    "op": "removed",
+    "text": "suggesting common pathways "
+   },
+   {
+    "op": "added",
+    "text": "which suggests that there are common mechanisms "
+   },
+   {
+    "op": "same",
+    "text": "of immune dysregulation. "
+   },
+   {
+    "op": "removed",
+    "text": "Gene-environment interactions, particularly with "
+   },
+   {
+    "op": "added",
+    "text": "Interactions between genes and environmental exposures, particularly "
+   },
+   {
+    "op": "same",
+    "text": "cigarette smoking, further "
+   },
+   {
+    "op": "removed",
+    "text": "modify "
+   },
+   {
+    "op": "added",
+    "text": "alter "
+   },
+   {
+    "op": "same",
+    "text": "risk, and the combination of genetic susceptibility "
+   },
+   {
+    "op": "removed",
+    "text": "and environmental exposure "
+   },
+   {
+    "op": "added",
+    "text": "with specific environmental exposures "
+   },
+   {
+    "op": "same",
+    "text": "appears to be important "
+   },
+   {
+    "op": "removed",
+    "text": "in triggering "
+   },
+   {
+    "op": "added",
+    "text": "for "
+   },
+   {
+    "op": "same",
+    "text": "the development of ACPA-positive disease. This article reviews the immunological mechanisms "
+   },
+   {
+    "op": "removed",
+    "text": "underlying rheumatoid arthritis, with emphasis on "
+   },
+   {
+    "op": "added",
+    "text": "involved in rheumatoid arthritis and addresses "
+   },
+   {
+    "op": "same",
+    "text": "the genetic susceptibility conferred by "
+   },
+   {
+    "op": "removed",
+    "text": "specific HLA alleles and on how these findings inform our understanding of "
+   },
+   {
+    "op": "added",
+    "text": "particular HLA alleles along with the implications of these findings for understanding "
+   },
+   {
+    "op": "same",
+    "text": "disease heterogeneity and pathogenesis."
+   }
+  ],
+  "warnings": []
+ }
+]

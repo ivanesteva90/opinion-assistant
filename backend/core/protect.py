@@ -1,49 +1,33 @@
+"""Swaps fragments that must survive word for word for tokens such as [[P0]]."""
 import re
 from typing import Dict, Tuple
 
-PLACEHOLDER = "[[P{}]]"
-
-RE_CODEBLOCK = re.compile(r"```[\s\S]*?```", re.MULTILINE)
-RE_URL = re.compile(r"https?://[^\s)>\]]+")
-RE_EMAIL = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
-RE_NUMBERISH = re.compile(
-    r"(?<!\w)(?:\$?\d{1,3}(?:,\d{3})*(?:\.\d+)?%?|\d+(?:\.\d+)?%?|\d{4}-\d{2}-\d{2})(?!\w)"
+# One pattern, one pass: a protected fragment can never end up inside another.
+RE_PROTECTED = re.compile(
+    r"```[\s\S]*?```"
+    r"|“[^”\n]{1,400}”|\"[^\"\n]{1,400}\""  # double quotes only; an apostrophe is not a quote
+    r"|https?://[^\s)>\]]+"
+    r"|\b[\w.%+-]+@[\w.-]+\.[A-Za-z]{2,}\b"
+    r"|\b(?:ICD|CPT)(?:-\d+)?[-\s:]*[A-Z]?\d[\w.]*"
+    r"|\b\d+\s+(?:U\.S\.C\.|C\.F\.R\.)[\s§]*[\d.]+(?:\([a-z0-9]+\))*"
+    # Legal standards of proof have to be quoted exactly.
+    r"|\b(?:at least as likely as not|less likely than not|more likely than not|as likely as not)\b(?:\s*\([^)\n]{1,40}\))?"
+    r"|\bclear and unmistakable(?: evidence| error)?\b",
+    re.IGNORECASE,
 )
-RE_QUOTES = re.compile(r"“[^”]*”|\"[^\"]*\"|'[^']*'")
-RE_ACRONYM = re.compile(r"\b[A-Z][a-zA-Z\s-]{0,40}\(([A-Z]{2,})\)")
-RE_CPT_ICD = re.compile(r"\b(?:ICD|CPT)[-\s]?\d+[A-Za-z0-9.-]*\b", re.IGNORECASE)
+RE_TOKEN = re.compile(r"\[\[P\d+\]\]")
 
-# Protection strategy:
-# keep factual anchors untouched (numbers, quoted phrases, coded terms)
-# while still allowing the model to rewrite sentence flow.
 
 def protect(text: str) -> Tuple[str, Dict[str, str]]:
     mapping: Dict[str, str] = {}
-    idx = 0
 
-    def _swap(regex, s):
-        nonlocal idx, mapping
-        def repl(m):
-            nonlocal idx, mapping
-            token = PLACEHOLDER.format(idx)
-            mapping[token] = m.group(0)
-            idx += 1
-            return token
-        return regex.sub(repl, s)
+    def swap(m: re.Match) -> str:
+        token = f"[[P{len(mapping)}]]"
+        mapping[token] = m.group(0)
+        return token
 
-    # Order matters: broad spans first to avoid partial replacement conflicts.
-    text = _swap(RE_CODEBLOCK, text)
-    text = _swap(RE_URL, text)
-    text = _swap(RE_EMAIL, text)
-    text = _swap(RE_CPT_ICD, text)
-    text = _swap(RE_ACRONYM, text)
-    text = _swap(RE_QUOTES, text)
-    text = _swap(RE_NUMBERISH, text)
-    
-    return text, mapping
+    return RE_PROTECTED.sub(swap, text), mapping
+
 
 def unprotect(text: str, mapping: Dict[str, str]) -> str:
-    # Replace longer tokens first in case a short token is substring of another.
-    for token, original in sorted(mapping.items(), key=lambda item: len(item[0]), reverse=True):
-        text = text.replace(token, original)
-    return text
+    return RE_TOKEN.sub(lambda m: mapping.get(m.group(0), m.group(0)), text)

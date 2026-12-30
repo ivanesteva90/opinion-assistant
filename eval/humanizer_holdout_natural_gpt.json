@@ -1,0 +1,5640 @@
+[
+ {
+  "id": "hog-001",
+  "level": "long",
+  "seconds": 16.8,
+  "numbers_ok": true,
+  "output": "In the appeal regarding the Veteran’s request for an increased disability rating for post-traumatic stress disorder (PTSD), the evidence and the laws relevant to disability ratings have been reviewed. The Veteran asserts that the current symptoms of PTSD justify a higher disability rating than the one currently assigned. The Board has examined the Veteran’s medical records, personal statements, and testimonies, along with the criteria described in the diagnostic codes. The Veteran’s PTSD is currently rated under 38 C.F.R. § 4.130, Diagnostic Code 9411, which requires symptoms that result in occupational and social impairment with deficiencies in most areas, such as work, family relations, and judgment. The Veteran's medical records document frequent episodes of intrusive thoughts, hypervigilance, and mood disturbances that are consistent with periods of severe anxiety and depression. Testimonies from the Veteran and statements from family members describe difficulty in establishing and maintaining effective relationships and challenges in securing employment as a result of these symptoms. A recent VA examination reports worsening symptoms that include impaired impulse control, difficulty adapting to stressful circumstances, and a decline in personal hygiene, which supports an increased level of occupational and social impairment. The records do not show gross impairment in thought processes or communication, persistent delusions, or hallucinations, and there is no evidence of persistent danger to self or others, which are findings consistent with a higher rating. The preponderance of the evidence indicates that the severity and frequency of the Veteran’s symptoms more closely approximate the criteria for a higher disability rating. Therefore, after careful consideration of all available information, the Board finds that an increase in the Veteran’s disability rating for PTSD is warranted based on the demonstrated increase in severity of symptoms and resulting impairments.",
+  "score_before": 93,
+  "score_after": 64,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In the "
+   },
+   {
+    "op": "removed",
+    "text": "case of the Veteran's appeal "
+   },
+   {
+    "op": "added",
+    "text": "appeal regarding the Veteran’s request "
+   },
+   {
+    "op": "same",
+    "text": "for an increased disability rating for post-traumatic stress disorder (PTSD), "
+   },
+   {
+    "op": "removed",
+    "text": "thorough consideration has been given to the evidence presented and the applicable laws governing disability ratings. The Veteran contends that his current PTSD symptoms warrant "
+   },
+   {
+    "op": "added",
+    "text": "the evidence and the laws relevant to disability ratings have been reviewed. The Veteran asserts that the current symptoms of PTSD justify "
+   },
+   {
+    "op": "same",
+    "text": "a higher disability rating than "
+   },
+   {
+    "op": "removed",
+    "text": "is presently assigned. To evaluate the claim, the Board has reviewed "
+   },
+   {
+    "op": "added",
+    "text": "the one currently assigned. The Board has examined "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran’s medical records, personal statements, and testimonies, "
+   },
+   {
+    "op": "removed",
+    "text": "in conjunction "
+   },
+   {
+    "op": "added",
+    "text": "along "
+   },
+   {
+    "op": "same",
+    "text": "with the criteria "
+   },
+   {
+    "op": "removed",
+    "text": "set forth in the corresponding "
+   },
+   {
+    "op": "added",
+    "text": "described in the "
+   },
+   {
+    "op": "same",
+    "text": "diagnostic codes. The Veteran’s PTSD is currently "
+   },
+   {
+    "op": "removed",
+    "text": "evaluated "
+   },
+   {
+    "op": "added",
+    "text": "rated "
+   },
+   {
+    "op": "same",
+    "text": "under 38 C.F.R. § 4.130, Diagnostic Code 9411, which requires "
+   },
+   {
+    "op": "removed",
+    "text": "the presentation of symptoms leading to "
+   },
+   {
+    "op": "added",
+    "text": "symptoms that result in "
+   },
+   {
+    "op": "same",
+    "text": "occupational and social impairment with deficiencies in most areas, such as work, family relations, and judgment. The Veteran's medical records "
+   },
+   {
+    "op": "removed",
+    "text": "reveal frequent incidents "
+   },
+   {
+    "op": "added",
+    "text": "document frequent episodes "
+   },
+   {
+    "op": "same",
+    "text": "of intrusive thoughts, hypervigilance, and "
+   },
+   {
+    "op": "removed",
+    "text": "disturbances of mood "
+   },
+   {
+    "op": "added",
+    "text": "mood disturbances that are "
+   },
+   {
+    "op": "same",
+    "text": "consistent with periods of severe anxiety and depression. Testimonies from the Veteran and statements from family members "
+   },
+   {
+    "op": "removed",
+    "text": "emphasize difficulties "
+   },
+   {
+    "op": "added",
+    "text": "describe difficulty "
+   },
+   {
+    "op": "same",
+    "text": "in establishing and maintaining effective "
+   },
+   {
+    "op": "removed",
+    "text": "relationships, as well as "
+   },
+   {
+    "op": "added",
+    "text": "relationships and "
+   },
+   {
+    "op": "same",
+    "text": "challenges in securing employment "
+   },
+   {
+    "op": "removed",
+    "text": "due to these symptoms. Additionally, a "
+   },
+   {
+    "op": "added",
+    "text": "as a result of these symptoms. A "
+   },
+   {
+    "op": "same",
+    "text": "recent VA examination "
+   },
+   {
+    "op": "removed",
+    "text": "indicates worsening symptoms, including "
+   },
+   {
+    "op": "added",
+    "text": "reports worsening symptoms that include "
+   },
+   {
+    "op": "same",
+    "text": "impaired impulse control, difficulty adapting to stressful circumstances, and "
+   },
+   {
+    "op": "removed",
+    "text": "an overall "
+   },
+   {
+    "op": "added",
+    "text": "a "
+   },
+   {
+    "op": "same",
+    "text": "decline in personal hygiene, which supports an increased level of occupational and social impairment. "
+   },
+   {
+    "op": "removed",
+    "text": "However, it is noted that the Veteran does not exhibit "
+   },
+   {
+    "op": "added",
+    "text": "The records do not show "
+   },
+   {
+    "op": "same",
+    "text": "gross impairment in thought processes or communication, persistent delusions, or hallucinations, "
+   },
+   {
+    "op": "removed",
+    "text": "nor is there "
+   },
+   {
+    "op": "added",
+    "text": "and there is no "
+   },
+   {
+    "op": "same",
+    "text": "evidence of persistent danger to self or others, which are "
+   },
+   {
+    "op": "removed",
+    "text": "indicative of "
+   },
+   {
+    "op": "added",
+    "text": "findings consistent with "
+   },
+   {
+    "op": "same",
+    "text": "a higher rating. The preponderance of "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "evidence indicates that the severity and frequency of the Veteran’s symptoms more closely approximate the criteria for a higher disability rating. Therefore, "
+   },
+   {
+    "op": "removed",
+    "text": "having carefully considered "
+   },
+   {
+    "op": "added",
+    "text": "after careful consideration of "
+   },
+   {
+    "op": "same",
+    "text": "all available information, the Board finds that an increase in the Veteran’s disability rating for PTSD is warranted based on the demonstrated increase in severity of symptoms and resulting impairments."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-002",
+  "level": "long",
+  "seconds": 16.5,
+  "numbers_ok": true,
+  "output": "In evaluating the Veteran’s appeal regarding the denial of the service connection claim for Harada’s disease and the resulting blindness, the Board reviewed the evidence, which includes service treatment records, private medical opinions, and expert testimonies. The Veteran asserts that Harada’s disease, which is an autoimmune disorder affecting the eyes and manifesting as blindness, is directly related to military service. The service treatment records do not report any episodes of vision problems or any diagnosis of Harada’s disease during the Veteran’s period of active duty. The service treatment records show that symptoms associated with Harada’s disease began several years after the Veteran’s separation from service. An element in granting service connection is establishing a link between the condition and military service. The Veteran’s submitted private medical opinions state that potential stressors from service could have been a contributing factor to the development of the disease. These opinions are speculative and do not have an evidentiary basis directly correlating the onset of Harada's disease to specific in-service events. An expert medical opinion obtained during the appeal process states that while stress is one factor in autoimmune diseases, it does not alone substantiate a service connection without clear and convincing evidence of an identifiable in-service event, injury, or illness leading to the disease. Testimonial statements from the Veteran and family members describing the gradual onset and debilitating nature of the blindness associated with Harada's disease were considered; however, these statements are not substantiated by contemporaneous medical documentation or by expert opinion directly linking Harada's disease to the Veteran's service. The preponderance of the evidence does not demonstrate a causal relationship between Harada's disease and the Veteran's military service, and the claim does not fulfill the requirements for a direct service connection as outlined in applicable laws and regulations. The Board therefore finds that the appeal to grant service connection for Harada's disease and resultant blindness must be denied.",
+  "score_before": 96,
+  "score_after": 62,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In "
+   },
+   {
+    "op": "removed",
+    "text": "reviewing the Veteran's appeal for "
+   },
+   {
+    "op": "added",
+    "text": "evaluating the Veteran’s appeal regarding "
+   },
+   {
+    "op": "same",
+    "text": "the denial of the service connection claim "
+   },
+   {
+    "op": "removed",
+    "text": "concerning Harada's disease and "
+   },
+   {
+    "op": "added",
+    "text": "for Harada’s disease and the "
+   },
+   {
+    "op": "same",
+    "text": "resulting blindness, the Board "
+   },
+   {
+    "op": "removed",
+    "text": "carefully examined the evidence presented, including "
+   },
+   {
+    "op": "added",
+    "text": "reviewed the evidence, which includes "
+   },
+   {
+    "op": "same",
+    "text": "service treatment records, private medical opinions, and expert testimonies. The Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "contends that Harada's disease, an autoimmune condition affecting the eyes, "
+   },
+   {
+    "op": "added",
+    "text": "asserts that Harada’s disease, which is an autoimmune disorder affecting the eyes and "
+   },
+   {
+    "op": "same",
+    "text": "manifesting as blindness, is directly "
+   },
+   {
+    "op": "removed",
+    "text": "attributable to their "
+   },
+   {
+    "op": "added",
+    "text": "related to "
+   },
+   {
+    "op": "same",
+    "text": "military service. The service treatment "
+   },
+   {
+    "op": "removed",
+    "text": "records, however, do not document any incidences "
+   },
+   {
+    "op": "added",
+    "text": "records do not report any episodes "
+   },
+   {
+    "op": "same",
+    "text": "of vision problems or "
+   },
+   {
+    "op": "removed",
+    "text": "diagnoses consistent with Harada's "
+   },
+   {
+    "op": "added",
+    "text": "any diagnosis of Harada’s "
+   },
+   {
+    "op": "same",
+    "text": "disease during the "
+   },
+   {
+    "op": "added",
+    "text": "Veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "period of active duty. The "
+   },
+   {
+    "op": "removed",
+    "text": "records reflect that the onset of Harada's disease symptoms occurred several years post-discharge. A crucial "
+   },
+   {
+    "op": "added",
+    "text": "service treatment records show that symptoms associated with Harada’s disease began several years after the Veteran’s separation from service. An "
+   },
+   {
+    "op": "same",
+    "text": "element in granting service connection is establishing a link between the condition and military service. The Veteran’s submitted private medical opinions "
+   },
+   {
+    "op": "removed",
+    "text": "suggesting "
+   },
+   {
+    "op": "added",
+    "text": "state that "
+   },
+   {
+    "op": "same",
+    "text": "potential stressors from service could have been a contributing factor to the development of the disease. "
+   },
+   {
+    "op": "removed",
+    "text": "However, these "
+   },
+   {
+    "op": "added",
+    "text": "These "
+   },
+   {
+    "op": "same",
+    "text": "opinions are speculative and "
+   },
+   {
+    "op": "removed",
+    "text": "lack "
+   },
+   {
+    "op": "added",
+    "text": "do not have "
+   },
+   {
+    "op": "same",
+    "text": "an evidentiary basis directly correlating the onset of Harada's disease to specific in-service events. "
+   },
+   {
+    "op": "removed",
+    "text": "Furthermore, an "
+   },
+   {
+    "op": "added",
+    "text": "An "
+   },
+   {
+    "op": "same",
+    "text": "expert medical opinion obtained during the appeal process "
+   },
+   {
+    "op": "removed",
+    "text": "accentuated "
+   },
+   {
+    "op": "added",
+    "text": "states "
+   },
+   {
+    "op": "same",
+    "text": "that while stress is one factor in autoimmune diseases, it does not alone substantiate a service connection without clear and convincing evidence "
+   },
+   {
+    "op": "removed",
+    "text": "pointing to "
+   },
+   {
+    "op": "added",
+    "text": "of "
+   },
+   {
+    "op": "same",
+    "text": "an identifiable in-service event, injury, or illness leading to the disease. Testimonial statements from the Veteran and family members describing the gradual onset and debilitating nature of the blindness associated with Harada's disease were "
+   },
+   {
+    "op": "removed",
+    "text": "considered, yet they "
+   },
+   {
+    "op": "added",
+    "text": "considered; however, these statements "
+   },
+   {
+    "op": "same",
+    "text": "are not substantiated by contemporaneous medical documentation or "
+   },
+   {
+    "op": "added",
+    "text": "by "
+   },
+   {
+    "op": "same",
+    "text": "expert opinion directly linking "
+   },
+   {
+    "op": "removed",
+    "text": "the condition "
+   },
+   {
+    "op": "added",
+    "text": "Harada's disease "
+   },
+   {
+    "op": "same",
+    "text": "to the Veteran's service. The preponderance of the evidence does not "
+   },
+   {
+    "op": "removed",
+    "text": "support a causative connection between the Veteran's "
+   },
+   {
+    "op": "added",
+    "text": "demonstrate a causal relationship between "
+   },
+   {
+    "op": "same",
+    "text": "Harada's disease and "
+   },
+   {
+    "op": "removed",
+    "text": "their military service, thus "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's military service, and "
+   },
+   {
+    "op": "same",
+    "text": "the claim does not "
+   },
+   {
+    "op": "removed",
+    "text": "meet the criteria necessary for establishing "
+   },
+   {
+    "op": "added",
+    "text": "fulfill the requirements for "
+   },
+   {
+    "op": "same",
+    "text": "a direct service connection "
+   },
+   {
+    "op": "removed",
+    "text": "under "
+   },
+   {
+    "op": "added",
+    "text": "as outlined in "
+   },
+   {
+    "op": "same",
+    "text": "applicable laws and regulations. "
+   },
+   {
+    "op": "removed",
+    "text": "Consequently, the Board "
+   },
+   {
+    "op": "added",
+    "text": "The Board therefore "
+   },
+   {
+    "op": "same",
+    "text": "finds that the appeal to grant service connection for Harada's disease and resultant blindness must be denied."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-003",
+  "level": "long",
+  "seconds": 16.7,
+  "numbers_ok": true,
+  "output": "The Veteran served honorably in the United States Army from April 1985 to June 1992. Throughout his military service, he was an active-duty soldier who participated in various training exercises and deployments, which likely contributed to the development of his current back condition. His military medical records and service history document episodes of back pain as early as 1987. During service, he sought medical attention on multiple occasions for lumbar discomfort, which was frequently attributed to physical exertion and the demanding nature of his military duties. After separation from active duty, the Veteran continued to report persistent back pain during VA examinations and medical evaluations. An initial VA assessment conducted shortly after discharge documented mild degenerative changes in the lumbar spine. The condition has progressed over the years, which is reflected in more recent imaging studies that reveal degenerative disc disease and narrowing of the spinal canal. These findings are consistent with the Veteran’s chronic pain complaints and observed limited range of motion. The record shows continuous reports of back pain from military service to the present. Various VA compensation and pension examinations have added support to the evaluation of the Veteran’s back pain and disability by consistently reporting decreased mobility, the presence of muscle spasms, and notable pain that occurs with physical exertion. These medical opinions have collectively recognized the Veteran's ongoing struggle with managing his back pain. Statements from the Veteran and his family corroborate the severity of his symptoms and the impact on his daily life, which includes an inability to perform certain physical activities that were previously manageable. Taking into account the Veteran’s credible testimony about his condition and the medical evidence of record, the connection between his military service and the progression of his back disability is sufficiently supported, which justifies an entitlement to an increased disability rating.",
+  "score_before": 62,
+  "score_after": 28,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran served honorably in the United States Army from April 1985 to June 1992. Throughout his military "
+   },
+   {
+    "op": "removed",
+    "text": "career, "
+   },
+   {
+    "op": "added",
+    "text": "service, "
+   },
+   {
+    "op": "same",
+    "text": "he was an active-duty soldier who participated in various training exercises and deployments, which likely contributed to the development of his current back condition. His military medical records and service history "
+   },
+   {
+    "op": "removed",
+    "text": "confirm "
+   },
+   {
+    "op": "added",
+    "text": "document "
+   },
+   {
+    "op": "same",
+    "text": "episodes of back pain "
+   },
+   {
+    "op": "removed",
+    "text": "dating back to "
+   },
+   {
+    "op": "same",
+    "text": "as early as 1987. During service, he sought medical attention on multiple occasions for lumbar discomfort, which was frequently attributed to physical exertion and the demanding nature of his military duties. "
+   },
+   {
+    "op": "removed",
+    "text": "Upon "
+   },
+   {
+    "op": "added",
+    "text": "After "
+   },
+   {
+    "op": "same",
+    "text": "separation from active duty, the Veteran continued to report persistent back pain during "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "same",
+    "text": "VA examinations and medical evaluations. An initial VA assessment "
+   },
+   {
+    "op": "added",
+    "text": "conducted "
+   },
+   {
+    "op": "same",
+    "text": "shortly after discharge documented mild degenerative changes in the lumbar spine. "
+   },
+   {
+    "op": "removed",
+    "text": "Over the years, his condition has progressed, with "
+   },
+   {
+    "op": "added",
+    "text": "The condition has progressed over the years, which is reflected in "
+   },
+   {
+    "op": "same",
+    "text": "more recent imaging studies "
+   },
+   {
+    "op": "removed",
+    "text": "revealing "
+   },
+   {
+    "op": "added",
+    "text": "that reveal "
+   },
+   {
+    "op": "same",
+    "text": "degenerative disc disease and narrowing of the spinal "
+   },
+   {
+    "op": "removed",
+    "text": "canal, consistent with his "
+   },
+   {
+    "op": "added",
+    "text": "canal. These findings are consistent with the Veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "chronic pain complaints and "
+   },
+   {
+    "op": "added",
+    "text": "observed "
+   },
+   {
+    "op": "same",
+    "text": "limited range of motion. "
+   },
+   {
+    "op": "removed",
+    "text": "These findings substantiate his continuous struggle with "
+   },
+   {
+    "op": "added",
+    "text": "The record shows continuous reports of "
+   },
+   {
+    "op": "same",
+    "text": "back pain from military service to the "
+   },
+   {
+    "op": "removed",
+    "text": "present day. The "
+   },
+   {
+    "op": "added",
+    "text": "present. Various VA compensation and pension examinations have added support to the "
+   },
+   {
+    "op": "same",
+    "text": "evaluation of the "
+   },
+   {
+    "op": "removed",
+    "text": "Veteran's "
+   },
+   {
+    "op": "added",
+    "text": "Veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "back pain and disability "
+   },
+   {
+    "op": "removed",
+    "text": "has been further supported by various VA compensation and pension examinations, which have consistently reported decreased mobility, "
+   },
+   {
+    "op": "added",
+    "text": "by consistently reporting decreased mobility, the presence of "
+   },
+   {
+    "op": "same",
+    "text": "muscle spasms, and notable pain "
+   },
+   {
+    "op": "removed",
+    "text": "upon "
+   },
+   {
+    "op": "added",
+    "text": "that occurs with "
+   },
+   {
+    "op": "same",
+    "text": "physical exertion. These medical opinions have collectively recognized the Veteran's ongoing struggle with managing his back pain. "
+   },
+   {
+    "op": "removed",
+    "text": "Moreover, statements "
+   },
+   {
+    "op": "added",
+    "text": "Statements "
+   },
+   {
+    "op": "same",
+    "text": "from the Veteran and his family corroborate the severity of his symptoms and the impact on his daily life, "
+   },
+   {
+    "op": "removed",
+    "text": "including "
+   },
+   {
+    "op": "added",
+    "text": "which includes "
+   },
+   {
+    "op": "same",
+    "text": "an inability to perform certain physical activities that were previously manageable. Taking into account the Veteran’s credible testimony about his condition and the medical evidence of record, the connection between his military service and the progression of his back disability is sufficiently supported, "
+   },
+   {
+    "op": "removed",
+    "text": "justifying "
+   },
+   {
+    "op": "added",
+    "text": "which justifies "
+   },
+   {
+    "op": "same",
+    "text": "an entitlement to an increased disability rating."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-004",
+  "level": "long",
+  "seconds": 16.2,
+  "numbers_ok": true,
+  "output": "In evaluating the Veteran’s appeal for service connection regarding his mental health conditions, including post-traumatic stress disorder (PTSD), depression, and anxiety, the Board reviewed all pertinent medical evidence and lay testimony. The Veteran states that his mental health conditions are a direct result of traumatic experiences during active duty service. Service treatment records confirm exposure to stressful events, but medical records from the period of service do not document a diagnosis of a mental health disorder. Post-service medical evaluations documented psychological symptoms several years after discharge, and diagnoses of PTSD, major depressive disorder, and generalized anxiety disorder were established by private and VA healthcare providers. The Board acknowledges these diagnoses and considered these diagnoses in light of the Veteran's credible statements regarding his in-service experiences and subsequent symptoms. The Board reviewed multiple VA examination reports, with the most thorough VA examination conducted in 2022, in which the VA examiner comprehensively reviewed the claims file, interviewed the Veteran, and assessed the Veteran's mental health status. The VA examiner diagnosed PTSD that was linked to military stressors, which was supported by the Veteran's reported symptoms and consistent clinical findings. This diagnosis contrasts with earlier VA examinations, which doubted a service connection because there was insufficient corroborative evidence at that time. Based on the 2022 VA examiner’s specialized assessment and rationale, together with the Veteran’s credible testimony regarding his service experiences and post-service psychological difficulties, the Board finds that there is at least an equipoise of evidence in support of the claim. By resolving reasonable doubt in favor of the Veteran, the Board determines that the Veteran’s mental health conditions are as likely as not connected to his military service, which warrants the grant of service connection for these disabilities.",
+  "score_before": 77,
+  "score_after": 19,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In evaluating the Veteran’s appeal for service connection regarding his mental health conditions, including post-traumatic stress disorder (PTSD), depression, and anxiety, the Board "
+   },
+   {
+    "op": "removed",
+    "text": "carefully "
+   },
+   {
+    "op": "same",
+    "text": "reviewed all pertinent medical evidence and lay testimony. The Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "contends "
+   },
+   {
+    "op": "added",
+    "text": "states "
+   },
+   {
+    "op": "same",
+    "text": "that his mental health "
+   },
+   {
+    "op": "removed",
+    "text": "issues "
+   },
+   {
+    "op": "added",
+    "text": "conditions "
+   },
+   {
+    "op": "same",
+    "text": "are a direct result of traumatic experiences during active duty service. Service treatment records "
+   },
+   {
+    "op": "removed",
+    "text": "do "
+   },
+   {
+    "op": "same",
+    "text": "confirm exposure to stressful "
+   },
+   {
+    "op": "removed",
+    "text": "events; however, medical records during "
+   },
+   {
+    "op": "added",
+    "text": "events, but medical records from the period of "
+   },
+   {
+    "op": "same",
+    "text": "service do not document "
+   },
+   {
+    "op": "removed",
+    "text": "any "
+   },
+   {
+    "op": "added",
+    "text": "a "
+   },
+   {
+    "op": "same",
+    "text": "diagnosis of a mental health disorder. Post-service medical evaluations "
+   },
+   {
+    "op": "removed",
+    "text": "began reflecting "
+   },
+   {
+    "op": "added",
+    "text": "documented "
+   },
+   {
+    "op": "same",
+    "text": "psychological symptoms several years after discharge, and diagnoses of PTSD, major depressive disorder, and generalized anxiety disorder were established by private and VA healthcare providers. The Board acknowledges these diagnoses and considered "
+   },
+   {
+    "op": "removed",
+    "text": "them "
+   },
+   {
+    "op": "added",
+    "text": "these diagnoses "
+   },
+   {
+    "op": "same",
+    "text": "in light of the Veteran's credible statements "
+   },
+   {
+    "op": "removed",
+    "text": "about "
+   },
+   {
+    "op": "added",
+    "text": "regarding "
+   },
+   {
+    "op": "same",
+    "text": "his in-service experiences and subsequent symptoms. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "also "
+   },
+   {
+    "op": "same",
+    "text": "reviewed multiple VA examination "
+   },
+   {
+    "op": "removed",
+    "text": "reports; "
+   },
+   {
+    "op": "added",
+    "text": "reports, with "
+   },
+   {
+    "op": "same",
+    "text": "the most thorough "
+   },
+   {
+    "op": "removed",
+    "text": "examination was "
+   },
+   {
+    "op": "added",
+    "text": "VA examination "
+   },
+   {
+    "op": "same",
+    "text": "conducted in 2022, "
+   },
+   {
+    "op": "removed",
+    "text": "where "
+   },
+   {
+    "op": "added",
+    "text": "in which "
+   },
+   {
+    "op": "same",
+    "text": "the VA examiner comprehensively reviewed the claims file, interviewed the Veteran, and assessed "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's "
+   },
+   {
+    "op": "same",
+    "text": "mental health status. The "
+   },
+   {
+    "op": "added",
+    "text": "VA "
+   },
+   {
+    "op": "same",
+    "text": "examiner diagnosed PTSD "
+   },
+   {
+    "op": "added",
+    "text": "that was "
+   },
+   {
+    "op": "same",
+    "text": "linked to military stressors, "
+   },
+   {
+    "op": "added",
+    "text": "which was "
+   },
+   {
+    "op": "same",
+    "text": "supported by the Veteran's reported symptoms and consistent clinical findings. This "
+   },
+   {
+    "op": "added",
+    "text": "diagnosis "
+   },
+   {
+    "op": "same",
+    "text": "contrasts with earlier VA "
+   },
+   {
+    "op": "removed",
+    "text": "examinations that "
+   },
+   {
+    "op": "added",
+    "text": "examinations, which "
+   },
+   {
+    "op": "same",
+    "text": "doubted a service connection "
+   },
+   {
+    "op": "removed",
+    "text": "due to "
+   },
+   {
+    "op": "added",
+    "text": "because there was "
+   },
+   {
+    "op": "same",
+    "text": "insufficient corroborative evidence at "
+   },
+   {
+    "op": "removed",
+    "text": "the time. Given "
+   },
+   {
+    "op": "added",
+    "text": "that time. Based on "
+   },
+   {
+    "op": "same",
+    "text": "the 2022 VA examiner’s specialized assessment and rationale, "
+   },
+   {
+    "op": "removed",
+    "text": "coupled "
+   },
+   {
+    "op": "added",
+    "text": "together "
+   },
+   {
+    "op": "same",
+    "text": "with the Veteran’s credible testimony regarding his service experiences and post-service psychological "
+   },
+   {
+    "op": "removed",
+    "text": "struggles, "
+   },
+   {
+    "op": "added",
+    "text": "difficulties, "
+   },
+   {
+    "op": "same",
+    "text": "the Board finds "
+   },
+   {
+    "op": "added",
+    "text": "that "
+   },
+   {
+    "op": "same",
+    "text": "there is at least an equipoise of evidence "
+   },
+   {
+    "op": "removed",
+    "text": "supporting the claim. Resolving "
+   },
+   {
+    "op": "added",
+    "text": "in support of the claim. By resolving "
+   },
+   {
+    "op": "same",
+    "text": "reasonable doubt in favor of the Veteran, the Board "
+   },
+   {
+    "op": "removed",
+    "text": "concludes "
+   },
+   {
+    "op": "added",
+    "text": "determines "
+   },
+   {
+    "op": "same",
+    "text": "that the Veteran’s mental health conditions are as likely as not connected to his military service, "
+   },
+   {
+    "op": "removed",
+    "text": "warranting a "
+   },
+   {
+    "op": "added",
+    "text": "which warrants the "
+   },
+   {
+    "op": "same",
+    "text": "grant of service connection for these disabilities."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-005",
+  "level": "long",
+  "seconds": 29.3,
+  "numbers_ok": true,
+  "output": "In evaluating the Veteran's appeal for an increased disability rating for service-connected injuries, the Board reviewed medical evidence, lay statements, and the applicable rating criteria. The Veteran asserts that the severity of his service-connected injuries, especially the chronic pain and functional limitations resulting from them, supports a higher disability rating than the current one. Medical records from VA and private physicians consistently show persistent pain, decreased range of motion, and occasional muscle spasms. These records indicate that the severity of symptoms has progressively increased, which has limited the Veteran's ability to complete specific physical activities. The Board has considered the lay statements submitted by the Veteran and the Veteran's spouse, which describe worsening difficulty with routine activities of daily living such as household chores, recreational activities, and personal care. These descriptions provide a credible account of the functional impact of the service-connected injuries on the Veteran's quality of life. The Veteran's spouse reported a marked decline in the Veteran's mobility and increased dependence on assistive devices such as a cane. In applying the relevant rating criteria, the Board assesses whether the evidence demonstrates a higher level of impairment than is currently recognized. The Board finds that the evidence supports an increase in the disability rating. The documented manifestations, which include chronic pain, significant limitation of motion, and notable functional impairment, align more closely with the criteria for the next higher rating level. The Board has considered whether factors such as the frequency and severity of flare-ups and their impact on the Veteran's daily functioning warrant an increased rating under any applicable diagnostic code. After evaluating the entire record, the Board concludes, giving the benefit of the doubt to the Veteran, that an increased disability rating is justified. The evidence demonstrates a degree of impairment that meets the criteria for the higher rating, with recognition of the effect on the Veteran's daily life and well-being.",
+  "score_before": 100,
+  "score_after": 99,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In "
+   },
+   {
+    "op": "removed",
+    "text": "reviewing "
+   },
+   {
+    "op": "added",
+    "text": "evaluating "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's appeal for an increased disability rating "
+   },
+   {
+    "op": "removed",
+    "text": "related to "
+   },
+   {
+    "op": "added",
+    "text": "for "
+   },
+   {
+    "op": "same",
+    "text": "service-connected injuries, the Board "
+   },
+   {
+    "op": "removed",
+    "text": "conducted a thorough analysis of the "
+   },
+   {
+    "op": "added",
+    "text": "reviewed "
+   },
+   {
+    "op": "same",
+    "text": "medical evidence, lay statements, and "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "applicable rating criteria. The Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "contends "
+   },
+   {
+    "op": "added",
+    "text": "asserts "
+   },
+   {
+    "op": "same",
+    "text": "that the severity of his service-connected injuries, "
+   },
+   {
+    "op": "removed",
+    "text": "particularly "
+   },
+   {
+    "op": "added",
+    "text": "especially "
+   },
+   {
+    "op": "same",
+    "text": "the chronic pain and functional limitations "
+   },
+   {
+    "op": "removed",
+    "text": "they impose, warrants "
+   },
+   {
+    "op": "added",
+    "text": "resulting from them, supports "
+   },
+   {
+    "op": "same",
+    "text": "a higher disability rating than "
+   },
+   {
+    "op": "removed",
+    "text": "currently assigned. "
+   },
+   {
+    "op": "added",
+    "text": "the current one. "
+   },
+   {
+    "op": "same",
+    "text": "Medical records from "
+   },
+   {
+    "op": "removed",
+    "text": "both "
+   },
+   {
+    "op": "same",
+    "text": "VA and private physicians consistently "
+   },
+   {
+    "op": "removed",
+    "text": "document the Veteran's ongoing symptoms, including persistent pain, reduced "
+   },
+   {
+    "op": "added",
+    "text": "show persistent pain, decreased "
+   },
+   {
+    "op": "same",
+    "text": "range of motion, and occasional muscle spasms. These records indicate that the severity of symptoms has progressively "
+   },
+   {
+    "op": "removed",
+    "text": "worsened over time, impacting "
+   },
+   {
+    "op": "added",
+    "text": "increased, which has limited "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's ability to "
+   },
+   {
+    "op": "removed",
+    "text": "perform certain "
+   },
+   {
+    "op": "added",
+    "text": "complete specific "
+   },
+   {
+    "op": "same",
+    "text": "physical activities. The Board has "
+   },
+   {
+    "op": "removed",
+    "text": "also "
+   },
+   {
+    "op": "same",
+    "text": "considered the lay statements "
+   },
+   {
+    "op": "removed",
+    "text": "provided "
+   },
+   {
+    "op": "added",
+    "text": "submitted "
+   },
+   {
+    "op": "same",
+    "text": "by the Veteran and "
+   },
+   {
+    "op": "removed",
+    "text": "his spouse, detailing the increasing difficulty with daily activities "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's spouse, which describe worsening difficulty with routine activities of daily living "
+   },
+   {
+    "op": "same",
+    "text": "such as household chores, recreational activities, and "
+   },
+   {
+    "op": "removed",
+    "text": "even "
+   },
+   {
+    "op": "same",
+    "text": "personal care. These descriptions provide a credible "
+   },
+   {
+    "op": "removed",
+    "text": "and compelling "
+   },
+   {
+    "op": "same",
+    "text": "account of the functional impact of the service-connected injuries on the Veteran's quality of life. "
+   },
+   {
+    "op": "removed",
+    "text": "In particular, the Veteran's spouse noted "
+   },
+   {
+    "op": "added",
+    "text": "The Veteran's spouse reported "
+   },
+   {
+    "op": "same",
+    "text": "a marked decline in "
+   },
+   {
+    "op": "removed",
+    "text": "his overall "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran's "
+   },
+   {
+    "op": "same",
+    "text": "mobility and increased dependence on assistive devices "
+   },
+   {
+    "op": "removed",
+    "text": "like "
+   },
+   {
+    "op": "added",
+    "text": "such as "
+   },
+   {
+    "op": "same",
+    "text": "a cane. In applying the relevant rating criteria, the Board assesses whether the evidence demonstrates a higher level of impairment than is currently recognized. The Board finds that the evidence supports an increase in the disability rating. The documented "
+   },
+   {
+    "op": "removed",
+    "text": "manifestations—chronic "
+   },
+   {
+    "op": "added",
+    "text": "manifestations, which include chronic "
+   },
+   {
+    "op": "same",
+    "text": "pain, significant limitation of motion, and notable functional "
+   },
+   {
+    "op": "removed",
+    "text": "impairment—align "
+   },
+   {
+    "op": "added",
+    "text": "impairment, align "
+   },
+   {
+    "op": "same",
+    "text": "more closely with the criteria for the next higher rating level. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Board has considered whether "
+   },
+   {
+    "op": "removed",
+    "text": "additional factors, "
+   },
+   {
+    "op": "added",
+    "text": "factors "
+   },
+   {
+    "op": "same",
+    "text": "such as the frequency and severity of flare-ups and their impact on the Veteran's daily "
+   },
+   {
+    "op": "removed",
+    "text": "functioning, "
+   },
+   {
+    "op": "added",
+    "text": "functioning "
+   },
+   {
+    "op": "same",
+    "text": "warrant an increased rating under any applicable diagnostic code. After evaluating the entire record, the Board concludes, giving the benefit of the doubt to the Veteran, that an increased disability rating is justified. The evidence demonstrates a "
+   },
+   {
+    "op": "removed",
+    "text": "sufficient level of impairment consistent with "
+   },
+   {
+    "op": "added",
+    "text": "degree of impairment that meets "
+   },
+   {
+    "op": "same",
+    "text": "the criteria for the higher rating, "
+   },
+   {
+    "op": "removed",
+    "text": "acknowledging the profound impact "
+   },
+   {
+    "op": "added",
+    "text": "with recognition of the effect "
+   },
+   {
+    "op": "same",
+    "text": "on the Veteran's daily life and "
+   },
+   {
+    "op": "removed",
+    "text": "overall "
+   },
+   {
+    "op": "same",
+    "text": "well-being."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-006",
+  "level": "long",
+  "seconds": 11.6,
+  "numbers_ok": true,
+  "output": "The Veteran's appeal addresses disability claims for a right foot condition and a back condition, both of which were initially denied by the Department of Veterans Affairs. The Board of Veterans' Appeals has considered all the evidence of record, which includes medical evidence, service records, and the Veteran's testimony, to determine if the evidence establishes service connection for the right foot condition and for the back condition. The Veteran reports that the right foot condition, described as chronic pain and recurrent swelling, began during active service as a result of prolonged periods of standing and marching. Service medical records document treatment for foot pain during the period of service. The most recent VA medical examination provides a current diagnosis of plantar fasciitis. The positive nexus opinion from the examining physician, who attributed the foot condition to the Veteran's service duties, strengthens the Veteran's claim. Corroborating lay statements from fellow service members support the occurrence of in-service foot problems. The Veteran reports that his back pain began during his period of active service and that the severity of the back pain has increased progressively since separation from service. Service treatment records are silent on any back issues, and a gap of several years exists between separation and the first documented instance of treatment for back pain. The VA examiner determined that the back condition, with a diagnosis of degenerative disc disease, is more likely attributable to the Veteran's employment in construction following separation from service. Despite the Veteran's assertion of an in-service onset and continuity of symptoms, the lack of medical evidence documenting a chronic back condition during or immediately after service presents a significant hurdle. Although the lay statements and the Veteran's testimony contribute some evidence in support of the claim, the evidentiary value of these statements does not outweigh the medical evidence that does not support the claim. Based on the preponderance of evidence, service connection for the right foot condition is granted, while the claim for the back condition is denied, as the evidence does not sufficiently establish a direct link to the Veteran's military service.",
+  "score_before": 98,
+  "score_after": 59,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The Veteran's appeal "
+   },
+   {
+    "op": "removed",
+    "text": "concerns "
+   },
+   {
+    "op": "added",
+    "text": "addresses "
+   },
+   {
+    "op": "same",
+    "text": "disability claims for a right foot condition and a back condition, "
+   },
+   {
+    "op": "added",
+    "text": "both of which were "
+   },
+   {
+    "op": "same",
+    "text": "initially denied by the Department of Veterans "
+   },
+   {
+    "op": "removed",
+    "text": "Affairs (VA). Upon thorough review of the case, including all submitted "
+   },
+   {
+    "op": "added",
+    "text": "Affairs. The Board of Veterans' Appeals has considered all the evidence of record, which includes "
+   },
+   {
+    "op": "same",
+    "text": "medical evidence, service records, and the Veteran's testimony, "
+   },
+   {
+    "op": "removed",
+    "text": "the Board of Veterans' Appeals has considered whether the evidence supports the establishment of "
+   },
+   {
+    "op": "added",
+    "text": "to determine if the evidence establishes "
+   },
+   {
+    "op": "same",
+    "text": "service connection for the "
+   },
+   {
+    "op": "removed",
+    "text": "claimed conditions. The Veteran asserts that his "
+   },
+   {
+    "op": "added",
+    "text": "right foot condition and for the back condition. The Veteran reports that the "
+   },
+   {
+    "op": "same",
+    "text": "right foot condition, "
+   },
+   {
+    "op": "removed",
+    "text": "which he "
+   },
+   {
+    "op": "same",
+    "text": "described as chronic pain and recurrent swelling, "
+   },
+   {
+    "op": "removed",
+    "text": "originated "
+   },
+   {
+    "op": "added",
+    "text": "began "
+   },
+   {
+    "op": "same",
+    "text": "during active service "
+   },
+   {
+    "op": "removed",
+    "text": "due to "
+   },
+   {
+    "op": "added",
+    "text": "as a result of "
+   },
+   {
+    "op": "same",
+    "text": "prolonged periods of standing and marching. Service medical records "
+   },
+   {
+    "op": "removed",
+    "text": "confirm "
+   },
+   {
+    "op": "added",
+    "text": "document "
+   },
+   {
+    "op": "same",
+    "text": "treatment for foot pain "
+   },
+   {
+    "op": "removed",
+    "text": "while in service, and a "
+   },
+   {
+    "op": "added",
+    "text": "during the period of service. The most "
+   },
+   {
+    "op": "same",
+    "text": "recent VA medical examination "
+   },
+   {
+    "op": "removed",
+    "text": "indicates "
+   },
+   {
+    "op": "added",
+    "text": "provides "
+   },
+   {
+    "op": "same",
+    "text": "a current diagnosis of plantar fasciitis. The positive nexus opinion from the examining physician, who attributed the foot condition to the Veteran's service duties, strengthens the Veteran's claim. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, corroborating "
+   },
+   {
+    "op": "added",
+    "text": "Corroborating "
+   },
+   {
+    "op": "same",
+    "text": "lay statements from fellow service members support the occurrence of in-service foot problems. "
+   },
+   {
+    "op": "removed",
+    "text": "Regarding the back condition, the Veteran claims "
+   },
+   {
+    "op": "added",
+    "text": "The Veteran reports "
+   },
+   {
+    "op": "same",
+    "text": "that his back pain began during "
+   },
+   {
+    "op": "removed",
+    "text": "service and has progressively worsened post-discharge. "
+   },
+   {
+    "op": "added",
+    "text": "his period of active service and that the severity of the back pain has increased progressively since separation from service. "
+   },
+   {
+    "op": "same",
+    "text": "Service treatment records are silent on any back issues, and a gap of several years exists between separation and the first documented instance of treatment for back pain. The VA examiner "
+   },
+   {
+    "op": "removed",
+    "text": "concluded "
+   },
+   {
+    "op": "added",
+    "text": "determined "
+   },
+   {
+    "op": "same",
+    "text": "that the back condition, "
+   },
+   {
+    "op": "removed",
+    "text": "diagnosed as "
+   },
+   {
+    "op": "added",
+    "text": "with a diagnosis of "
+   },
+   {
+    "op": "same",
+    "text": "degenerative disc disease, is more likely "
+   },
+   {
+    "op": "removed",
+    "text": "related "
+   },
+   {
+    "op": "added",
+    "text": "attributable "
+   },
+   {
+    "op": "same",
+    "text": "to the Veteran's "
+   },
+   {
+    "op": "removed",
+    "text": "post-service employment as a construction worker. "
+   },
+   {
+    "op": "added",
+    "text": "employment in construction following separation from service. "
+   },
+   {
+    "op": "same",
+    "text": "Despite the Veteran's assertion of an in-service onset and continuity of symptoms, the lack of medical evidence documenting a chronic back condition during or immediately after service presents a significant hurdle. "
+   },
+   {
+    "op": "removed",
+    "text": "While "
+   },
+   {
+    "op": "added",
+    "text": "Although "
+   },
+   {
+    "op": "same",
+    "text": "the lay statements and the Veteran's testimony "
+   },
+   {
+    "op": "removed",
+    "text": "provide some evidentiary support, they lack the probative weight needed to overcome "
+   },
+   {
+    "op": "added",
+    "text": "contribute some evidence in support of the claim, the evidentiary value of these statements does not outweigh "
+   },
+   {
+    "op": "same",
+    "text": "the medical evidence "
+   },
+   {
+    "op": "removed",
+    "text": "to the contrary. "
+   },
+   {
+    "op": "added",
+    "text": "that does not support the claim. "
+   },
+   {
+    "op": "same",
+    "text": "Based on the preponderance of evidence, service connection for the right foot condition is granted, while the claim for the back condition is denied, as the evidence does not sufficiently establish a direct link to the Veteran's military service."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "hog-007",
+  "level": "long",
+  "seconds": 8.1,
+  "numbers_ok": true,
+  "output": "In evaluating the Veteran's claim for service connection for medical conditions alleged to be due to ionizing radiation exposure during military service, the Board has reviewed the evidence contained in the Veteran's claims file. The Veteran reports that his medical conditions, including a diagnosis of thyroid cancer and cataracts, are attributable to ionizing radiation exposure which he states occurred while he was stationed at a nuclear testing facility during active duty service. The Board notes the Veteran's stated belief in the merit of his claim; however, decisions must be based on probative evidence. Service connection for conditions claimed as due to ionizing radiation exposure may be established by three methods: the disease may be one that is presumptively service-connected for radiation-exposed veterans, direct service connection may be established by demonstrating that the disease was incurred in or aggravated by service, and service connection may also be established under a procedural framework for radiogenic diseases that includes calculation of radiation dose estimates. The Veteran’s service records document assignment to locations associated with nuclear activities, but there is no conclusive documentation in the military personnel records that explicitly verifies participation in any nuclear tests. Without this substantiation, the Board is unable to apply the presumptive service connection for radiation-exposed veterans. The medical conditions cited by the Veteran are not part of the list of diseases presumed to be service-connected in radiation-exposed veterans as outlined by the governing regulations. The Board also considered direct service connection for these conditions. The service treatment records do not indicate any complaints, treatment, or diagnosis of thyroid cancer or cataracts contemporaneous with military service or within one year of discharge. The first medical documentation of these conditions appeared many years after the Veteran's separation from active service, and no medical opinions in the records submitted provide a nexus linking these conditions to service or to the claimed radiation exposure specifically. In the absence of documented radiation dose estimates or plausible evidence of exposure levels sufficient to cause the claimed medical conditions, the regulatory procedure for adjudicating claims involving radiogenic diseases cannot proceed further. The Board finds that the preponderance of the evidence is against the Veteran's claim. The benefit-of-the-doubt doctrine does not apply because the evidence is not in equipoise. Service connection for the Veteran's medical conditions due to ionizing radiation exposure is not warranted.",
+  "score_before": 56,
+  "score_after": 7,
+  "iterations": 0,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In evaluating the Veteran's claim for service connection for medical conditions alleged to be due to ionizing radiation exposure during military service, the Board has "
+   },
+   {
+    "op": "removed",
+    "text": "thoroughly "
+   },
+   {
+    "op": "same",
+    "text": "reviewed the evidence contained "
+   },
+   {
+    "op": "removed",
+    "text": "within "
+   },
+   {
+    "op": "added",
+    "text": "in "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's claims file. The Veteran "
+   },
+   {
+    "op": "removed",
+    "text": "contends "
+   },
+   {
+    "op": "added",
+    "text": "reports "
+   },
+   {
+    "op": "same",
+    "text": "that his medical conditions, including a diagnosis of thyroid cancer and cataracts, are attributable to ionizing radiation exposure "
+   },
+   {
+    "op": "removed",
+    "text": "he claims to have experienced while "
+   },
+   {
+    "op": "added",
+    "text": "which he states occurred while he was "
+   },
+   {
+    "op": "same",
+    "text": "stationed at a nuclear testing facility during "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "same",
+    "text": "active duty service. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "recognizes the sincere belief of the Veteran "
+   },
+   {
+    "op": "added",
+    "text": "notes the Veteran's stated belief "
+   },
+   {
+    "op": "same",
+    "text": "in the merit of his claim; however, decisions must be based on probative evidence. Service connection for conditions claimed "
+   },
+   {
+    "op": "removed",
+    "text": "to be "
+   },
+   {
+    "op": "added",
+    "text": "as "
+   },
+   {
+    "op": "same",
+    "text": "due to ionizing radiation exposure "
+   },
+   {
+    "op": "removed",
+    "text": "can be established through one of three methods: diseases that are "
+   },
+   {
+    "op": "added",
+    "text": "may be established by three methods: the disease may be one that is "
+   },
+   {
+    "op": "same",
+    "text": "presumptively service-connected for radiation-exposed veterans, direct service connection "
+   },
+   {
+    "op": "removed",
+    "text": "by showing "
+   },
+   {
+    "op": "added",
+    "text": "may be established by demonstrating that "
+   },
+   {
+    "op": "same",
+    "text": "the disease was incurred in or aggravated by service, and "
+   },
+   {
+    "op": "added",
+    "text": "service connection may also be established under "
+   },
+   {
+    "op": "same",
+    "text": "a procedural framework "
+   },
+   {
+    "op": "removed",
+    "text": "established "
+   },
+   {
+    "op": "same",
+    "text": "for radiogenic diseases "
+   },
+   {
+    "op": "removed",
+    "text": "which includes the "
+   },
+   {
+    "op": "added",
+    "text": "that includes "
+   },
+   {
+    "op": "same",
+    "text": "calculation of radiation dose estimates. The "
+   },
+   {
+    "op": "removed",
+    "text": "Veteran's service records confirm "
+   },
+   {
+    "op": "added",
+    "text": "Veteran’s service records document "
+   },
+   {
+    "op": "same",
+    "text": "assignment to locations associated with nuclear "
+   },
+   {
+    "op": "removed",
+    "text": "activities; however, "
+   },
+   {
+    "op": "added",
+    "text": "activities, but "
+   },
+   {
+    "op": "same",
+    "text": "there is no conclusive documentation "
+   },
+   {
+    "op": "removed",
+    "text": "within his "
+   },
+   {
+    "op": "added",
+    "text": "in the "
+   },
+   {
+    "op": "same",
+    "text": "military personnel records "
+   },
+   {
+    "op": "removed",
+    "text": "explicitly verifying "
+   },
+   {
+    "op": "added",
+    "text": "that explicitly verifies "
+   },
+   {
+    "op": "same",
+    "text": "participation in any nuclear tests. Without this substantiation, the Board is unable to apply the presumptive service connection for radiation-exposed veterans. "
+   },
+   {
+    "op": "removed",
+    "text": "Moreover, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "medical conditions cited by the Veteran are not part of the list of diseases presumed to be service-connected in radiation-exposed veterans as outlined by the governing regulations. The Board also considered direct service connection for these conditions. The service treatment records do not indicate any complaints, treatment, or diagnosis of thyroid cancer or cataracts contemporaneous with military service or within one year of discharge. The first medical documentation of these conditions appeared many years after the Veteran's separation from active service, and no medical opinions in the records submitted provide a nexus linking these conditions to service or to the claimed radiation exposure specifically. "
+   },
+   {
+    "op": "removed",
+    "text": "Lastly, in "
+   },
+   {
+    "op": "added",
+    "text": "In "
+   },
+   {
+    "op": "same",
+    "text": "the absence of documented radiation dose estimates or plausible evidence of exposure levels sufficient to cause the claimed medical conditions, the regulatory procedure for adjudicating claims involving radiogenic diseases cannot "
+   },
+   {
+    "op": "removed",
+    "text": "advance further. As such, the "
+   },
+   {
+    "op": "added",
+    "text": "proceed further. The "
+   },
+   {
+    "op": "same",
+    "text": "Board finds that the preponderance of "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "evidence is against the Veteran's claim. The benefit-of-the-doubt doctrine does not apply "
+   },
+   {
+    "op": "removed",
+    "text": "as "
+   },
+   {
+    "op": "added",
+    "text": "because "
+   },
+   {
+    "op": "same",
+    "text": "the evidence is not in equipoise. "
+   },
+   {
+    "op": "removed",
+    "text": "Consequently, service "
+   },
+   {
+    "op": "added",
+    "text": "Service "
+   },
+   {
+    "op": "same",
+    "text": "connection for the Veteran's medical conditions due to ionizing radiation exposure is not warranted."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-008",
+  "level": "long",
+  "seconds": 14.7,
+  "numbers_ok": true,
+  "output": "In evaluating the appeal regarding the veteran's service-connected post-traumatic stress disorder (PTSD), the Board has thoroughly reviewed the veteran's claim, medical evidence, and testimony. The central issue in the appeal is the determination of the appropriate disability rating for the veteran’s PTSD, which is currently evaluated at 50 percent. The veteran contends that the severity of his symptoms results in a more significant impact on his occupational and social functioning, which would warrant a higher rating. According to the criteria outlined in 38 C.F.R. § 4.130, Diagnostic Code 9411, disability ratings for PTSD range from 0 to 100 percent and are determined by the level of social and occupational impairment. The evidence includes medical records and personal statements which document the veteran’s persistent symptoms of nightmares, flashbacks, irritability, hypervigilance, and episodes of depression. He reports significant sleep disturbances and anxiety, which manifest in persistent feelings of detachment and a marked reduction in participation in social events. The veteran has submitted testimony about his persistent challenges in retaining employment, reporting repeated conflicts with supervisors and a sustained inability to focus for extended periods, which has resulted in instability in his work history. The testimony was corroborated by statements from family members and friends who observed a noticeable decline in his social interactions and daily functioning. During a recent VA psychiatric examination, the examiner noted that the veteran exhibited signs of impaired impulse control, difficulty in adapting to stressful situations, and intermittent inability to perform activities of daily living. The Global Assessment of Functioning (GAF) score assigned was 45, indicating serious symptoms. The Board observes that the veteran’s condition results in significant occupational and social impairment; however, the 70 percent rating criteria require deficiencies in most areas, such as work, family relations, judgment, thinking, or mood. In considering the degree of functional impairment and the reported symptoms, the Board finds that the veteran’s overall disability picture more closely aligns with the 70 percent rating criteria. The evidence reflects deficiencies in several areas, particularly work and social relationships, compounded by frequent periods of depression and anxiety affecting the veteran’s quality of life. Resolving all reasonable doubt in favor of the veteran, the Board determines that a 70 percent disability rating is warranted for the veteran’s service-connected PTSD. This determination acknowledges the significant impact of his symptoms on daily living and the pursuit of gainful employment.",
+  "score_before": 99,
+  "score_after": 92,
+  "iterations": 2,
+  "blocks_total": 4,
+  "blocks_kept": 2,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In evaluating the appeal regarding the veteran's service-connected post-traumatic stress disorder (PTSD), the Board has thoroughly reviewed the veteran's claim, medical evidence, and testimony. The "
+   },
+   {
+    "op": "removed",
+    "text": "crux of the appeal lies in determining "
+   },
+   {
+    "op": "added",
+    "text": "central issue in the appeal is the determination of "
+   },
+   {
+    "op": "same",
+    "text": "the appropriate disability rating for the veteran’s PTSD, which is currently evaluated at 50 percent. The veteran "
+   },
+   {
+    "op": "removed",
+    "text": "argues "
+   },
+   {
+    "op": "added",
+    "text": "contends "
+   },
+   {
+    "op": "same",
+    "text": "that the severity of his symptoms "
+   },
+   {
+    "op": "removed",
+    "text": "warrants a higher rating, reflecting "
+   },
+   {
+    "op": "added",
+    "text": "results in "
+   },
+   {
+    "op": "same",
+    "text": "a more significant impact on his occupational and social "
+   },
+   {
+    "op": "removed",
+    "text": "functioning. "
+   },
+   {
+    "op": "added",
+    "text": "functioning, which would warrant a higher rating. "
+   },
+   {
+    "op": "same",
+    "text": "According to the criteria outlined in 38 C.F.R. § 4.130, Diagnostic Code 9411, disability ratings for PTSD range from 0 to 100 percent and are "
+   },
+   {
+    "op": "removed",
+    "text": "based on "
+   },
+   {
+    "op": "added",
+    "text": "determined by "
+   },
+   {
+    "op": "same",
+    "text": "the level of social and occupational impairment. The evidence includes medical records and personal statements "
+   },
+   {
+    "op": "removed",
+    "text": "that depict the veteran’s struggle with symptoms such as "
+   },
+   {
+    "op": "added",
+    "text": "which document the veteran’s persistent symptoms of "
+   },
+   {
+    "op": "same",
+    "text": "nightmares, flashbacks, irritability, hypervigilance, and "
+   },
+   {
+    "op": "removed",
+    "text": "depressive episodes. "
+   },
+   {
+    "op": "added",
+    "text": "episodes of depression. "
+   },
+   {
+    "op": "same",
+    "text": "He reports significant sleep disturbances and anxiety, "
+   },
+   {
+    "op": "removed",
+    "text": "manifesting "
+   },
+   {
+    "op": "added",
+    "text": "which manifest "
+   },
+   {
+    "op": "same",
+    "text": "in persistent feelings of detachment and a marked reduction in participation in social events. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, the veteran has provided testimony regarding his difficulties maintaining employment, citing frequent "
+   },
+   {
+    "op": "added",
+    "text": "The veteran has submitted testimony about his persistent challenges in retaining employment, reporting repeated "
+   },
+   {
+    "op": "same",
+    "text": "conflicts with supervisors and "
+   },
+   {
+    "op": "removed",
+    "text": "an inability to concentrate for prolonged periods, leading to job instability. "
+   },
+   {
+    "op": "added",
+    "text": "a sustained inability to focus for extended periods, which has resulted in instability in his work history. "
+   },
+   {
+    "op": "same",
+    "text": "The testimony was corroborated by statements from family members and friends who observed a noticeable decline in his social interactions and daily functioning. During a recent VA psychiatric examination, the examiner noted that the veteran exhibited signs of impaired impulse control, difficulty in adapting to stressful situations, and intermittent inability to perform activities of daily living. The Global Assessment of Functioning (GAF) score assigned was 45, indicating serious symptoms. The Board "
+   },
+   {
+    "op": "removed",
+    "text": "recognizes that the veteran's "
+   },
+   {
+    "op": "added",
+    "text": "observes that the veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "condition results in significant occupational and social impairment; however, the "
+   },
+   {
+    "op": "removed",
+    "text": "criteria for a "
+   },
+   {
+    "op": "same",
+    "text": "70 percent rating "
+   },
+   {
+    "op": "added",
+    "text": "criteria "
+   },
+   {
+    "op": "same",
+    "text": "require deficiencies in most areas, such as work, family relations, judgment, thinking, or mood. In considering the degree of functional impairment and the reported symptoms, the Board finds that the veteran’s overall disability picture more closely aligns with the 70 percent rating criteria. The evidence reflects deficiencies in several areas, particularly work and social relationships, compounded by frequent periods of depression and anxiety affecting the veteran’s quality of life. "
+   },
+   {
+    "op": "removed",
+    "text": "Therefore, resolving "
+   },
+   {
+    "op": "added",
+    "text": "Resolving "
+   },
+   {
+    "op": "same",
+    "text": "all reasonable doubt in "
+   },
+   {
+    "op": "removed",
+    "text": "the veteran’s favor, the Board concludes "
+   },
+   {
+    "op": "added",
+    "text": "favor of the veteran, the Board determines "
+   },
+   {
+    "op": "same",
+    "text": "that a 70 percent disability rating is warranted for the veteran’s service-connected PTSD. This determination acknowledges the significant impact of his symptoms on daily living and the pursuit of gainful employment."
+   }
+  ],
+  "warnings": [
+   "2 of 4 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "hog-009",
+  "level": "long",
+  "seconds": 6.3,
+  "numbers_ok": true,
+  "output": "In evaluating the Veteran's appeal concerning possible aggravation of a pre-existing left ear hearing disability related to military service, the Board thoroughly examined the evidence of record, which includes medical diagnoses, service treatment records, and expert opinions. The Veteran entered military service with a documented left ear hearing impairment identified at the time of the enlistment examination, which establishes the presence of a hearing disability prior to active duty and leads to the question of whether military service caused the pre-existing condition to worsen beyond its natural progression. Under 38 U.S.C. § 1153 and 38 C.F.R. § 3.306, the Board determines if the disability worsened during service unless there is clear and unmistakable evidence that any increase was due to the condition's natural progression and not to service-related factors. The Veteran asserts that exposure to hazardous noise levels during active duty aggravated his left ear hearing loss. Service treatment records verified his exposure to high levels of noise in combat and other operational settings. Audiological evaluations from both pre-service and post-service periods indicated a significant threshold shift in the left ear, which suggests a potential aggravation of the condition during service. Medical opinions were sought to determine if the observed deterioration was consistent with noise-induced changes that could be attributed to service activities. Expert medical evaluations provided conflicting conclusions regarding the causality of service-related aggravation, with some attributing it to noise exposure and others suggesting the natural progression of sensorineural hearing loss. The Board finds that the evidence is in equipoise. Applying the benefit of the doubt doctrine as codified in 38 U.S.C. § 5107(b), the Board resolves the ambiguity in favor of the Veteran. It is therefore reasonable to conclude that the Veteran's pre-existing left ear hearing disability was aggravated by his military service, which warrants a grant of service connection for the aggravated hearing loss.",
+  "score_before": 97,
+  "score_after": 76,
+  "iterations": 1,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In "
+   },
+   {
+    "op": "removed",
+    "text": "assessing "
+   },
+   {
+    "op": "added",
+    "text": "evaluating "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran's appeal "
+   },
+   {
+    "op": "removed",
+    "text": "regarding the potential "
+   },
+   {
+    "op": "added",
+    "text": "concerning possible "
+   },
+   {
+    "op": "same",
+    "text": "aggravation of a pre-existing left ear hearing disability "
+   },
+   {
+    "op": "removed",
+    "text": "attributable "
+   },
+   {
+    "op": "added",
+    "text": "related "
+   },
+   {
+    "op": "same",
+    "text": "to military service, the Board "
+   },
+   {
+    "op": "removed",
+    "text": "meticulously reviewed the evidentiary record, including "
+   },
+   {
+    "op": "added",
+    "text": "thoroughly examined the evidence of record, which includes "
+   },
+   {
+    "op": "same",
+    "text": "medical diagnoses, service treatment records, and expert opinions. The Veteran entered "
+   },
+   {
+    "op": "removed",
+    "text": "service with an acknowledged "
+   },
+   {
+    "op": "added",
+    "text": "military service with a documented "
+   },
+   {
+    "op": "same",
+    "text": "left ear hearing "
+   },
+   {
+    "op": "removed",
+    "text": "impairment, documented during the enlistment examination. This baseline established "
+   },
+   {
+    "op": "added",
+    "text": "impairment identified at the time of the enlistment examination, which establishes "
+   },
+   {
+    "op": "same",
+    "text": "the presence of a hearing disability prior to active "
+   },
+   {
+    "op": "removed",
+    "text": "duty, prompting consideration "
+   },
+   {
+    "op": "added",
+    "text": "duty and leads to the question "
+   },
+   {
+    "op": "same",
+    "text": "of whether military service "
+   },
+   {
+    "op": "removed",
+    "text": "exacerbated this pre-existing condition "
+   },
+   {
+    "op": "added",
+    "text": "caused the pre-existing condition to worsen "
+   },
+   {
+    "op": "same",
+    "text": "beyond its natural progression. Under 38 U.S.C. § 1153 and 38 C.F.R. § 3.306, the Board "
+   },
+   {
+    "op": "removed",
+    "text": "evaluates "
+   },
+   {
+    "op": "added",
+    "text": "determines "
+   },
+   {
+    "op": "same",
+    "text": "if the disability worsened during service unless there is clear and unmistakable evidence that any increase was due to the "
+   },
+   {
+    "op": "removed",
+    "text": "condition’s natural progression rather than "
+   },
+   {
+    "op": "added",
+    "text": "condition's natural progression and not to "
+   },
+   {
+    "op": "same",
+    "text": "service-related factors. The Veteran asserts that exposure to hazardous noise levels during active duty aggravated his left ear hearing loss. Service treatment records verified his exposure to high levels of noise in combat and other operational settings. "
+   },
+   {
+    "op": "removed",
+    "text": "The audiological evaluations present "
+   },
+   {
+    "op": "added",
+    "text": "Audiological evaluations from "
+   },
+   {
+    "op": "same",
+    "text": "both pre-service and post-service "
+   },
+   {
+    "op": "added",
+    "text": "periods "
+   },
+   {
+    "op": "same",
+    "text": "indicated a significant threshold shift in the left ear, "
+   },
+   {
+    "op": "removed",
+    "text": "suggesting "
+   },
+   {
+    "op": "added",
+    "text": "which suggests "
+   },
+   {
+    "op": "same",
+    "text": "a potential aggravation of the condition during service. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, medical "
+   },
+   {
+    "op": "added",
+    "text": "Medical "
+   },
+   {
+    "op": "same",
+    "text": "opinions were sought to "
+   },
+   {
+    "op": "removed",
+    "text": "ascertain "
+   },
+   {
+    "op": "added",
+    "text": "determine "
+   },
+   {
+    "op": "same",
+    "text": "if the observed deterioration was consistent with noise-induced changes that could be attributed to service activities. Expert medical evaluations provided conflicting conclusions regarding the causality of service-related aggravation, with some attributing it to noise exposure and others suggesting the natural progression of sensorineural hearing loss. "
+   },
+   {
+    "op": "removed",
+    "text": "However, the Board finds the evidence in equipoise. Under "
+   },
+   {
+    "op": "added",
+    "text": "The Board finds that the evidence is in equipoise. Applying "
+   },
+   {
+    "op": "same",
+    "text": "the benefit of the doubt "
+   },
+   {
+    "op": "removed",
+    "text": "doctrine, "
+   },
+   {
+    "op": "added",
+    "text": "doctrine as "
+   },
+   {
+    "op": "same",
+    "text": "codified in 38 U.S.C. § 5107(b), the Board resolves "
+   },
+   {
+    "op": "removed",
+    "text": "this "
+   },
+   {
+    "op": "added",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "ambiguity in favor of the Veteran. "
+   },
+   {
+    "op": "removed",
+    "text": "Consequently, it is "
+   },
+   {
+    "op": "added",
+    "text": "It is therefore "
+   },
+   {
+    "op": "same",
+    "text": "reasonable to conclude that the Veteran's pre-existing left ear hearing disability was "
+   },
+   {
+    "op": "removed",
+    "text": "indeed "
+   },
+   {
+    "op": "same",
+    "text": "aggravated by his military service, "
+   },
+   {
+    "op": "removed",
+    "text": "warranting "
+   },
+   {
+    "op": "added",
+    "text": "which warrants "
+   },
+   {
+    "op": "same",
+    "text": "a grant of service connection for the aggravated hearing loss."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-010",
+  "level": "long",
+  "seconds": 12.5,
+  "numbers_ok": true,
+  "output": "In deciding the Veteran’s appeal, we reviewed the evidence with attention to the mental health diagnoses and experiences related to his service in Vietnam. The Veteran served honorably in Vietnam and was exposed to traumatic experiences that have had lasting effects on his mental health. During the period in question, he was diagnosed with post-traumatic stress disorder (PTSD), anxiety disorder, and major depressive disorder. These diagnoses are supported by private and VA medical records that describe ongoing treatment for these conditions. The Veteran’s symptoms have included intrusive thoughts, hypervigilance, nightmares, and recurrent episodes of depression, which have been linked to his combat experiences in Vietnam. Testimonies from the Veteran and statements from family members describe the pervasive impact of his mental health conditions on daily life, including difficulties in personal relationships and maintaining employment. Dr. Smith, who is the Veteran’s private physician, provided a psychological evaluation in which he concluded that the precipitating cause of the Veteran’s PTSD is directly related to specific combat incidents that occurred during his service. This evaluation is consistent with the Veteran’s service records, which confirm his involvement in situations that would likely induce severe stress. VA mental health professionals have consistently acknowledged the Veteran’s service-related stressors and have reported that his PTSD symptoms are chronic and debilitating, which indicates the chronic nature of his condition. The Veteran continues to experience significant distress that impairs his social functioning and occupational functioning, despite receiving therapeutic interventions that have included cognitive-behavioral therapy and pharmacotherapy. The Board has evaluated all medical opinions and finds them credible and probative. Given the qualitative and quantitative assessments regarding the severity and origins of the Veteran's conditions, a nexus between his military service and his current mental health diagnoses is clearly established. The evidence supports a direct service connection for the Veteran’s PTSD and includes associated conditions of anxiety and depression, which establishes merit for the Veteran’s appeal. This determination aligns with relevant legal criteria and recognizes the profound sacrifice and challenges faced by the Veteran as a result of his service.",
+  "score_before": 96,
+  "score_after": 86,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "In "
+   },
+   {
+    "op": "removed",
+    "text": "reaching a decision regarding "
+   },
+   {
+    "op": "added",
+    "text": "deciding "
+   },
+   {
+    "op": "same",
+    "text": "the Veteran’s appeal, we "
+   },
+   {
+    "op": "removed",
+    "text": "have conducted a thorough review of the evidence, with particular "
+   },
+   {
+    "op": "added",
+    "text": "reviewed the evidence with "
+   },
+   {
+    "op": "same",
+    "text": "attention to the mental health diagnoses and experiences related to his service in Vietnam. The Veteran served honorably in "
+   },
+   {
+    "op": "removed",
+    "text": "Vietnam, where he "
+   },
+   {
+    "op": "added",
+    "text": "Vietnam and "
+   },
+   {
+    "op": "same",
+    "text": "was exposed to traumatic experiences that have had lasting effects on his mental health. "
+   },
+   {
+    "op": "removed",
+    "text": "Throughout "
+   },
+   {
+    "op": "added",
+    "text": "During "
+   },
+   {
+    "op": "same",
+    "text": "the period in question, he "
+   },
+   {
+    "op": "removed",
+    "text": "has been "
+   },
+   {
+    "op": "added",
+    "text": "was "
+   },
+   {
+    "op": "same",
+    "text": "diagnosed with post-traumatic stress disorder (PTSD), anxiety disorder, and major depressive disorder. "
+   },
+   {
+    "op": "removed",
+    "text": "The "
+   },
+   {
+    "op": "added",
+    "text": "These "
+   },
+   {
+    "op": "same",
+    "text": "diagnoses are supported by "
+   },
+   {
+    "op": "removed",
+    "text": "both "
+   },
+   {
+    "op": "same",
+    "text": "private and VA medical "
+   },
+   {
+    "op": "removed",
+    "text": "records, which detail "
+   },
+   {
+    "op": "added",
+    "text": "records that describe "
+   },
+   {
+    "op": "same",
+    "text": "ongoing treatment for these conditions. The Veteran’s symptoms have included intrusive thoughts, hypervigilance, nightmares, and recurrent episodes of depression, "
+   },
+   {
+    "op": "removed",
+    "text": "all of "
+   },
+   {
+    "op": "same",
+    "text": "which have been linked to his combat experiences in Vietnam. Testimonies from the Veteran and "
+   },
+   {
+    "op": "removed",
+    "text": "corroborating "
+   },
+   {
+    "op": "same",
+    "text": "statements from family members "
+   },
+   {
+    "op": "removed",
+    "text": "paint a vivid picture of "
+   },
+   {
+    "op": "added",
+    "text": "describe "
+   },
+   {
+    "op": "same",
+    "text": "the pervasive impact of his mental health conditions on daily life, including difficulties in personal relationships and maintaining employment. "
+   },
+   {
+    "op": "removed",
+    "text": "The "
+   },
+   {
+    "op": "added",
+    "text": "Dr. Smith, who is the "
+   },
+   {
+    "op": "same",
+    "text": "Veteran’s private physician, "
+   },
+   {
+    "op": "removed",
+    "text": "Dr. Smith, provided a comprehensive psychological evaluation, concluding "
+   },
+   {
+    "op": "added",
+    "text": "provided a psychological evaluation in which he concluded "
+   },
+   {
+    "op": "same",
+    "text": "that the precipitating cause of "
+   },
+   {
+    "op": "removed",
+    "text": "his "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran’s "
+   },
+   {
+    "op": "same",
+    "text": "PTSD is directly related to specific combat incidents "
+   },
+   {
+    "op": "removed",
+    "text": "while serving. "
+   },
+   {
+    "op": "added",
+    "text": "that occurred during his service. "
+   },
+   {
+    "op": "same",
+    "text": "This evaluation is consistent with the Veteran’s service records, which confirm his involvement in situations that would likely induce severe stress. "
+   },
+   {
+    "op": "removed",
+    "text": "Moreover, "
+   },
+   {
+    "op": "same",
+    "text": "VA mental health professionals have consistently acknowledged the Veteran’s service-related "
+   },
+   {
+    "op": "removed",
+    "text": "stressors. They "
+   },
+   {
+    "op": "added",
+    "text": "stressors and "
+   },
+   {
+    "op": "same",
+    "text": "have reported that his PTSD symptoms are chronic and debilitating, "
+   },
+   {
+    "op": "removed",
+    "text": "thus underscoring "
+   },
+   {
+    "op": "added",
+    "text": "which indicates "
+   },
+   {
+    "op": "same",
+    "text": "the chronic nature of his condition. "
+   },
+   {
+    "op": "removed",
+    "text": "Despite undergoing various therapeutic interventions, including cognitive-behavioral therapy and pharmacotherapy, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "Veteran continues to experience significant distress that impairs his social "
+   },
+   {
+    "op": "removed",
+    "text": "and occupational functioning. "
+   },
+   {
+    "op": "added",
+    "text": "functioning and occupational functioning, despite receiving therapeutic interventions that have included cognitive-behavioral therapy and pharmacotherapy. "
+   },
+   {
+    "op": "same",
+    "text": "The Board has evaluated all medical opinions and finds them credible and probative. Given the qualitative and quantitative assessments regarding the severity and origins of the Veteran's conditions, a nexus between his military service and his current mental health diagnoses is clearly established. "
+   },
+   {
+    "op": "removed",
+    "text": "Accordingly, the Veteran’s appeal has merit, as the evidence undeniably "
+   },
+   {
+    "op": "added",
+    "text": "The evidence "
+   },
+   {
+    "op": "same",
+    "text": "supports a direct service connection for "
+   },
+   {
+    "op": "removed",
+    "text": "his PTSD, alongside "
+   },
+   {
+    "op": "added",
+    "text": "the Veteran’s PTSD and includes "
+   },
+   {
+    "op": "same",
+    "text": "associated conditions of anxiety and "
+   },
+   {
+    "op": "removed",
+    "text": "depression. "
+   },
+   {
+    "op": "added",
+    "text": "depression, which establishes merit for the Veteran’s appeal. "
+   },
+   {
+    "op": "same",
+    "text": "This determination aligns with relevant legal criteria and recognizes the profound sacrifice and challenges faced by the Veteran as a result of his service."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "hog-015",
+  "level": "long",
+  "seconds": 13.5,
+  "numbers_ok": true,
+  "output": "Rheumatoid arthritis (RA) is a chronic inflammatory disorder that affects the joints primarily and may influence multiple organ systems as a result of its systemic nature. The mechanisms that underlie rheumatoid arthritis consist of interactions of genetic predispositions with environmental triggers. The heritability of rheumatoid arthritis is estimated to be approximately 60%, which indicates the significant role that genetics play in the pathogenesis of rheumatoid arthritis. In the past few decades, advancements in genomic technologies have changed the understanding of the genetic factors associated with rheumatoid arthritis susceptibility. Genome-wide association studies (GWAS) have identified over 100 loci that are associated with an increased risk of developing rheumatoid arthritis. The HLA-DRB1 gene in the major histocompatibility complex (MHC) region is the most established genetic risk factor among these, specifically the shared epitope alleles. However, non-MHC loci including PTPN22, STAT4, and TRAF1/C5 have also been implicated, which shows the polygenic nature of RA. Research in recent years goes beyond traditional GWAS by using polygenic risk scoring, whole-genome sequencing (WGS), and fine-mapping studies, which enables a more detailed examination of genetic variants and their functional consequences. These approaches have shown that both common variants with moderate effect sizes and rare variants with high penetrance contribute to disease risk. Epigenetic factors that include DNA methylation and histone modifications are recognized more for their roles in modulating genetic susceptibility and disease progression, which suggests that there is a dynamic relationship between genetic risk factors and environmental influences. Methods of integrative analysis that combine genetic data, transcriptomic data, and epigenomic data have become important for identifying the regulatory networks that underlie RA susceptibility. These analyses contribute insights into gene-environment interactions and mechanisms that may be causal. Such investigations prioritize candidate genes for functional studies and provide a framework for personalized medicine approaches in RA. Despite substantial progress, the genetic basis of RA remains incompletely understood. Challenges remain in detailing the contributions of genetic variants within non-coding regions and in translating genetic findings into clinical practice. Ongoing studies in diverse populations are essential for capturing the full range of genetic diversity and understanding its contribution to RA pathogenesis. As understanding of the genetic architecture of RA advances, there is potential for improvements in early risk prediction, prevention, and therapeutic strategies tailored to individual genetic profiles.",
+  "score_before": 100,
+  "score_after": 59,
+  "iterations": 2,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Rheumatoid arthritis (RA) is a chronic inflammatory disorder "
+   },
+   {
+    "op": "removed",
+    "text": "primarily affecting the joints, although its systemic nature can "
+   },
+   {
+    "op": "added",
+    "text": "that affects the joints primarily and may "
+   },
+   {
+    "op": "same",
+    "text": "influence multiple organ "
+   },
+   {
+    "op": "removed",
+    "text": "systems. Its underlying mechanisms are complex, involving both genetic predispositions and "
+   },
+   {
+    "op": "added",
+    "text": "systems as a result of its systemic nature. The mechanisms that underlie rheumatoid arthritis consist of interactions of genetic predispositions with "
+   },
+   {
+    "op": "same",
+    "text": "environmental triggers. The heritability of "
+   },
+   {
+    "op": "removed",
+    "text": "RA "
+   },
+   {
+    "op": "added",
+    "text": "rheumatoid arthritis "
+   },
+   {
+    "op": "same",
+    "text": "is estimated to be approximately 60%, "
+   },
+   {
+    "op": "removed",
+    "text": "underscoring "
+   },
+   {
+    "op": "added",
+    "text": "which indicates "
+   },
+   {
+    "op": "same",
+    "text": "the significant role "
+   },
+   {
+    "op": "added",
+    "text": "that "
+   },
+   {
+    "op": "same",
+    "text": "genetics play in "
+   },
+   {
+    "op": "removed",
+    "text": "its pathogenesis. Over "
+   },
+   {
+    "op": "added",
+    "text": "the pathogenesis of rheumatoid arthritis. In "
+   },
+   {
+    "op": "same",
+    "text": "the past few decades, advancements in genomic technologies have "
+   },
+   {
+    "op": "removed",
+    "text": "revolutionized our "
+   },
+   {
+    "op": "added",
+    "text": "changed the "
+   },
+   {
+    "op": "same",
+    "text": "understanding of the genetic "
+   },
+   {
+    "op": "removed",
+    "text": "underpinnings associated with RA "
+   },
+   {
+    "op": "added",
+    "text": "factors associated with rheumatoid arthritis "
+   },
+   {
+    "op": "same",
+    "text": "susceptibility. Genome-wide association studies (GWAS) have "
+   },
+   {
+    "op": "removed",
+    "text": "been pivotal in identifying "
+   },
+   {
+    "op": "added",
+    "text": "identified "
+   },
+   {
+    "op": "same",
+    "text": "over 100 loci "
+   },
+   {
+    "op": "added",
+    "text": "that are "
+   },
+   {
+    "op": "same",
+    "text": "associated with an increased risk of developing "
+   },
+   {
+    "op": "removed",
+    "text": "RA. Among these, the HLA-DRB1 gene within "
+   },
+   {
+    "op": "added",
+    "text": "rheumatoid arthritis. The HLA-DRB1 gene in "
+   },
+   {
+    "op": "same",
+    "text": "the major histocompatibility complex (MHC) region "
+   },
+   {
+    "op": "removed",
+    "text": "remains the most well-established genetic risk factor, "
+   },
+   {
+    "op": "added",
+    "text": "is the most established genetic risk factor among these, "
+   },
+   {
+    "op": "same",
+    "text": "specifically the shared epitope alleles. However, non-MHC "
+   },
+   {
+    "op": "removed",
+    "text": "loci, "
+   },
+   {
+    "op": "added",
+    "text": "loci "
+   },
+   {
+    "op": "same",
+    "text": "including PTPN22, STAT4, and "
+   },
+   {
+    "op": "removed",
+    "text": "TRAF1/C5, "
+   },
+   {
+    "op": "added",
+    "text": "TRAF1/C5 "
+   },
+   {
+    "op": "same",
+    "text": "have also been implicated, "
+   },
+   {
+    "op": "removed",
+    "text": "highlighting "
+   },
+   {
+    "op": "added",
+    "text": "which shows "
+   },
+   {
+    "op": "same",
+    "text": "the polygenic nature of RA. "
+   },
+   {
+    "op": "removed",
+    "text": "Recent research has expanded beyond traditional GWAS, employing methods such as "
+   },
+   {
+    "op": "added",
+    "text": "Research in recent years goes beyond traditional GWAS by using "
+   },
+   {
+    "op": "same",
+    "text": "polygenic risk scoring, whole-genome sequencing (WGS), and fine-mapping studies, which "
+   },
+   {
+    "op": "removed",
+    "text": "have facilitated more detailed interrogation "
+   },
+   {
+    "op": "added",
+    "text": "enables a more detailed examination "
+   },
+   {
+    "op": "same",
+    "text": "of genetic variants and their functional "
+   },
+   {
+    "op": "removed",
+    "text": "impacts. "
+   },
+   {
+    "op": "added",
+    "text": "consequences. "
+   },
+   {
+    "op": "same",
+    "text": "These approaches have "
+   },
+   {
+    "op": "removed",
+    "text": "unveiled a landscape where "
+   },
+   {
+    "op": "added",
+    "text": "shown that "
+   },
+   {
+    "op": "same",
+    "text": "both common variants with moderate effect sizes and rare variants with high penetrance contribute to disease risk. "
+   },
+   {
+    "op": "removed",
+    "text": "Moreover, epigenetic factors, including "
+   },
+   {
+    "op": "added",
+    "text": "Epigenetic factors that include "
+   },
+   {
+    "op": "same",
+    "text": "DNA methylation and histone "
+   },
+   {
+    "op": "removed",
+    "text": "modifications, are increasingly recognized "
+   },
+   {
+    "op": "added",
+    "text": "modifications are recognized more "
+   },
+   {
+    "op": "same",
+    "text": "for their roles in modulating genetic susceptibility and disease progression, "
+   },
+   {
+    "op": "removed",
+    "text": "suggesting a dynamic interplay "
+   },
+   {
+    "op": "added",
+    "text": "which suggests that there is a dynamic relationship "
+   },
+   {
+    "op": "same",
+    "text": "between genetic risk factors and environmental influences. "
+   },
+   {
+    "op": "removed",
+    "text": "Integrative analysis methods combining genetic, transcriptomic, "
+   },
+   {
+    "op": "added",
+    "text": "Methods of integrative analysis that combine genetic data, transcriptomic data, "
+   },
+   {
+    "op": "same",
+    "text": "and epigenomic data have become "
+   },
+   {
+    "op": "removed",
+    "text": "instrumental in elucidating the complex regulatory networks underpinning "
+   },
+   {
+    "op": "added",
+    "text": "important for identifying the regulatory networks that underlie "
+   },
+   {
+    "op": "same",
+    "text": "RA susceptibility. These "
+   },
+   {
+    "op": "removed",
+    "text": "multifaceted data analyses provide "
+   },
+   {
+    "op": "added",
+    "text": "analyses contribute "
+   },
+   {
+    "op": "same",
+    "text": "insights into gene-environment interactions and "
+   },
+   {
+    "op": "removed",
+    "text": "potential causal mechanisms. Such investigations help to "
+   },
+   {
+    "op": "added",
+    "text": "mechanisms that may be causal. Such investigations "
+   },
+   {
+    "op": "same",
+    "text": "prioritize candidate genes for functional "
+   },
+   {
+    "op": "removed",
+    "text": "studies, offering a pathway to "
+   },
+   {
+    "op": "added",
+    "text": "studies and provide a framework for "
+   },
+   {
+    "op": "same",
+    "text": "personalized medicine approaches in RA. Despite substantial progress, the genetic basis of RA remains incompletely understood. Challenges "
+   },
+   {
+    "op": "removed",
+    "text": "persist in dissecting "
+   },
+   {
+    "op": "added",
+    "text": "remain in detailing "
+   },
+   {
+    "op": "same",
+    "text": "the contributions of genetic variants within non-coding regions and "
+   },
+   {
+    "op": "removed",
+    "text": "the translation of "
+   },
+   {
+    "op": "added",
+    "text": "in translating "
+   },
+   {
+    "op": "same",
+    "text": "genetic findings into clinical practice. Ongoing "
+   },
+   {
+    "op": "removed",
+    "text": "efforts "
+   },
+   {
+    "op": "added",
+    "text": "studies "
+   },
+   {
+    "op": "same",
+    "text": "in diverse populations are essential "
+   },
+   {
+    "op": "removed",
+    "text": "to "
+   },
+   {
+    "op": "added",
+    "text": "for "
+   },
+   {
+    "op": "same",
+    "text": "capturing the full "
+   },
+   {
+    "op": "removed",
+    "text": "spectrum "
+   },
+   {
+    "op": "added",
+    "text": "range "
+   },
+   {
+    "op": "same",
+    "text": "of genetic diversity and understanding its contribution to RA pathogenesis. As "
+   },
+   {
+    "op": "removed",
+    "text": "our comprehension "
+   },
+   {
+    "op": "added",
+    "text": "understanding "
+   },
+   {
+    "op": "same",
+    "text": "of the genetic architecture of RA "
+   },
+   {
+    "op": "removed",
+    "text": "deepens, it promises to enhance "
+   },
+   {
+    "op": "added",
+    "text": "advances, there is potential for improvements in "
+   },
+   {
+    "op": "same",
+    "text": "early risk prediction, prevention, and therapeutic strategies tailored to individual genetic profiles."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-016",
+  "level": "long",
+  "seconds": 24.5,
+  "numbers_ok": true,
+  "output": "Epilepsy is a prevalent neurological disorder that manifests in childhood, with a substantial impact on cognitive functions, particularly memory, which plays a critical role in academic and social development. Children with epilepsy often experience challenges that result not only from the seizures themselves but also from side effects of antiepileptic medications, from underlying neurological abnormalities, and from psychological aspects that are associated with the disorder. Research has demonstrated that memory deficits in children with epilepsy may vary based on the type of epilepsy, the presence of structural brain abnormalities, and the overall cognitive profile of the child. This impairment can affect short-term memory, working memory, and long-term memory, which in turn affects the capacity of a child to acquire information, store information, and retrieve information, which are processes that are essential for effective learning and for academic success. Memory deficits can set in motion a negative feedback loop in which academic difficulties lower self-esteem and increase anxiety, which then increases the cognitive challenges faced by these children. Various studies have identified temporal lobe epilepsy in particular as having a pronounced connection to memory function because of its involvement in processes fundamental to the formation and retrieval of memories. The episodic nature of seizures can interrupt the consolidation of memories, which interferes with educational progress. Given these factors, identification and use of early interventions and educational strategies tailored to these cognitive disparities is essential. Addressing memory impairments not only aids in improving academic performance but also enhances the overall quality of life for children managing epilepsy. This article reviews recent advances in understanding the interaction between epilepsy and memory function and examines potential therapeutic and educational interventions for these challenges.",
+  "score_before": 100,
+  "score_after": 80,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 2,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Epilepsy is a prevalent neurological disorder that manifests in childhood, with a substantial impact on cognitive functions, particularly memory, which plays a critical role in academic and social development. Children with epilepsy often "
+   },
+   {
+    "op": "removed",
+    "text": "face challenges not only due to "
+   },
+   {
+    "op": "added",
+    "text": "experience challenges that result not only from "
+   },
+   {
+    "op": "same",
+    "text": "the seizures themselves but also "
+   },
+   {
+    "op": "removed",
+    "text": "due to side effects from antiepileptic medications, "
+   },
+   {
+    "op": "added",
+    "text": "from side effects of antiepileptic medications, from "
+   },
+   {
+    "op": "same",
+    "text": "underlying neurological abnormalities, and "
+   },
+   {
+    "op": "removed",
+    "text": "psychological aspects "
+   },
+   {
+    "op": "added",
+    "text": "from psychological aspects that are "
+   },
+   {
+    "op": "same",
+    "text": "associated with the disorder. Research has demonstrated that memory deficits in children with epilepsy may vary based on the type of epilepsy, the presence of structural brain abnormalities, and the overall cognitive profile of the child. This impairment can affect "
+   },
+   {
+    "op": "removed",
+    "text": "short-term, working, "
+   },
+   {
+    "op": "added",
+    "text": "short-term memory, working memory, "
+   },
+   {
+    "op": "same",
+    "text": "and long-term memory, "
+   },
+   {
+    "op": "removed",
+    "text": "thereby influencing a child's capacity to acquire, store, "
+   },
+   {
+    "op": "added",
+    "text": "which in turn affects the capacity of a child to acquire information, store information, "
+   },
+   {
+    "op": "same",
+    "text": "and retrieve information, which are "
+   },
+   {
+    "op": "removed",
+    "text": "essential processes "
+   },
+   {
+    "op": "added",
+    "text": "processes that are essential "
+   },
+   {
+    "op": "same",
+    "text": "for effective learning and "
+   },
+   {
+    "op": "removed",
+    "text": "academic success. Furthermore, memory deficits can lead to "
+   },
+   {
+    "op": "added",
+    "text": "for academic success. Memory deficits can set in motion "
+   },
+   {
+    "op": "same",
+    "text": "a negative feedback loop "
+   },
+   {
+    "op": "removed",
+    "text": "where academic difficulties result in diminished self-esteem and increased anxiety, exacerbating "
+   },
+   {
+    "op": "added",
+    "text": "in which academic difficulties lower self-esteem and increase anxiety, which then increases "
+   },
+   {
+    "op": "same",
+    "text": "the cognitive challenges faced by these children. Various studies have identified temporal lobe "
+   },
+   {
+    "op": "removed",
+    "text": "epilepsy, in particular, "
+   },
+   {
+    "op": "added",
+    "text": "epilepsy in particular "
+   },
+   {
+    "op": "same",
+    "text": "as having a pronounced connection to memory function "
+   },
+   {
+    "op": "removed",
+    "text": "due to "
+   },
+   {
+    "op": "added",
+    "text": "because of "
+   },
+   {
+    "op": "same",
+    "text": "its involvement in processes fundamental to the formation and retrieval of memories. "
+   },
+   {
+    "op": "removed",
+    "text": "Additionally, the "
+   },
+   {
+    "op": "added",
+    "text": "The "
+   },
+   {
+    "op": "same",
+    "text": "episodic nature of seizures can "
+   },
+   {
+    "op": "removed",
+    "text": "disrupt "
+   },
+   {
+    "op": "added",
+    "text": "interrupt "
+   },
+   {
+    "op": "same",
+    "text": "the consolidation of memories, "
+   },
+   {
+    "op": "removed",
+    "text": "further hindering educational progress. Considering these factors, it becomes crucial to identify and implement "
+   },
+   {
+    "op": "added",
+    "text": "which interferes with educational progress. Given these factors, identification and use of "
+   },
+   {
+    "op": "same",
+    "text": "early interventions and "
+   },
+   {
+    "op": "removed",
+    "text": "tailored educational strategies that address these cognitive disparities. "
+   },
+   {
+    "op": "added",
+    "text": "educational strategies tailored to these cognitive disparities is essential. "
+   },
+   {
+    "op": "same",
+    "text": "Addressing memory impairments not only aids in improving academic performance but also enhances the overall quality of life for children managing epilepsy. This article "
+   },
+   {
+    "op": "removed",
+    "text": "seeks to explore recent advancements "
+   },
+   {
+    "op": "added",
+    "text": "reviews recent advances "
+   },
+   {
+    "op": "same",
+    "text": "in understanding the "
+   },
+   {
+    "op": "removed",
+    "text": "complex "
+   },
+   {
+    "op": "same",
+    "text": "interaction between epilepsy and memory function and "
+   },
+   {
+    "op": "removed",
+    "text": "to discuss "
+   },
+   {
+    "op": "added",
+    "text": "examines "
+   },
+   {
+    "op": "same",
+    "text": "potential therapeutic and educational interventions "
+   },
+   {
+    "op": "removed",
+    "text": "that could mitigate "
+   },
+   {
+    "op": "added",
+    "text": "for "
+   },
+   {
+    "op": "same",
+    "text": "these challenges."
+   }
+  ],
+  "warnings": [
+   "2 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "hog-017",
+  "level": "long",
+  "seconds": 12.8,
+  "numbers_ok": true,
+  "output": "Rheumatoid arthritis (RA) is a chronic, inflammatory autoimmune disorder that predominantly affects joints and also has a significant impact on patients' quality of life. Fatigue is one of the most debilitating and pervasive symptoms experienced by individuals with RA, affecting up to 80% of patients and often reported as more distressing than pain or physical disability. Fatigue in RA has physical, emotional, and cognitive dimensions, which significantly impair daily functioning and reduce life satisfaction. Patient-reported outcomes (PROs) are used in RA clinical trials and routine care to capture the patient’s perspective on the burden of disease and the effectiveness of interventions. This approach accepts that clinical assessments on their own may not adequately reflect the patient’s experience, particularly in the context of subjective symptoms such as fatigue. The development and validation of reliable and culturally appropriate PRO measures are essential for accurately capturing fatigue in diverse patient populations. Measurement properties that include reliability, validity, and sensitivity to change determine a tool’s appropriateness for assessing patient experiences in a clinical context. Fatigue assessment tools developed in one cultural setting may not be directly applicable in another due to differences in language, cultural perceptions of health, and social norms. Therefore, cross-cultural adaptation of these tools is necessary, with translation and cultural adjustment required to preserve their conceptual equivalence in various settings. Cross-cultural adaptation is a systematic process that ensures PRO measures are linguistically valid and culturally relevant for diverse populations. It does not involve only literal translation, but also assessment and modification of content to align with cultural beliefs and practices. This process includes forward and backward translation, expert committee reviews, pre-testing and cognitive debriefing with patients, and psychometric testing to evaluate the tool's measurement properties in the new context. The increasing recognition of fatigue’s impact on patient well-being and functional status in rheumatoid arthritis (RA) demonstrates the need for culturally sensitive patient-reported outcome (PRO) measures in RA. These tools allow clinicians and researchers to understand and address the multifactorial nature of fatigue in RA, which guides more patient-centered care and intervention strategies that can be used in diverse populations. With carefully adapted measures, clinicians worldwide can evaluate treatment outcomes more precisely and apply clinical research findings globally in the management of fatigue in RA.",
+  "score_before": 98,
+  "score_after": 55,
+  "iterations": 2,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Rheumatoid arthritis (RA) is a chronic, inflammatory autoimmune disorder that predominantly affects "
+   },
+   {
+    "op": "removed",
+    "text": "joints, but also exerts a profound "
+   },
+   {
+    "op": "added",
+    "text": "joints and also has a significant "
+   },
+   {
+    "op": "same",
+    "text": "impact on patients' "
+   },
+   {
+    "op": "removed",
+    "text": "overall "
+   },
+   {
+    "op": "same",
+    "text": "quality of life. "
+   },
+   {
+    "op": "removed",
+    "text": "One "
+   },
+   {
+    "op": "added",
+    "text": "Fatigue is one "
+   },
+   {
+    "op": "same",
+    "text": "of the most debilitating and pervasive symptoms experienced by individuals with "
+   },
+   {
+    "op": "removed",
+    "text": "RA is fatigue, which affects "
+   },
+   {
+    "op": "added",
+    "text": "RA, affecting "
+   },
+   {
+    "op": "same",
+    "text": "up to 80% of patients and "
+   },
+   {
+    "op": "removed",
+    "text": "is "
+   },
+   {
+    "op": "same",
+    "text": "often reported as more distressing than pain or physical disability. Fatigue in RA "
+   },
+   {
+    "op": "removed",
+    "text": "is multifaceted, encompassing "
+   },
+   {
+    "op": "added",
+    "text": "has "
+   },
+   {
+    "op": "same",
+    "text": "physical, emotional, and cognitive dimensions, "
+   },
+   {
+    "op": "removed",
+    "text": "thus significantly impairing "
+   },
+   {
+    "op": "added",
+    "text": "which significantly impair "
+   },
+   {
+    "op": "same",
+    "text": "daily functioning and "
+   },
+   {
+    "op": "removed",
+    "text": "reducing "
+   },
+   {
+    "op": "added",
+    "text": "reduce "
+   },
+   {
+    "op": "same",
+    "text": "life satisfaction. Patient-reported outcomes (PROs) "
+   },
+   {
+    "op": "removed",
+    "text": "have become pivotal "
+   },
+   {
+    "op": "added",
+    "text": "are used "
+   },
+   {
+    "op": "same",
+    "text": "in RA clinical trials and routine care to capture the patient’s perspective on the burden of disease and the effectiveness of interventions. This approach "
+   },
+   {
+    "op": "removed",
+    "text": "acknowledges "
+   },
+   {
+    "op": "added",
+    "text": "accepts "
+   },
+   {
+    "op": "same",
+    "text": "that clinical assessments "
+   },
+   {
+    "op": "removed",
+    "text": "alone may not fully reflect the patient's experience, especially regarding subjective and multifaceted symptoms like "
+   },
+   {
+    "op": "added",
+    "text": "on their own may not adequately reflect the patient’s experience, particularly in the context of subjective symptoms such as "
+   },
+   {
+    "op": "same",
+    "text": "fatigue. The development and validation of reliable and culturally appropriate PRO measures are "
+   },
+   {
+    "op": "removed",
+    "text": "crucial "
+   },
+   {
+    "op": "added",
+    "text": "essential "
+   },
+   {
+    "op": "same",
+    "text": "for accurately capturing fatigue in diverse patient populations. Measurement "
+   },
+   {
+    "op": "removed",
+    "text": "properties, such as "
+   },
+   {
+    "op": "added",
+    "text": "properties that include "
+   },
+   {
+    "op": "same",
+    "text": "reliability, validity, and sensitivity to "
+   },
+   {
+    "op": "removed",
+    "text": "change, determine a tool's suitability for measuring "
+   },
+   {
+    "op": "added",
+    "text": "change determine a tool’s appropriateness for assessing "
+   },
+   {
+    "op": "same",
+    "text": "patient experiences in a clinical context. "
+   },
+   {
+    "op": "removed",
+    "text": "Moreover, fatigue assessment tools originally "
+   },
+   {
+    "op": "added",
+    "text": "Fatigue assessment tools "
+   },
+   {
+    "op": "same",
+    "text": "developed in one cultural setting may not be directly applicable in another due to differences in language, cultural perceptions of health, and social norms. Therefore, cross-cultural adaptation of these tools is "
+   },
+   {
+    "op": "removed",
+    "text": "vital, involving "
+   },
+   {
+    "op": "added",
+    "text": "necessary, with "
+   },
+   {
+    "op": "same",
+    "text": "translation and cultural "
+   },
+   {
+    "op": "removed",
+    "text": "tailoring to maintain "
+   },
+   {
+    "op": "added",
+    "text": "adjustment required to preserve "
+   },
+   {
+    "op": "same",
+    "text": "their conceptual equivalence "
+   },
+   {
+    "op": "removed",
+    "text": "across different "
+   },
+   {
+    "op": "added",
+    "text": "in various "
+   },
+   {
+    "op": "same",
+    "text": "settings. Cross-cultural adaptation is a systematic process that ensures PRO measures are linguistically valid and culturally relevant for diverse populations. It "
+   },
+   {
+    "op": "removed",
+    "text": "involves not only literal translation "
+   },
+   {
+    "op": "added",
+    "text": "does not involve only literal translation, "
+   },
+   {
+    "op": "same",
+    "text": "but also assessment and modification of content to align with cultural beliefs and practices. This process includes forward and backward translation, expert committee reviews, pre-testing and cognitive debriefing with patients, and psychometric testing to evaluate the tool's measurement properties in the new context. The increasing recognition of fatigue’s impact on patient well-being and functional status "
+   },
+   {
+    "op": "removed",
+    "text": "highlights "
+   },
+   {
+    "op": "added",
+    "text": "in rheumatoid arthritis (RA) demonstrates "
+   },
+   {
+    "op": "same",
+    "text": "the need for "
+   },
+   {
+    "op": "removed",
+    "text": "robust, culturally sensitive PRO "
+   },
+   {
+    "op": "added",
+    "text": "culturally sensitive patient-reported outcome (PRO) "
+   },
+   {
+    "op": "same",
+    "text": "measures in RA. "
+   },
+   {
+    "op": "removed",
+    "text": "Such tools empower "
+   },
+   {
+    "op": "added",
+    "text": "These tools allow "
+   },
+   {
+    "op": "same",
+    "text": "clinicians and researchers to "
+   },
+   {
+    "op": "removed",
+    "text": "better "
+   },
+   {
+    "op": "same",
+    "text": "understand and address the multifactorial nature of fatigue in RA, "
+   },
+   {
+    "op": "removed",
+    "text": "ultimately guiding "
+   },
+   {
+    "op": "added",
+    "text": "which guides "
+   },
+   {
+    "op": "same",
+    "text": "more patient-centered care and "
+   },
+   {
+    "op": "removed",
+    "text": "effective "
+   },
+   {
+    "op": "same",
+    "text": "intervention strategies that "
+   },
+   {
+    "op": "removed",
+    "text": "resonate across diverse populations. Through meticulously "
+   },
+   {
+    "op": "added",
+    "text": "can be used in diverse populations. With carefully "
+   },
+   {
+    "op": "same",
+    "text": "adapted measures, clinicians worldwide can "
+   },
+   {
+    "op": "removed",
+    "text": "more precisely "
+   },
+   {
+    "op": "same",
+    "text": "evaluate treatment outcomes "
+   },
+   {
+    "op": "removed",
+    "text": "and enhance the global application of "
+   },
+   {
+    "op": "added",
+    "text": "more precisely and apply "
+   },
+   {
+    "op": "same",
+    "text": "clinical research findings "
+   },
+   {
+    "op": "removed",
+    "text": "in managing "
+   },
+   {
+    "op": "added",
+    "text": "globally in the management of "
+   },
+   {
+    "op": "same",
+    "text": "fatigue in RA."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-018",
+  "level": "long",
+  "seconds": 9.0,
+  "numbers_ok": true,
+  "output": "Benign paroxysmal positional vertigo (BPPV) is a common vestibular disorder that presents as brief episodes of intense dizziness which are typically triggered by changes in head position. Benign paroxysmal positional vertigo is characterized by a sensation of spinning or moving that is often accompanied by nausea and imbalance which can substantially affect an individual's quality of life. Benign paroxysmal positional vertigo is caused by displacement of otoliths, which are tiny calcium carbonate crystals, from the utricle into one of the semicircular canals of the inner ear. When these loose crystals move, they inappropriately stimulate the hair cells of the canal, which sends false signals to the brain that result in the perception of vertigo. The posterior semicircular canal is most frequently affected in BPPV, although other canals can be involved. BPPV is often underdiagnosed because of its episodic presentation and the brief duration of each episode. Physicians need to recognize and accurately diagnose BPPV in order to implement treatment strategies that reduce symptoms and improve daily functioning. Treatment of BPPV consists mainly of canalith repositioning maneuvers that aim to move displaced otoliths back to the utricle, where they do not produce symptoms. The Epley maneuver is used most commonly for posterior canal BPPV, while the Barbecue roll maneuver is commonly used for horizontal canal BPPV. These maneuvers have proven to be effective in resolving symptoms quickly and non-invasively, often providing immediate and significant relief. The success of these interventions relies on proper execution by experienced practitioners and, in some cases, patient education to perform follow-up exercises at home. An analysis of several clinical studies indicates that repositioning maneuvers have a success rate exceeding 80% for BPPV resolution, which shows their importance in the management of this condition. This article examines the efficacy and practical application of repositioning maneuvers as the first-line treatment for BPPV.",
+  "score_before": 98,
+  "score_after": 31,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Benign paroxysmal positional vertigo (BPPV) is a common vestibular disorder that "
+   },
+   {
+    "op": "removed",
+    "text": "manifests "
+   },
+   {
+    "op": "added",
+    "text": "presents "
+   },
+   {
+    "op": "same",
+    "text": "as brief episodes of intense "
+   },
+   {
+    "op": "removed",
+    "text": "dizziness, "
+   },
+   {
+    "op": "added",
+    "text": "dizziness which are "
+   },
+   {
+    "op": "same",
+    "text": "typically triggered by changes in head position. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "Benign paroxysmal positional vertigo "
+   },
+   {
+    "op": "same",
+    "text": "is characterized by a sensation of spinning or "
+   },
+   {
+    "op": "removed",
+    "text": "moving, "
+   },
+   {
+    "op": "added",
+    "text": "moving that is "
+   },
+   {
+    "op": "same",
+    "text": "often accompanied by nausea and "
+   },
+   {
+    "op": "removed",
+    "text": "imbalance, "
+   },
+   {
+    "op": "added",
+    "text": "imbalance "
+   },
+   {
+    "op": "same",
+    "text": "which can substantially "
+   },
+   {
+    "op": "removed",
+    "text": "impact "
+   },
+   {
+    "op": "added",
+    "text": "affect "
+   },
+   {
+    "op": "same",
+    "text": "an individual's quality of life. "
+   },
+   {
+    "op": "removed",
+    "text": "BPPV "
+   },
+   {
+    "op": "added",
+    "text": "Benign paroxysmal positional vertigo "
+   },
+   {
+    "op": "same",
+    "text": "is caused by "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "displacement of otoliths, "
+   },
+   {
+    "op": "added",
+    "text": "which are "
+   },
+   {
+    "op": "same",
+    "text": "tiny calcium carbonate crystals, from the utricle into one of the semicircular canals of the inner ear. When these loose crystals move, they "
+   },
+   {
+    "op": "removed",
+    "text": "stimulate the canal's hair cells inappropriately, sending "
+   },
+   {
+    "op": "added",
+    "text": "inappropriately stimulate the hair cells of the canal, which sends "
+   },
+   {
+    "op": "same",
+    "text": "false signals to the brain that result in the perception of vertigo. The posterior semicircular canal is most frequently "
+   },
+   {
+    "op": "removed",
+    "text": "affected, "
+   },
+   {
+    "op": "added",
+    "text": "affected in BPPV, "
+   },
+   {
+    "op": "same",
+    "text": "although other canals can "
+   },
+   {
+    "op": "removed",
+    "text": "also be involved. Despite its prevalence, "
+   },
+   {
+    "op": "added",
+    "text": "be involved. "
+   },
+   {
+    "op": "same",
+    "text": "BPPV is often "
+   },
+   {
+    "op": "removed",
+    "text": "underdiagnosed, largely due to its episodic nature and its brief duration in each episode. It is imperative for physicians "
+   },
+   {
+    "op": "added",
+    "text": "underdiagnosed because of its episodic presentation and the brief duration of each episode. Physicians need "
+   },
+   {
+    "op": "same",
+    "text": "to recognize and accurately diagnose BPPV "
+   },
+   {
+    "op": "removed",
+    "text": "to implement effective "
+   },
+   {
+    "op": "added",
+    "text": "in order to implement "
+   },
+   {
+    "op": "same",
+    "text": "treatment strategies that "
+   },
+   {
+    "op": "removed",
+    "text": "can alleviate "
+   },
+   {
+    "op": "added",
+    "text": "reduce "
+   },
+   {
+    "op": "same",
+    "text": "symptoms and improve "
+   },
+   {
+    "op": "removed",
+    "text": "patients’ "
+   },
+   {
+    "op": "same",
+    "text": "daily functioning. Treatment of BPPV "
+   },
+   {
+    "op": "removed",
+    "text": "primarily involves the use "
+   },
+   {
+    "op": "added",
+    "text": "consists mainly "
+   },
+   {
+    "op": "same",
+    "text": "of canalith repositioning "
+   },
+   {
+    "op": "removed",
+    "text": "maneuvers, which are designed to guide the "
+   },
+   {
+    "op": "added",
+    "text": "maneuvers that aim to move "
+   },
+   {
+    "op": "same",
+    "text": "displaced otoliths back to the utricle, where they "
+   },
+   {
+    "op": "removed",
+    "text": "can no longer cause symptoms. The most commonly employed maneuvers include the Epley maneuver "
+   },
+   {
+    "op": "added",
+    "text": "do not produce symptoms. The Epley maneuver is used most commonly "
+   },
+   {
+    "op": "same",
+    "text": "for posterior canal "
+   },
+   {
+    "op": "removed",
+    "text": "BPPV and "
+   },
+   {
+    "op": "added",
+    "text": "BPPV, while "
+   },
+   {
+    "op": "same",
+    "text": "the Barbecue roll "
+   },
+   {
+    "op": "added",
+    "text": "maneuver is commonly used "
+   },
+   {
+    "op": "same",
+    "text": "for horizontal canal "
+   },
+   {
+    "op": "removed",
+    "text": "BPPV, among others. "
+   },
+   {
+    "op": "added",
+    "text": "BPPV. "
+   },
+   {
+    "op": "same",
+    "text": "These maneuvers have proven to be "
+   },
+   {
+    "op": "removed",
+    "text": "highly "
+   },
+   {
+    "op": "same",
+    "text": "effective in resolving symptoms quickly and non-invasively, often providing immediate and significant relief. The success of these interventions relies on proper execution by experienced practitioners and, in some cases, patient education to perform follow-up exercises at home. An analysis of several clinical studies indicates that repositioning maneuvers have a success rate exceeding 80% for BPPV resolution, "
+   },
+   {
+    "op": "removed",
+    "text": "highlighting "
+   },
+   {
+    "op": "added",
+    "text": "which shows "
+   },
+   {
+    "op": "same",
+    "text": "their importance in the management of this condition. This article "
+   },
+   {
+    "op": "removed",
+    "text": "aims to explore "
+   },
+   {
+    "op": "added",
+    "text": "examines "
+   },
+   {
+    "op": "same",
+    "text": "the efficacy and practical application of repositioning "
+   },
+   {
+    "op": "removed",
+    "text": "maneuvers, bringing more light to their role "
+   },
+   {
+    "op": "added",
+    "text": "maneuvers "
+   },
+   {
+    "op": "same",
+    "text": "as the first-line treatment for BPPV."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-019",
+  "level": "long",
+  "seconds": 25.7,
+  "numbers_ok": true,
+  "output": "Autologous hematopoietic stem cell transplantation (AHSCT) is now regarded as a promising therapeutic approach for patients with aggressive multiple sclerosis (MS), particularly for those in whom conventional treatments do not elicit adequate responses. Multiple sclerosis is a chronic immune-mediated disorder of the central nervous system, which is characterized by inflammation, demyelination, and subsequent neurodegeneration. Aggressive MS, as one form of the disease, creates a significant therapeutic challenge because of its rapid progression and the severe disability outcomes that result. Conventional disease-modifying therapies often fail to halt or reverse the disease course in such cases, prompting the need for more potent interventions. AHSCT offers a potential avenue to reset the immune system by first mobilizing and harvesting hematopoietic stem cells from the patient, followed by administering high-dose immunosuppressive therapy to ablate the existing dysfunctional immune components. The patient's stem cells are then reintroduced to reconstitute a new immune system with diminished auto-reactivity. This approach is intended to achieve durable remission of disease and stabilization of neurological function. Recent clinical studies have shown promising results, with AHSCT leading to significant reductions in disease activity, sustained improvements in neurological function, and long-term stabilization in a subset of patients. However, AHSCT is not without risks, including treatment-related morbidity and mortality, which require careful patient selection and specialized center expertise. Despite these challenges, AHSCT may alter the available treatment options for aggressive MS and may provide hope for patients with this disease. Continuing research is critical to refine patient selection criteria, reduce risks, and improve protocols to ensure safe and effective application of this therapy across diverse MS populations.",
+  "score_before": 100,
+  "score_after": 98,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 2,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Autologous hematopoietic stem cell transplantation (AHSCT) "
+   },
+   {
+    "op": "removed",
+    "text": "has emerged "
+   },
+   {
+    "op": "added",
+    "text": "is now regarded "
+   },
+   {
+    "op": "same",
+    "text": "as a promising therapeutic approach for patients "
+   },
+   {
+    "op": "removed",
+    "text": "suffering from "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "aggressive multiple sclerosis (MS), particularly for those "
+   },
+   {
+    "op": "removed",
+    "text": "who do not respond adequately to conventional treatments. "
+   },
+   {
+    "op": "added",
+    "text": "in whom conventional treatments do not elicit adequate responses. "
+   },
+   {
+    "op": "same",
+    "text": "Multiple sclerosis is a "
+   },
+   {
+    "op": "removed",
+    "text": "chronic, "
+   },
+   {
+    "op": "added",
+    "text": "chronic "
+   },
+   {
+    "op": "same",
+    "text": "immune-mediated disorder of the central nervous "
+   },
+   {
+    "op": "removed",
+    "text": "system "
+   },
+   {
+    "op": "added",
+    "text": "system, which is "
+   },
+   {
+    "op": "same",
+    "text": "characterized by inflammation, demyelination, and subsequent neurodegeneration. "
+   },
+   {
+    "op": "removed",
+    "text": "Among its forms, aggressive MS presents "
+   },
+   {
+    "op": "added",
+    "text": "Aggressive MS, as one form of the disease, creates "
+   },
+   {
+    "op": "same",
+    "text": "a significant therapeutic challenge "
+   },
+   {
+    "op": "removed",
+    "text": "due to "
+   },
+   {
+    "op": "added",
+    "text": "because of "
+   },
+   {
+    "op": "same",
+    "text": "its rapid progression and "
+   },
+   {
+    "op": "removed",
+    "text": "severe disability outcomes. "
+   },
+   {
+    "op": "added",
+    "text": "the severe disability outcomes that result. "
+   },
+   {
+    "op": "same",
+    "text": "Conventional disease-modifying therapies often fail to halt or reverse the disease course in such cases, prompting the need for more potent interventions. AHSCT offers a potential avenue to reset the immune system by first mobilizing and harvesting hematopoietic stem cells from the patient, followed by administering high-dose immunosuppressive therapy to ablate the existing dysfunctional immune components. The patient's stem cells are then reintroduced to reconstitute a new immune system with diminished auto-reactivity. This approach "
+   },
+   {
+    "op": "removed",
+    "text": "aims "
+   },
+   {
+    "op": "added",
+    "text": "is intended "
+   },
+   {
+    "op": "same",
+    "text": "to achieve durable "
+   },
+   {
+    "op": "removed",
+    "text": "disease remission and neurological stabilization. "
+   },
+   {
+    "op": "added",
+    "text": "remission of disease and stabilization of neurological function. "
+   },
+   {
+    "op": "same",
+    "text": "Recent clinical studies have shown promising results, with AHSCT leading to significant reductions in disease activity, sustained improvements in neurological function, and long-term stabilization in a subset of patients. However, AHSCT is not without risks, including treatment-related morbidity and mortality, "
+   },
+   {
+    "op": "removed",
+    "text": "necessitating "
+   },
+   {
+    "op": "added",
+    "text": "which require "
+   },
+   {
+    "op": "same",
+    "text": "careful patient selection and specialized center expertise. Despite these challenges, AHSCT "
+   },
+   {
+    "op": "removed",
+    "text": "holds the potential to transform the treatment landscape for aggressive MS, offering hope for those who confront this relentless "
+   },
+   {
+    "op": "added",
+    "text": "may alter the available treatment options for aggressive MS and may provide hope for patients with this "
+   },
+   {
+    "op": "same",
+    "text": "disease. Continuing research is critical to refine patient selection criteria, reduce risks, and "
+   },
+   {
+    "op": "removed",
+    "text": "enhance protocols, ensuring the "
+   },
+   {
+    "op": "added",
+    "text": "improve protocols to ensure "
+   },
+   {
+    "op": "same",
+    "text": "safe and effective application of this "
+   },
+   {
+    "op": "removed",
+    "text": "innovative "
+   },
+   {
+    "op": "same",
+    "text": "therapy across diverse MS populations."
+   }
+  ],
+  "warnings": [
+   "2 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "hog-020",
+  "level": "long",
+  "seconds": 21.8,
+  "numbers_ok": true,
+  "output": "Multiple Sclerosis (MS) is a chronic autoimmune disorder defined by inflammatory demyelination and neurodegeneration of the central nervous system. The main subtypes of Multiple Sclerosis include Relapsing-Remitting MS (RRMS), Secondary Progressive MS (SPMS), and Primary Progressive MS (PPMS), which are identified by differences in clinical course. These subtypes display distinct clinical patterns, but the principal pathophysiological mechanisms that include immune-mediated injury, demyelination, and axonal degeneration are likely to be present in all. Because disease mechanisms are shared, it is often difficult to design therapeutic strategies that precisely target certain subtypes, which presents challenges for healthcare professionals aiming to provide tailored treatment plans. Research continues regarding the efficacy of treatments in different Multiple Sclerosis subtypes, as therapies effective in one subtype may not provide the same effect in another. For instance, disease-modifying therapies (DMTs) have shown substantial efficacy in reducing relapse rates and slowing disability progression in RRMS but often demonstrate limited effectiveness in progressive forms. This discrepancy may be attributed not only to variations in disease activity but also to differences in the pathophysiological stages present in each subtype. Understanding these shared and divergent pathways is crucial for advancing therapeutic approaches that could provide comprehensive benefits across the MS spectrum. Moreover, recent studies suggest that neuroinflammation and neurodegeneration, once thought to be predominantly separate in their roles within different MS subtypes, may in fact occur simultaneously but at varying intensities depending on the individual. This observed overlap in pathological processes indicates that there may be opportunities for therapeutic interventions aimed at different aspects of disease pathology, which could improve treatment responses in more than one subtype. By examining the commonalities within the disease processes of MS, there exists the potential to refine existing therapies and develop novel strategies that transcend conventional subtype categorizations. This could lead to approaches in managing Multiple Sclerosis that optimize patient outcomes and improve quality of life for those affected by this condition.",
+  "score_before": 99,
+  "score_after": 34,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Multiple Sclerosis (MS) is a "
+   },
+   {
+    "op": "removed",
+    "text": "chronic, autoimmune disorder characterized "
+   },
+   {
+    "op": "added",
+    "text": "chronic autoimmune disorder defined "
+   },
+   {
+    "op": "same",
+    "text": "by inflammatory demyelination and neurodegeneration of the central nervous system. "
+   },
+   {
+    "op": "removed",
+    "text": "It presents in various subtypes, primarily including "
+   },
+   {
+    "op": "added",
+    "text": "The main subtypes of Multiple Sclerosis include "
+   },
+   {
+    "op": "same",
+    "text": "Relapsing-Remitting MS (RRMS), Secondary Progressive MS (SPMS), and Primary Progressive MS (PPMS), "
+   },
+   {
+    "op": "removed",
+    "text": "each distinguished by its unique clinical trajectory. Despite their distinct patterns, these subtypes likely share underlying pathophysiological mechanisms, such as immune-mediated damage, "
+   },
+   {
+    "op": "added",
+    "text": "which are identified by differences in clinical course. These subtypes display distinct clinical patterns, but the principal pathophysiological mechanisms that include immune-mediated injury, "
+   },
+   {
+    "op": "same",
+    "text": "demyelination, and axonal "
+   },
+   {
+    "op": "removed",
+    "text": "degeneration. This overlap in disease processes often complicates the development of subtype-specific therapeutic strategies, challenging healthcare professionals in tailoring effective treatment plans for individual patients. The "
+   },
+   {
+    "op": "added",
+    "text": "degeneration are likely to be present in all. Because disease mechanisms are shared, it is often difficult to design therapeutic strategies that precisely target certain subtypes, which presents challenges for healthcare professionals aiming to provide tailored treatment plans. Research continues regarding the "
+   },
+   {
+    "op": "same",
+    "text": "efficacy of treatments "
+   },
+   {
+    "op": "removed",
+    "text": "across different MS subtypes is an area of active research, as therapies that are "
+   },
+   {
+    "op": "added",
+    "text": "in different Multiple Sclerosis subtypes, as therapies "
+   },
+   {
+    "op": "same",
+    "text": "effective in one subtype may not "
+   },
+   {
+    "op": "removed",
+    "text": "yield the same benefits "
+   },
+   {
+    "op": "added",
+    "text": "provide the same effect "
+   },
+   {
+    "op": "same",
+    "text": "in another. For instance, disease-modifying therapies (DMTs) have shown substantial efficacy in reducing relapse rates and slowing disability progression in RRMS but often demonstrate limited effectiveness in progressive forms. This discrepancy may be attributed not only to variations in disease activity but also to differences in the pathophysiological stages present in each subtype. Understanding these shared and divergent pathways is crucial for advancing therapeutic approaches that could provide comprehensive benefits across the MS spectrum. Moreover, recent studies suggest that neuroinflammation and neurodegeneration, once thought to be predominantly separate in their roles within different MS subtypes, may in fact occur simultaneously but at varying intensities depending on the individual. "
+   },
+   {
+    "op": "removed",
+    "text": "Consequently, this overlap suggests potential pathways "
+   },
+   {
+    "op": "added",
+    "text": "This observed overlap in pathological processes indicates that there may be opportunities "
+   },
+   {
+    "op": "same",
+    "text": "for therapeutic interventions "
+   },
+   {
+    "op": "removed",
+    "text": "that could address multiple components of the disease, thus enhancing treatment efficacy across subtypes. By delving deeper into "
+   },
+   {
+    "op": "added",
+    "text": "aimed at different aspects of disease pathology, which could improve treatment responses in more than one subtype. By examining "
+   },
+   {
+    "op": "same",
+    "text": "the commonalities within the disease processes of MS, there exists the potential to refine existing therapies and develop novel strategies that transcend conventional subtype categorizations. This could "
+   },
+   {
+    "op": "removed",
+    "text": "pave the way for more holistic "
+   },
+   {
+    "op": "added",
+    "text": "lead to "
+   },
+   {
+    "op": "same",
+    "text": "approaches in managing Multiple "
+   },
+   {
+    "op": "removed",
+    "text": "Sclerosis, optimizing patient outcomes, and improving "
+   },
+   {
+    "op": "added",
+    "text": "Sclerosis that optimize patient outcomes and improve "
+   },
+   {
+    "op": "same",
+    "text": "quality of life for those affected by this "
+   },
+   {
+    "op": "removed",
+    "text": "complex "
+   },
+   {
+    "op": "same",
+    "text": "condition."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "hog-021",
+  "level": "long",
+  "seconds": 12.9,
+  "numbers_ok": true,
+  "output": "Plantar fasciitis is a musculoskeletal disorder commonly found in adults, with a higher prevalence in individuals who are middle-aged or older. Plantar fasciitis is chiefly characterized by inflammation of the plantar fascia, which is a thick band of connective tissue running across the bottom of the foot that links the heel bone to the toes. Plantar fasciitis is often identified as a leading cause of heel pain, which presents a significant burden on functional mobility and quality of life for affected individuals. The etiology of plantar fasciitis is complex and involves a combination of intrinsic and extrinsic risk factors. Plantar fasciitis is associated with anatomical issues such as high foot arches, flat feet, or abnormal gait patterns, which contribute to excessive strain on the plantar fascia. Extrinsic factors consist of repetitive stress as a result of high-impact sports, prolonged periods of standing, or footwear that fails to provide adequate support. Obesity and occupations that require long periods of weight bearing are recognized contributors. In clinical practice, plantar fasciitis manifests as a sharp pain in the heel or arch of the foot, which is often most noticeable with the first steps taken in the morning or after periods of rest. Patients often report a stabbing pain that may diminish with movement but often becomes more pronounced after prolonged standing or walking. The condition is typically diagnosed based on the patient's history and physical examination findings, such as tenderness at the origin of the plantar fascia and pain when dorsiflexing the foot. The management of plantar fasciitis includes a variety of treatment options aimed at alleviating pain and reducing inflammation. Conservative treatment is generally the first line of approach, with an emphasis on rest, ice application, and nonsteroidal anti-inflammatory medications to control pain and swelling. Physical therapy is used to strengthen the foot's supportive musculature and to improve flexibility of the fascia with stretching exercises. Orthotic devices that include cushioned insoles or night splints are frequently prescribed to provide support for the foot and to lessen tension on the fascia. If initial treatments do not yield improvement, more invasive measures may be used, which include corticosteroid injections or extracorporeal shock wave therapy. Surgical options are usually reserved for severe and persistent cases in which conservative measures have failed, which shows the importance of early diagnosis and intervention in the management of plantar fasciitis.",
+  "score_before": 100,
+  "score_after": 22,
+  "iterations": 1,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Plantar fasciitis is a "
+   },
+   {
+    "op": "removed",
+    "text": "common musculoskeletal disorder that predominantly affects adults, particularly those "
+   },
+   {
+    "op": "added",
+    "text": "musculoskeletal disorder commonly found in adults, with a higher prevalence in individuals "
+   },
+   {
+    "op": "same",
+    "text": "who are middle-aged or older. "
+   },
+   {
+    "op": "removed",
+    "text": "It "
+   },
+   {
+    "op": "added",
+    "text": "Plantar fasciitis "
+   },
+   {
+    "op": "same",
+    "text": "is chiefly characterized by inflammation of the plantar fascia, "
+   },
+   {
+    "op": "added",
+    "text": "which is "
+   },
+   {
+    "op": "same",
+    "text": "a thick band of connective tissue running across the bottom of the "
+   },
+   {
+    "op": "removed",
+    "text": "foot, linking "
+   },
+   {
+    "op": "added",
+    "text": "foot that links "
+   },
+   {
+    "op": "same",
+    "text": "the heel bone to the toes. "
+   },
+   {
+    "op": "removed",
+    "text": "This condition "
+   },
+   {
+    "op": "added",
+    "text": "Plantar fasciitis "
+   },
+   {
+    "op": "same",
+    "text": "is often identified as a leading cause of heel pain, "
+   },
+   {
+    "op": "removed",
+    "text": "presenting "
+   },
+   {
+    "op": "added",
+    "text": "which presents "
+   },
+   {
+    "op": "same",
+    "text": "a significant burden on functional mobility and "
+   },
+   {
+    "op": "removed",
+    "text": "overall "
+   },
+   {
+    "op": "same",
+    "text": "quality of life for affected individuals. The etiology of plantar fasciitis is "
+   },
+   {
+    "op": "removed",
+    "text": "multifactorial and involves both "
+   },
+   {
+    "op": "added",
+    "text": "complex and involves a combination of "
+   },
+   {
+    "op": "same",
+    "text": "intrinsic and extrinsic risk factors. "
+   },
+   {
+    "op": "removed",
+    "text": "Intrinsically, plantar "
+   },
+   {
+    "op": "added",
+    "text": "Plantar "
+   },
+   {
+    "op": "same",
+    "text": "fasciitis is associated with anatomical issues such as high foot arches, flat feet, or abnormal gait patterns, which contribute to excessive strain on the plantar fascia. Extrinsic "
+   },
+   {
+    "op": "removed",
+    "text": "factors, on the other hand, include repetitive stress from "
+   },
+   {
+    "op": "added",
+    "text": "factors consist of repetitive stress as a result of "
+   },
+   {
+    "op": "same",
+    "text": "high-impact sports, prolonged "
+   },
+   {
+    "op": "removed",
+    "text": "standing, or inappropriate "
+   },
+   {
+    "op": "added",
+    "text": "periods of standing, or "
+   },
+   {
+    "op": "same",
+    "text": "footwear that fails to "
+   },
+   {
+    "op": "removed",
+    "text": "offer "
+   },
+   {
+    "op": "added",
+    "text": "provide "
+   },
+   {
+    "op": "same",
+    "text": "adequate support. Obesity and occupations "
+   },
+   {
+    "op": "removed",
+    "text": "demanding "
+   },
+   {
+    "op": "added",
+    "text": "that require "
+   },
+   {
+    "op": "same",
+    "text": "long periods of weight bearing are "
+   },
+   {
+    "op": "removed",
+    "text": "also recognized contributors. Clinically, "
+   },
+   {
+    "op": "added",
+    "text": "recognized contributors. In clinical practice, "
+   },
+   {
+    "op": "same",
+    "text": "plantar fasciitis manifests as a sharp pain in the heel or arch of the foot, "
+   },
+   {
+    "op": "removed",
+    "text": "often exacerbated by "
+   },
+   {
+    "op": "added",
+    "text": "which is often most noticeable with "
+   },
+   {
+    "op": "same",
+    "text": "the first steps taken in the morning or after periods of rest. Patients "
+   },
+   {
+    "op": "removed",
+    "text": "frequently describe a stabbing sensation that may subside "
+   },
+   {
+    "op": "added",
+    "text": "often report a stabbing pain that may diminish "
+   },
+   {
+    "op": "same",
+    "text": "with movement but "
+   },
+   {
+    "op": "removed",
+    "text": "can intensify after extensive "
+   },
+   {
+    "op": "added",
+    "text": "often becomes more pronounced after prolonged "
+   },
+   {
+    "op": "same",
+    "text": "standing or walking. The condition is typically diagnosed based on the patient's history and physical examination findings, such as tenderness at the origin of the plantar fascia and pain when dorsiflexing the foot. The management of plantar fasciitis "
+   },
+   {
+    "op": "removed",
+    "text": "encompasses "
+   },
+   {
+    "op": "added",
+    "text": "includes "
+   },
+   {
+    "op": "same",
+    "text": "a variety of treatment options aimed at alleviating pain and reducing inflammation. Conservative treatment is generally the first line of approach, "
+   },
+   {
+    "op": "removed",
+    "text": "emphasizing "
+   },
+   {
+    "op": "added",
+    "text": "with an emphasis on "
+   },
+   {
+    "op": "same",
+    "text": "rest, ice application, and nonsteroidal anti-inflammatory medications to control pain and swelling. Physical therapy "
+   },
+   {
+    "op": "removed",
+    "text": "plays a pivotal role in strengthening "
+   },
+   {
+    "op": "added",
+    "text": "is used to strengthen "
+   },
+   {
+    "op": "same",
+    "text": "the foot's supportive musculature and "
+   },
+   {
+    "op": "removed",
+    "text": "enhancing "
+   },
+   {
+    "op": "added",
+    "text": "to improve "
+   },
+   {
+    "op": "same",
+    "text": "flexibility of the fascia "
+   },
+   {
+    "op": "removed",
+    "text": "through "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "stretching exercises. Orthotic "
+   },
+   {
+    "op": "removed",
+    "text": "devices, such as "
+   },
+   {
+    "op": "added",
+    "text": "devices that include "
+   },
+   {
+    "op": "same",
+    "text": "cushioned insoles or night "
+   },
+   {
+    "op": "removed",
+    "text": "splints, are commonly employed to support "
+   },
+   {
+    "op": "added",
+    "text": "splints are frequently prescribed to provide support for "
+   },
+   {
+    "op": "same",
+    "text": "the foot and "
+   },
+   {
+    "op": "removed",
+    "text": "alleviate "
+   },
+   {
+    "op": "added",
+    "text": "to lessen "
+   },
+   {
+    "op": "same",
+    "text": "tension on the fascia. "
+   },
+   {
+    "op": "removed",
+    "text": "In recalcitrant cases that do not respond to initial treatments, more invasive interventions may be considered, including "
+   },
+   {
+    "op": "added",
+    "text": "If initial treatments do not yield improvement, more invasive measures may be used, which include "
+   },
+   {
+    "op": "same",
+    "text": "corticosteroid injections or extracorporeal shock wave therapy. Surgical options are "
+   },
+   {
+    "op": "removed",
+    "text": "typically reserved for severe, persistent cases where "
+   },
+   {
+    "op": "added",
+    "text": "usually reserved for severe and persistent cases in which "
+   },
+   {
+    "op": "same",
+    "text": "conservative measures have failed, "
+   },
+   {
+    "op": "removed",
+    "text": "underscoring "
+   },
+   {
+    "op": "added",
+    "text": "which shows "
+   },
+   {
+    "op": "same",
+    "text": "the importance of early diagnosis and intervention in "
+   },
+   {
+    "op": "removed",
+    "text": "managing plantar fasciitis effectively. "
+   },
+   {
+    "op": "added",
+    "text": "the management of plantar fasciitis. "
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-022",
+  "level": "long",
+  "seconds": 14.2,
+  "numbers_ok": true,
+  "output": "Controlling blood pressure in patients with chronic kidney disease (CKD) is challenging and is central in slowing the progression of kidney damage and lowering cardiovascular risk. CKD is a global health burden with increasing incidence and is closely associated with hypertension, which can both cause and worsen chronic kidney disease. Managing blood pressure effectively in patients with CKD is necessary to prevent long-term complications, but many healthcare providers find this difficult because of the combination of physiological, pharmacological, and lifestyle factors present in these patients. Hypertension is common in CKD due to sodium retention, increased arterial stiffness, and activation of the renin-angiotensin-aldosterone system, as well as other mechanisms. These factors require treatment strategies that are individualized and that usually combine lifestyle interventions with pharmacotherapy. First-line treatment in most cases is the use of renin-angiotensin system inhibitors, such as ACE inhibitors or angiotensin receptor blockers, which show renal protective effects. Attaining optimal blood pressure targets in CKD without accelerating kidney function decline depends on the careful selection and titration of antihypertensive medications. Therapeutic inertia, patient noncompliance, and adverse drug reactions further complicate management, which means regular monitoring and adjustment of treatment regimens is needed. Coexisting conditions such as diabetes and dyslipidemia contribute to the complexity of managing patients with CKD, which often requires a multidisciplinary approach that involves nephrologists, cardiologists, and primary care providers. Despite advancements in pharmacotherapy, many CKD patients remain above target blood pressure levels, which shows a gap in effective management. Recent studies describe the potential benefits of incorporating home blood pressure monitoring and patient education to improve treatment adherence and self-management. Ongoing research into novel therapeutic agents and interventions may lead to more effective control of hypertension in CKD patients. Increasing understanding of CKD pathophysiology and its connections with hypertension makes addressing the difficulties of blood pressure management in these patients an ongoing priority for decreasing the overall burden of CKD and related complications.",
+  "score_before": 100,
+  "score_after": 93,
+  "iterations": 2,
+  "blocks_total": 3,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Controlling blood pressure in patients with chronic kidney disease (CKD) "
+   },
+   {
+    "op": "removed",
+    "text": "presents a multifaceted challenge that is critical to mitigating "
+   },
+   {
+    "op": "added",
+    "text": "is challenging and is central in slowing "
+   },
+   {
+    "op": "same",
+    "text": "the progression of kidney damage and "
+   },
+   {
+    "op": "removed",
+    "text": "reducing "
+   },
+   {
+    "op": "added",
+    "text": "lowering "
+   },
+   {
+    "op": "same",
+    "text": "cardiovascular risk. CKD is a global health burden with increasing "
+   },
+   {
+    "op": "removed",
+    "text": "incidence, "
+   },
+   {
+    "op": "added",
+    "text": "incidence and is "
+   },
+   {
+    "op": "same",
+    "text": "closely associated with hypertension, which can both cause and "
+   },
+   {
+    "op": "removed",
+    "text": "exacerbate the condition. Effective management of blood pressure "
+   },
+   {
+    "op": "added",
+    "text": "worsen chronic kidney disease. Managing blood pressure effectively "
+   },
+   {
+    "op": "same",
+    "text": "in patients with CKD is "
+   },
+   {
+    "op": "removed",
+    "text": "imperative to avoid long-term complications, yet it remains an elusive goal for "
+   },
+   {
+    "op": "added",
+    "text": "necessary to prevent long-term complications, but "
+   },
+   {
+    "op": "same",
+    "text": "many healthcare providers "
+   },
+   {
+    "op": "removed",
+    "text": "due to the complex interplay "
+   },
+   {
+    "op": "added",
+    "text": "find this difficult because of the combination "
+   },
+   {
+    "op": "same",
+    "text": "of physiological, pharmacological, and lifestyle factors "
+   },
+   {
+    "op": "removed",
+    "text": "inherent "
+   },
+   {
+    "op": "added",
+    "text": "present "
+   },
+   {
+    "op": "same",
+    "text": "in these patients. Hypertension is "
+   },
+   {
+    "op": "removed",
+    "text": "prevalent "
+   },
+   {
+    "op": "added",
+    "text": "common "
+   },
+   {
+    "op": "same",
+    "text": "in CKD due to sodium retention, increased arterial stiffness, and "
+   },
+   {
+    "op": "removed",
+    "text": "the "
+   },
+   {
+    "op": "same",
+    "text": "activation of the renin-angiotensin-aldosterone system, "
+   },
+   {
+    "op": "removed",
+    "text": "among "
+   },
+   {
+    "op": "added",
+    "text": "as well as "
+   },
+   {
+    "op": "same",
+    "text": "other mechanisms. These factors "
+   },
+   {
+    "op": "removed",
+    "text": "necessitate individualized "
+   },
+   {
+    "op": "added",
+    "text": "require "
+   },
+   {
+    "op": "same",
+    "text": "treatment strategies that "
+   },
+   {
+    "op": "removed",
+    "text": "often "
+   },
+   {
+    "op": "added",
+    "text": "are individualized and that usually "
+   },
+   {
+    "op": "same",
+    "text": "combine lifestyle interventions with pharmacotherapy. First-line treatment "
+   },
+   {
+    "op": "removed",
+    "text": "typically involves "
+   },
+   {
+    "op": "added",
+    "text": "in most cases is "
+   },
+   {
+    "op": "same",
+    "text": "the use of renin-angiotensin system inhibitors, such as ACE inhibitors or angiotensin receptor blockers, which "
+   },
+   {
+    "op": "removed",
+    "text": "have demonstrated "
+   },
+   {
+    "op": "added",
+    "text": "show "
+   },
+   {
+    "op": "same",
+    "text": "renal protective effects. "
+   },
+   {
+    "op": "removed",
+    "text": "However, achieving "
+   },
+   {
+    "op": "added",
+    "text": "Attaining "
+   },
+   {
+    "op": "same",
+    "text": "optimal blood pressure targets "
+   },
+   {
+    "op": "removed",
+    "text": "without exacerbating "
+   },
+   {
+    "op": "added",
+    "text": "in CKD without accelerating "
+   },
+   {
+    "op": "same",
+    "text": "kidney function decline "
+   },
+   {
+    "op": "removed",
+    "text": "requires "
+   },
+   {
+    "op": "added",
+    "text": "depends on the "
+   },
+   {
+    "op": "same",
+    "text": "careful selection and titration of antihypertensive "
+   },
+   {
+    "op": "removed",
+    "text": "agents. "
+   },
+   {
+    "op": "added",
+    "text": "medications. "
+   },
+   {
+    "op": "same",
+    "text": "Therapeutic inertia, patient noncompliance, and adverse drug reactions further complicate management, "
+   },
+   {
+    "op": "removed",
+    "text": "underscoring the need for "
+   },
+   {
+    "op": "added",
+    "text": "which means "
+   },
+   {
+    "op": "same",
+    "text": "regular monitoring and adjustment of treatment "
+   },
+   {
+    "op": "removed",
+    "text": "regimens. Additionally, coexisting "
+   },
+   {
+    "op": "added",
+    "text": "regimens is needed. Coexisting "
+   },
+   {
+    "op": "same",
+    "text": "conditions such as diabetes and dyslipidemia contribute to the complexity of managing patients with CKD, "
+   },
+   {
+    "op": "removed",
+    "text": "often necessitating "
+   },
+   {
+    "op": "added",
+    "text": "which often requires "
+   },
+   {
+    "op": "same",
+    "text": "a multidisciplinary approach that involves nephrologists, cardiologists, and primary care providers. Despite advancements in pharmacotherapy, many CKD patients remain above target blood pressure levels, "
+   },
+   {
+    "op": "removed",
+    "text": "highlighting "
+   },
+   {
+    "op": "added",
+    "text": "which shows "
+   },
+   {
+    "op": "same",
+    "text": "a gap in effective management. Recent studies "
+   },
+   {
+    "op": "removed",
+    "text": "emphasize "
+   },
+   {
+    "op": "added",
+    "text": "describe "
+   },
+   {
+    "op": "same",
+    "text": "the potential benefits of incorporating home blood pressure monitoring and patient education to "
+   },
+   {
+    "op": "removed",
+    "text": "enhance "
+   },
+   {
+    "op": "added",
+    "text": "improve "
+   },
+   {
+    "op": "same",
+    "text": "treatment adherence and self-management. "
+   },
+   {
+    "op": "removed",
+    "text": "Moreover, ongoing "
+   },
+   {
+    "op": "added",
+    "text": "Ongoing "
+   },
+   {
+    "op": "same",
+    "text": "research into novel therapeutic agents and interventions "
+   },
+   {
+    "op": "removed",
+    "text": "holds promise for "
+   },
+   {
+    "op": "added",
+    "text": "may lead to "
+   },
+   {
+    "op": "same",
+    "text": "more effective control of hypertension in CKD patients. "
+   },
+   {
+    "op": "removed",
+    "text": "As we deepen our "
+   },
+   {
+    "op": "added",
+    "text": "Increasing "
+   },
+   {
+    "op": "same",
+    "text": "understanding of CKD pathophysiology and its "
+   },
+   {
+    "op": "removed",
+    "text": "intricate relationship with hypertension, overcoming the challenges "
+   },
+   {
+    "op": "added",
+    "text": "connections with hypertension makes addressing the difficulties "
+   },
+   {
+    "op": "same",
+    "text": "of blood pressure management in these patients "
+   },
+   {
+    "op": "removed",
+    "text": "remains a pivotal goal in reducing the "
+   },
+   {
+    "op": "added",
+    "text": "an ongoing priority for decreasing the overall "
+   },
+   {
+    "op": "same",
+    "text": "burden of CKD and "
+   },
+   {
+    "op": "removed",
+    "text": "its associated "
+   },
+   {
+    "op": "added",
+    "text": "related "
+   },
+   {
+    "op": "same",
+    "text": "complications."
+   }
+  ],
+  "warnings": []
+ },
+ {
+  "id": "hog-023",
+  "level": "long",
+  "seconds": 6.8,
+  "numbers_ok": true,
+  "output": "The human lumbar intervertebral disc is essential for maintaining the structural integrity and functional capacity of the spine. Located between the vertebrae from L1 to L5, these discs serve as shock absorbers for the spinal column and allow a range of movements while maintaining stability. Each intervertebral disc consists of an outer fibrous ring called the annulus fibrosus and a gel-like center called the nucleus pulposus. The annulus fibrosus is made of concentric sheets of collagen fibers that provide tensile strength. The nucleus pulposus, which is rich in proteoglycans and water content, allows for compressibility and elastic resilience. The lumbar intervertebral discs are pivotal not only in motion facilitation but also in weight distribution during everyday activities. They bear significant loads, which makes them susceptible to degenerative changes over time. Such degenerative processes can lead to diminished disc height, reduced hydration, and loss of structural integrity, ultimately compromising their function. Clinically, these changes are associated with conditions such as disc herniation, spinal stenosis, and degenerative disc disease, which are significant contributors to lower back pain and discomfort. These conditions represent a substantial burden on healthcare systems worldwide, as over 80% of individuals experience back pain at some point in their lives. A clear understanding of the biomechanics and physiology of the lumbar intervertebral discs is necessary for the development of effective treatment strategies for pathologies involving the lumbar intervertebral discs. Current research is directed toward regenerative medicine approaches that include biomaterials and biological therapies, which are intended to restore or replace the essential functions of the lumbar intervertebral discs. Investigations of molecular pathways and cellular mechanisms in the lumbar intervertebral discs continue to yield new findings that inform disease prevention and therapeutic interventions. As new information becomes available, there is likely to be progress in diagnostic and therapeutic techniques related to the lumbar intervertebral discs, which may improve patient outcomes and quality of life. The lumbar intervertebral disc is a primary subject in spinal research because of its anatomical, functional, and clinical relevance in spinal health.",
+  "score_before": 100,
+  "score_after": 28,
+  "iterations": 0,
+  "blocks_total": 3,
+  "blocks_kept": 1,
+  "diff": [
+   {
+    "op": "same",
+    "text": "The human lumbar intervertebral disc "
+   },
+   {
+    "op": "removed",
+    "text": "plays a crucial role in "
+   },
+   {
+    "op": "added",
+    "text": "is essential for "
+   },
+   {
+    "op": "same",
+    "text": "maintaining the structural integrity and functional capacity of the spine. Located between the vertebrae from "
+   },
+   {
+    "op": "removed",
+    "text": "the L1 to the L5 region, "
+   },
+   {
+    "op": "added",
+    "text": "L1 to L5, "
+   },
+   {
+    "op": "same",
+    "text": "these discs serve as "
+   },
+   {
+    "op": "removed",
+    "text": "essential "
+   },
+   {
+    "op": "same",
+    "text": "shock absorbers for the spinal "
+   },
+   {
+    "op": "removed",
+    "text": "column, facilitating "
+   },
+   {
+    "op": "added",
+    "text": "column and allow "
+   },
+   {
+    "op": "same",
+    "text": "a range of movements while maintaining stability. "
+   },
+   {
+    "op": "removed",
+    "text": "Structurally, each intervertebral disc comprises "
+   },
+   {
+    "op": "added",
+    "text": "Each intervertebral disc consists of "
+   },
+   {
+    "op": "same",
+    "text": "an outer fibrous ring "
+   },
+   {
+    "op": "removed",
+    "text": "known as "
+   },
+   {
+    "op": "added",
+    "text": "called "
+   },
+   {
+    "op": "same",
+    "text": "the annulus fibrosus and a gel-like center called the nucleus pulposus. The annulus fibrosus "
+   },
+   {
+    "op": "removed",
+    "text": "consists "
+   },
+   {
+    "op": "added",
+    "text": "is made "
+   },
+   {
+    "op": "same",
+    "text": "of concentric sheets of collagen fibers that provide tensile "
+   },
+   {
+    "op": "removed",
+    "text": "strength, whereas the nucleus pulposus, "
+   },
+   {
+    "op": "added",
+    "text": "strength. The nucleus pulposus, which is "
+   },
+   {
+    "op": "same",
+    "text": "rich in proteoglycans and water content, allows for compressibility and elastic resilience. The lumbar intervertebral discs are pivotal not only in motion facilitation but also in weight distribution during everyday activities. They bear significant loads, which makes them susceptible to degenerative changes over time. Such degenerative processes can lead to diminished disc height, reduced hydration, and loss of structural integrity, ultimately compromising their function. Clinically, these changes are associated with conditions such as disc herniation, spinal stenosis, and degenerative disc disease, which are significant contributors to lower back pain and discomfort. These conditions represent a substantial burden on healthcare systems worldwide, as over 80% of individuals experience back pain at some point in their lives. "
+   },
+   {
+    "op": "removed",
+    "text": "Understanding the complex "
+   },
+   {
+    "op": "added",
+    "text": "A clear understanding of the "
+   },
+   {
+    "op": "same",
+    "text": "biomechanics and physiology of the lumbar intervertebral discs is "
+   },
+   {
+    "op": "removed",
+    "text": "vital for developing "
+   },
+   {
+    "op": "added",
+    "text": "necessary for the development of "
+   },
+   {
+    "op": "same",
+    "text": "effective treatment strategies for "
+   },
+   {
+    "op": "removed",
+    "text": "related pathologies. "
+   },
+   {
+    "op": "added",
+    "text": "pathologies involving the lumbar intervertebral discs. "
+   },
+   {
+    "op": "same",
+    "text": "Current research is "
+   },
+   {
+    "op": "removed",
+    "text": "focusing on regenerative medicine approaches, such as "
+   },
+   {
+    "op": "added",
+    "text": "directed toward regenerative medicine approaches that include "
+   },
+   {
+    "op": "same",
+    "text": "biomaterials and biological therapies, "
+   },
+   {
+    "op": "removed",
+    "text": "aiming "
+   },
+   {
+    "op": "added",
+    "text": "which are intended "
+   },
+   {
+    "op": "same",
+    "text": "to restore or replace the essential functions of "
+   },
+   {
+    "op": "removed",
+    "text": "these discs. Investigations into "
+   },
+   {
+    "op": "added",
+    "text": "the lumbar intervertebral discs. Investigations of "
+   },
+   {
+    "op": "same",
+    "text": "molecular pathways and cellular mechanisms "
+   },
+   {
+    "op": "removed",
+    "text": "continue to emerge, providing new insights into "
+   },
+   {
+    "op": "added",
+    "text": "in the lumbar intervertebral discs continue to yield new findings that inform "
+   },
+   {
+    "op": "same",
+    "text": "disease prevention and therapeutic interventions. As "
+   },
+   {
+    "op": "removed",
+    "text": "our knowledge expands, the potential for advancements "
+   },
+   {
+    "op": "added",
+    "text": "new information becomes available, there is likely to be progress "
+   },
+   {
+    "op": "same",
+    "text": "in diagnostic and therapeutic techniques "
+   },
+   {
+    "op": "removed",
+    "text": "grows, offering hope for improved "
+   },
+   {
+    "op": "added",
+    "text": "related to the lumbar intervertebral discs, which may improve "
+   },
+   {
+    "op": "same",
+    "text": "patient outcomes and quality of life. The lumbar intervertebral disc "
+   },
+   {
+    "op": "removed",
+    "text": "remains a focal point of study, representing a nexus of "
+   },
+   {
+    "op": "added",
+    "text": "is a primary subject in spinal research because of its "
+   },
+   {
+    "op": "same",
+    "text": "anatomical, functional, and clinical "
+   },
+   {
+    "op": "removed",
+    "text": "importance "
+   },
+   {
+    "op": "added",
+    "text": "relevance "
+   },
+   {
+    "op": "same",
+    "text": "in spinal health."
+   }
+  ],
+  "warnings": [
+   "1 of 3 blocks were left unchanged because no rewrite kept every fact."
+  ]
+ },
+ {
+  "id": "hog-024",
+  "level": "long",
+  "seconds": 15.5,
+  "numbers_ok": true,
+  "output": "Rheumatoid arthritis (RA) is a chronic autoimmune disorder with systemic inflammation and progressive joint destruction that affects approximately 1% of the global population. The status of RA as a multisystem disease results in significant clinical challenges and indicates a need for further elucidation of its pathophysiological mechanisms. Genetic, environmental, and immunological factors contribute to the onset and progression of RA, with a complex interaction between innate and adaptive immune responses. The pathogenesis of RA centers on a dysregulated immune response, which is marked by the infiltration of immune cells into synovial tissues and the presence of autoantibodies such as rheumatoid factor (RF) and anti-citrullinated protein antibodies (ACPAs) that precede the clinical onset of the disease. The central role of CD4+ T cells and B cells in mediating inflammatory responses shows the importance of understanding the immunological mechanisms of RA. Genetic susceptibility is important in RA, with heritability estimates suggesting that genetic factors account for approximately 50% of the disease's risk. Identification of specific alleles within the human leukocyte antigen (HLA) region, particularly HLA-DRB1, was a major breakthrough in understanding genetic predisposition to RA. The association of HLA-DRB1 alleles with RA has been well-documented, with certain alleles that are often grouped under the 'shared epitope' hypothesis conferring increased risk. These alleles encode a shared amino acid sequence motif that is believed to change antigenic binding and presentation, which in turn modulates immune responses. The interaction of HLA-DRB1 alleles with environmental factors such as smoking demonstrates the multifactorial nature of RA and suggests these alleles may contribute to the loss of immune tolerance and the initiation of autoimmunity. Recent advances in genomics and bioinformatics have identified additional genetic loci implicated in RA beyond the HLA region, which include genes involved in T-cell activation and cytokine signaling pathways. Genetic factors identified in the genetic profile increase knowledge of RA pathophysiology by highlighting the relationship between genetic predisposition and immune-mediated mechanisms. As research in RA advances at the molecular level, findings related to immunological mechanisms and genetic susceptibility may inform the development of targeted therapies and personalized medicine approaches, which may improve disease management and patient outcomes.",
+  "score_before": 100,
+  "score_after": 30,
+  "iterations": 2,
+  "blocks_total": 4,
+  "blocks_kept": 0,
+  "diff": [
+   {
+    "op": "same",
+    "text": "Rheumatoid arthritis (RA) is a chronic autoimmune disorder "
+   },
+   {
+    "op": "removed",
+    "text": "characterized by "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "systemic inflammation and progressive joint "
+   },
+   {
+    "op": "removed",
+    "text": "destruction, affecting "
+   },
+   {
+    "op": "added",
+    "text": "destruction that affects "
+   },
+   {
+    "op": "same",
+    "text": "approximately 1% of the global population. "
+   },
+   {
+    "op": "removed",
+    "text": "As a multisystem disease, RA presents significant clinical challenges, highlighting the need to further elucidate "
+   },
+   {
+    "op": "added",
+    "text": "The status of RA as a multisystem disease results in significant clinical challenges and indicates a need for further elucidation of "
+   },
+   {
+    "op": "same",
+    "text": "its pathophysiological mechanisms. "
+   },
+   {
+    "op": "removed",
+    "text": "An array of genetic, "
+   },
+   {
+    "op": "added",
+    "text": "Genetic, "
+   },
+   {
+    "op": "same",
+    "text": "environmental, and immunological factors contribute to the onset and progression of RA, "
+   },
+   {
+    "op": "removed",
+    "text": "implicating "
+   },
+   {
+    "op": "added",
+    "text": "with "
+   },
+   {
+    "op": "same",
+    "text": "a complex interaction between innate and adaptive immune responses. "
+   },
+   {
+    "op": "removed",
+    "text": "At the core of RA’s pathogenesis is the "
+   },
+   {
+    "op": "added",
+    "text": "The pathogenesis of RA centers on a "
+   },
+   {
+    "op": "same",
+    "text": "dysregulated immune response, "
+   },
+   {
+    "op": "added",
+    "text": "which is "
+   },
+   {
+    "op": "same",
+    "text": "marked by the infiltration of immune cells into synovial tissues and the presence of "
+   },
+   {
+    "op": "removed",
+    "text": "autoantibodies, "
+   },
+   {
+    "op": "added",
+    "text": "autoantibodies "
+   },
+   {
+    "op": "same",
+    "text": "such as rheumatoid factor (RF) and anti-citrullinated protein antibodies "
+   },
+   {
+    "op": "removed",
+    "text": "(ACPAs), which "
+   },
+   {
+    "op": "added",
+    "text": "(ACPAs) that "
+   },
+   {
+    "op": "same",
+    "text": "precede the clinical onset of the disease. The central role of CD4+ T cells and B cells in mediating inflammatory responses "
+   },
+   {
+    "op": "removed",
+    "text": "underscores "
+   },
+   {
+    "op": "added",
+    "text": "shows "
+   },
+   {
+    "op": "same",
+    "text": "the importance of understanding the immunological "
+   },
+   {
+    "op": "removed",
+    "text": "underpinnings "
+   },
+   {
+    "op": "added",
+    "text": "mechanisms "
+   },
+   {
+    "op": "same",
+    "text": "of RA. Genetic susceptibility "
+   },
+   {
+    "op": "removed",
+    "text": "plays a pivotal role "
+   },
+   {
+    "op": "added",
+    "text": "is important "
+   },
+   {
+    "op": "same",
+    "text": "in RA, with heritability estimates suggesting that genetic factors account for approximately 50% of the disease's risk. "
+   },
+   {
+    "op": "removed",
+    "text": "A major breakthrough in the understanding of genetic predisposition to RA was the identification "
+   },
+   {
+    "op": "added",
+    "text": "Identification "
+   },
+   {
+    "op": "same",
+    "text": "of specific alleles within the human leukocyte antigen (HLA) region, particularly "
+   },
+   {
+    "op": "removed",
+    "text": "HLA-DRB1. "
+   },
+   {
+    "op": "added",
+    "text": "HLA-DRB1, was a major breakthrough in understanding genetic predisposition to RA. "
+   },
+   {
+    "op": "same",
+    "text": "The association of HLA-DRB1 alleles with RA has been well-documented, with certain "
+   },
+   {
+    "op": "removed",
+    "text": "alleles, "
+   },
+   {
+    "op": "added",
+    "text": "alleles that are "
+   },
+   {
+    "op": "same",
+    "text": "often grouped under the 'shared epitope' "
+   },
+   {
+    "op": "removed",
+    "text": "hypothesis, "
+   },
+   {
+    "op": "added",
+    "text": "hypothesis "
+   },
+   {
+    "op": "same",
+    "text": "conferring increased risk. These alleles encode a "
+   },
+   {
+    "op": "removed",
+    "text": "common "
+   },
+   {
+    "op": "added",
+    "text": "shared "
+   },
+   {
+    "op": "same",
+    "text": "amino acid sequence motif that is believed to "
+   },
+   {
+    "op": "removed",
+    "text": "influence "
+   },
+   {
+    "op": "added",
+    "text": "change "
+   },
+   {
+    "op": "same",
+    "text": "antigenic binding and presentation, "
+   },
+   {
+    "op": "removed",
+    "text": "thereby modulating "
+   },
+   {
+    "op": "added",
+    "text": "which in turn modulates "
+   },
+   {
+    "op": "same",
+    "text": "immune responses. The interaction "
+   },
+   {
+    "op": "removed",
+    "text": "between HLA-DRB1 alleles and environmental factors, such as smoking, further illustrates "
+   },
+   {
+    "op": "added",
+    "text": "of HLA-DRB1 alleles with environmental factors such as smoking demonstrates "
+   },
+   {
+    "op": "same",
+    "text": "the multifactorial nature of "
+   },
+   {
+    "op": "removed",
+    "text": "RA, suggesting that "
+   },
+   {
+    "op": "added",
+    "text": "RA and suggests "
+   },
+   {
+    "op": "same",
+    "text": "these alleles may contribute to the "
+   },
+   {
+    "op": "removed",
+    "text": "breaking "
+   },
+   {
+    "op": "added",
+    "text": "loss "
+   },
+   {
+    "op": "same",
+    "text": "of immune tolerance and the initiation of autoimmunity. Recent advances in genomics and bioinformatics have "
+   },
+   {
+    "op": "removed",
+    "text": "revealed "
+   },
+   {
+    "op": "added",
+    "text": "identified "
+   },
+   {
+    "op": "same",
+    "text": "additional genetic loci implicated in "
+   },
+   {
+    "op": "removed",
+    "text": "RA, "
+   },
+   {
+    "op": "added",
+    "text": "RA "
+   },
+   {
+    "op": "same",
+    "text": "beyond the HLA region, "
+   },
+   {
+    "op": "removed",
+    "text": "including "
+   },
+   {
+    "op": "added",
+    "text": "which include "
+   },
+   {
+    "op": "same",
+    "text": "genes involved in T-cell activation and cytokine signaling pathways. "
+   },
+   {
+    "op": "removed",
+    "text": "This genetic landscape contributes to our understanding of RA’s pathophysiology, emphasizing the interplay "
+   },
+   {
+    "op": "added",
+    "text": "Genetic factors identified in the genetic profile increase knowledge of RA pathophysiology by highlighting the relationship "
+   },
+   {
+    "op": "same",
+    "text": "between genetic predisposition and immune-mediated "
+   },
+   {
+    "op": "removed",
+    "text": "pathology. As research delves deeper into the molecular basis of RA, these insights into "
+   },
+   {
+    "op": "added",
+    "text": "mechanisms. As research in RA advances at the molecular level, findings related to "
+   },
+   {
+    "op": "same",
+    "text": "immunological mechanisms and genetic susceptibility "
+   },
+   {
+    "op": "removed",
+    "text": "hold promise for "
+   },
+   {
+    "op": "added",
+    "text": "may inform "
+   },
+   {
+    "op": "same",
+    "text": "the development of targeted therapies and personalized medicine approaches, "
+   },
+   {
+    "op": "removed",
+    "text": "offering hope for improved "
+   },
+   {
+    "op": "added",
+    "text": "which may improve "
+   },
+   {
+    "op": "same",
+    "text": "disease management and patient outcomes."
+   }
+  ],
+  "warnings": []
+ }
+]

@@ -1,10 +1,10 @@
 from fastapi import Depends, FastAPI, Header, HTTPException
-from pydantic import BaseModel
+from fastapi.responses import StreamingResponse
+from pydantic import BaseModel, Field
 from openai import OpenAI
 import json
 import os
-import sys
-from typing import Optional, Union
+from typing import Iterator, Optional, Union
 from dotenv import load_dotenv
 from .logic import detect_legal_standard, build_system_prompt
 from .detector import analyze_text  # Import the new detector logic
@@ -18,31 +18,9 @@ from .auth import (
     revoke_session_by_token,
 )
 
-# --- Path Hack for Core Module ---
-# Add the current directory to sys.path so that 'from core...' imports work inside the copied module
-current_dir = os.path.dirname(os.path.abspath(__file__))
-sys.path.append(current_dir)
-
-# Now we can safely import from the copied core module
-try:
-    from core.models import HumanizeReq, HumanizeRes
-    from core.pipeline import run_humanize
-except ImportError as e:
-    print(f"Warning: Could not import humanizer core: {e}")
-    # Define mocks if import fails to avoid crashing
-    class HumanizeReq(BaseModel):
-        text: str
-        mode: str = "balanced"
-        length_ratio: float = 0.15
-        keep_sentence_count: bool = True
-        keep_paragraph_count: bool = True
-        max_retries: int = 1
-    
-    class HumanizeRes(BaseModel):
-        output: str
-    
-    def run_humanize(req):
-        raise HTTPException(status_code=501, detail="Humanizer core not loaded")
+from .core.llm_client import LLMError
+from .core.models import MAX_CHARS, HumanizeReq, HumanizeRes
+from .core.pipeline import UnsupportedText, humanize_events, run_humanize
 
 load_dotenv()
 
@@ -71,7 +49,7 @@ class GenerateRequest(BaseModel):
     case_data: Union[dict, str]
 
 class DetectRequest(BaseModel):
-    text: str
+    text: str = Field(..., min_length=1, max_length=MAX_CHARS)
 
 class RegisterRequest(BaseModel):
     username: str
@@ -92,6 +70,9 @@ def health_check():
 
 @app.post("/api/auth/register")
 def register_endpoint(req: RegisterRequest):
+    # Every account can spend the server's OpenAI credit, so open sign-up is off unless asked for.
+    if os.getenv("ALLOW_REGISTRATION") != "1":
+        raise HTTPException(status_code=403, detail="Registration is closed")
     try:
         user = register_user(req.username, req.email, req.password)
         return {"user": user}
@@ -226,31 +207,35 @@ async def generate_opinion(request: GenerateRequest, current_user=Depends(get_cu
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
-# --- New Humanizer Endpoint ---
+# --- Humanizer ---
 @app.post("/api/humanize", response_model=HumanizeRes)
-def humanize_endpoint(req: HumanizeReq, current_user=Depends(get_current_user)):
-    # Ensure API Key is set (either from env or request if we wanted to support BYOK)
-    if not get_openai_api_key():
-         raise HTTPException(status_code=500, detail="Server misconfiguration: OPENAI_API_KEY not set")
+def humanize_endpoint(req: HumanizeReq, stream: bool = True, current_user=Depends(get_current_user)):
+    """Streams one JSON object per line. With ?stream=false it answers once, at the end."""
+    if not stream:
+        try:
+            return run_humanize(req)
+        except UnsupportedText as e:
+            raise HTTPException(status_code=422, detail=str(e))
+        except LLMError as e:
+            raise HTTPException(status_code=502, detail=str(e))
 
-    try:
-        # Run the imported pipeline logic
-        result = run_humanize(req)
-        return result
-    except HTTPException:
-        raise
-    except Exception as e:
-        print(f"Error in /api/humanize: {e}")
-        raise HTTPException(status_code=500, detail=str(e))
+    def lines() -> Iterator[str]:
+        # The status code is already sent by now, so failures travel as an event.
+        try:
+            for event in humanize_events(req):
+                yield json.dumps(event, ensure_ascii=False) + "\n"
+        except (UnsupportedText, LLMError) as e:
+            yield json.dumps({"type": "error", "message": str(e)}) + "\n"
+        except Exception as e:
+            print(f"Error in /api/humanize: {e!r}")
+            yield json.dumps({"type": "error", "message": "Something went wrong. Your text was not changed."}) + "\n"
 
-# --- New Detector Endpoint ---
+    return StreamingResponse(
+        lines(), media_type="application/x-ndjson", headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"}
+    )
+
+
+# --- Detector ---
 @app.post("/api/detect")
 def detect_endpoint(req: DetectRequest, current_user=Depends(get_current_user)):
-    try:
-        result = analyze_text(req.text)
-        return result
-    except HTTPException:
-        raise
-    except Exception as e:
-        print(f"Error in /api/detect: {e}")
-        raise HTTPException(status_code=500, detail=str(e))
+    return analyze_text(req.text)

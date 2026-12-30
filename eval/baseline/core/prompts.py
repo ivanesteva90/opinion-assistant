@@ -1,11 +1,13 @@
 def base_rules(min_chars: int, max_chars: int, keep_sentence: bool, keep_paragraphs: bool) -> str:
     rules = [
-        "Rewrite the text so it sounds naturally human while preserving the original meaning.",
+        "Rewrite the text so it sounds naturally human while preserving the exact meaning.",
         "",
         "NON-NEGOTIABLE RULES:",
         "- Do NOT add new facts, claims, references, examples, or recommendations.",
-        "- Do NOT remove medically relevant details.",
+        "- Do NOT remove any clinically relevant details, qualifiers, or uncertainty.",
         "- Keep placeholders like [[P0]] exactly unchanged.",
+        "- Preserve all numbers, percentages, dates, dosages, units, acronyms, and quoted fragments.",
+        "- Keep legal-medical certainty level unchanged (e.g., likely, less likely, clear and unmistakable).",
         f"- Keep total length between {min_chars} and {max_chars} characters.",
         "- Output ONLY the rewritten text.",
         "",
@@ -51,6 +53,16 @@ def strategy_prompt(strategy: str) -> str:
             "STRATEGY: Moderate variation. Increase sentence-length variety without "
             "using fragments that hurt clarity."
         )
+    if strategy == "clinical_natural":
+        return (
+            "STRATEGY: Clinical-natural. Keep terminology precise but with human cadence, "
+            "avoiding robotic connective phrases."
+        )
+    if strategy == "evidence_preserving":
+        return (
+            "STRATEGY: Evidence-preserving. Keep chronology and factual anchors explicit "
+            "while lightly improving readability."
+        )
 
     return "STRATEGY: Balanced rewrite with strong fidelity and natural flow."
 
@@ -67,7 +79,8 @@ def build_instructions(
 
     rules += "\n\nQUALITY CHECK BEFORE FINALIZING:"
     rules += "\n1. Verify all key facts remain present."
-    rules += "\n2. Verify no new absolute claims were introduced."
-    rules += "\n3. Verify readability improved without changing intent."
+    rules += "\n2. Verify all certainty markers and clinical qualifiers are preserved."
+    rules += "\n3. Verify no new absolute claims were introduced."
+    rules += "\n4. Verify readability improved without changing intent."
 
     return rules

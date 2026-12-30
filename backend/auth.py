@@ -102,29 +102,32 @@ def init_auth_db() -> None:
 
 
 def _seed_bootstrap_users(conn: sqlite3.Connection) -> None:
-    """Ensure baseline users exist in every environment."""
+    """Create the baseline users whose password is set in the server configuration.
+
+    Passwords are never written in the code. A user without a password variable is not created.
+    """
     bootstrap_specs = [
         {
             "username": os.getenv("DEFAULT_ADMIN_USERNAME", "ivanesteva90"),
-            "password": os.getenv("DEFAULT_ADMIN_PASSWORD", "IvanEsteva!2026"),
+            "password": os.getenv("DEFAULT_ADMIN_PASSWORD"),
             "email": os.getenv("DEFAULT_ADMIN_EMAIL"),
             "plan": os.getenv("DEFAULT_ADMIN_PLAN", "pro"),
         },
         {
             "username": os.getenv("SEED_USER_GISELLE_USERNAME", "giselle"),
-            "password": os.getenv("SEED_USER_GISELLE_PASSWORD", "Giselle!2026"),
+            "password": os.getenv("SEED_USER_GISELLE_PASSWORD"),
             "email": os.getenv("SEED_USER_GISELLE_EMAIL", "giselle@example.com"),
             "plan": os.getenv("SEED_USER_GISELLE_PLAN", "pro"),
         },
         {
             "username": os.getenv("SEED_USER_LAURA_USERNAME", "laura"),
-            "password": os.getenv("SEED_USER_LAURA_PASSWORD", "Laura!2026"),
+            "password": os.getenv("SEED_USER_LAURA_PASSWORD"),
             "email": os.getenv("SEED_USER_LAURA_EMAIL", "laura@example.com"),
             "plan": os.getenv("SEED_USER_LAURA_PLAN", "pro"),
         },
         {
             "username": os.getenv("SEED_USER_GENERIC_USERNAME", "user"),
-            "password": os.getenv("SEED_USER_GENERIC_PASSWORD", "User!2026"),
+            "password": os.getenv("SEED_USER_GENERIC_PASSWORD"),
             "email": os.getenv("SEED_USER_GENERIC_EMAIL", "user@example.com"),
             "plan": os.getenv("SEED_USER_GENERIC_PLAN", "pro"),
         },
@@ -143,6 +146,8 @@ def _seed_bootstrap_users(conn: sqlite3.Connection) -> None:
         _ensure_user_exists(conn, username=username, password=password, email=email, plan=plan)
 
     conn.commit()
+    if conn.execute("SELECT 1 FROM users LIMIT 1").fetchone() is None:
+        print("Auth: no users. Set DEFAULT_ADMIN_PASSWORD in the server configuration to create the first one.")
 
 
 def _ensure_user_exists(
@@ -154,10 +159,17 @@ def _ensure_user_exists(
 ) -> None:
     email_normalized = email.strip().lower() if email else None
     existing = conn.execute(
-        "SELECT id FROM users WHERE username = ?",
+        "SELECT id, password_hash FROM users WHERE username = ?",
         (username,),
     ).fetchone()
     if existing:
+        # The configured password wins, so changing it on the server also works with a saved database.
+        if not _verify_password(password, existing["password_hash"]):
+            conn.execute(
+                "UPDATE users SET password_hash = ? WHERE id = ?",
+                (_hash_password(password), existing["id"]),
+            )
+            conn.execute("DELETE FROM sessions WHERE user_id = ?", (existing["id"],))
         return
 
     if email_normalized:

@@ -1,50 +1,57 @@
+"""OpenAI calls. Failures are raised, never hidden behind the original text."""
+import json
 import os
-from openai import OpenAI
+from functools import lru_cache
+from typing import Any, Dict
+
 from dotenv import load_dotenv
+from openai import OpenAI, OpenAIError
 
 load_dotenv()
 
-# Fallback for VITE_ prefixed env var
-api_key = os.environ.get("OPENAI_API_KEY")
-if not api_key:
-    api_key = os.environ.get("VITE_OPENAI_API_KEY")
-
-if not api_key:
-    # Don't crash on import, but client calls will fail if not set later
-    print("WARN: No OPENAI_API_KEY found. LLM calls will fail.")
-
-client = OpenAI(api_key=api_key) if api_key else None
+REWRITE_MODEL = os.getenv("HUMANIZER_MODEL", "gpt-4.1")
+CHECK_MODEL = os.getenv("HUMANIZER_CHECK_MODEL", "gpt-4.1-mini")
 
 
-def _resolve_model(requested: str) -> str:
-    name = (requested or "").lower()
-    if "gpt-4.1" in name:
-        return "gpt-4.1-mini"
-    if "gpt-4o" in name or "gpt-4" in name:
-        return "gpt-4o"
-    if "gpt-5" in name:
-        # Chat Completions compatibility fallback.
-        return "gpt-4o"
-    return "gpt-4o-mini"
+class LLMError(RuntimeError):
+    """The model could not be reached or gave no usable answer."""
 
-def rewrite_with_llm(model: str, instructions: str, text: str, temperature: float, max_output_tokens: int) -> str:
-    if client is None:
-        return text
 
-    target_model = _resolve_model(model)
+def api_key() -> str | None:
+    return os.getenv("OPENAI_API_KEY") or os.getenv("VITE_OPENAI_API_KEY")
 
+
+@lru_cache(maxsize=1)
+def _client() -> OpenAI:
+    key = api_key()
+    if not key:
+        raise LLMError("OPENAI_API_KEY is not set on the server.")
+    return OpenAI(api_key=key, timeout=45, max_retries=2)
+
+
+def complete(system: str, user: str, model: str, temperature: float, json_mode: bool = False) -> str:
+    extra: Dict[str, Any] = {"response_format": {"type": "json_object"}} if json_mode else {}
     try:
-        resp = client.chat.completions.create(
-            model=target_model,
-            messages=[
-                {"role": "system", "content": instructions},
-                {"role": "user", "content": text}
-            ],
+        response = _client().chat.completions.create(
+            model=model,
+            messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
             temperature=temperature,
-            max_tokens=max_output_tokens,
-            store=False
+            max_tokens=2000,
+            store=False,
+            **extra,
         )
-        return resp.choices[0].message.content.strip()
-    except Exception as e:
-        print(f"LLM Call Error: {e}")
-        return text # Return original on fatal error to keep pipeline alive
+    except OpenAIError as e:
+        print(f"OpenAI error: {e}")
+        raise LLMError("The writing model is not available right now. Your text was not changed.") from e
+    content = (response.choices[0].message.content or "").strip()
+    if not content:
+        raise LLMError("The writing model returned an empty answer. Your text was not changed.")
+    return content
+
+
+def complete_json(system: str, user: str, model: str, temperature: float) -> Dict[str, Any]:
+    try:
+        data = json.loads(complete(system, user, model, temperature, json_mode=True))
+    except json.JSONDecodeError:
+        return {}
+    return data if isinstance(data, dict) else {}

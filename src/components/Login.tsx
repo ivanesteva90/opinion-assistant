@@ -12,11 +12,9 @@ export default function Login({ onLogin }: LoginProps) {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    if (username === 'ivanesteva' && password === 'ivanesteva') {
-      onLogin(true);
-    } else {
-      setError('Invalid credentials');
-    }
+    // This screen is not used by the app (see LoginModal). It never grants access.
+    onLogin(false);
+    setError('Invalid credentials');
   };
 
   return (

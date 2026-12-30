@@ -33,7 +33,7 @@ export default function MedicalOpinions() {
     <div className="w-full">
       {/* Sub-navigation for Medical Opinions - Optum Style */}
       <div className="mb-8 border-b border-gray-200">
-        <nav className="flex space-x-8" aria-label="Tabs">
+        <nav className="flex flex-wrap gap-x-8 gap-y-4" aria-label="Tabs">
           
           {/* Standard Medical Tools */}
           <button

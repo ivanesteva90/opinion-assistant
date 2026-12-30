@@ -27,3 +27,11 @@ __pycache__/
 .env
 render.env
 backend/auth.db
+
+backend/models/
+
+# No se publica: datos y notas de terceros, y planes internos
+docs/
+eval/baseline/*quillbot*
+eval/baseline/collect_quillbot_samples.py
+eval/baseline/train_detector_calibration.py
